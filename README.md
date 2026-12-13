@@ -1,5 +1,7 @@
 # 若依后台管理系统 测试实战
 
+仓库地址：https://github.com/wang-kaiye/ruoyi-test-repo
+
 基于 RuoYi-Vue 3.9.3（Spring Boot 3 / JDK 17 / MySQL 8 / Redis）的完整测试练习项目，覆盖功能测试、接口自动化、UI 自动化、性能测试和缺陷管理。
 
 ## 测试范围
