@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Java / Maven
+backend/**/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Browser drivers (download or let Selenium Manager handle it)
+**/driver/*.exe
+
+# Generated test outputs
+**/report/json_report/
+**/screenshot/
+**/log/
+*.jtl
+
+# Secrets
+.env
