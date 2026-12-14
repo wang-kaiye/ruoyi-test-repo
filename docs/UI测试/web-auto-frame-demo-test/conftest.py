@@ -21,6 +21,14 @@ def _cleanup():
     cur.execute("delete from sys_user_role where user_id in (select user_id from sys_user where user_name like 'at_ui_%')")
     cur.execute("delete from sys_user_post where user_id in (select user_id from sys_user where user_name like 'at_ui_%')")
     cur.execute("delete from sys_user where user_name like 'at_ui_%'")
+    cur.execute("delete from sys_role_menu where role_id in (select role_id from sys_role where role_key like 'at_ui_role%')")
+    cur.execute("delete from sys_role_dept where role_id in (select role_id from sys_role where role_key like 'at_ui_role%')")
+    cur.execute("delete from sys_role where role_key like 'at_ui_role%'")
+    # 部门管理 UI 测试数据
+    cur.execute("delete from sys_user_role where user_id in (select user_id from sys_user where user_name like 'at_ui_dept%')")
+    cur.execute("delete from sys_user_post where user_id in (select user_id from sys_user where user_name like 'at_ui_dept%')")
+    cur.execute("delete from sys_user where user_name like 'at_ui_dept%'")
+    cur.execute("delete from sys_dept where dept_name like 'at_ui_dept%'")
     cur.close()
     conn.close()
 

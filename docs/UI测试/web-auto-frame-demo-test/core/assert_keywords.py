@@ -1,6 +1,7 @@
 import logging
 
 from selenium.common import TimeoutException
+from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.wait import WebDriverWait
 
 from core.keywords import Keywords
@@ -67,3 +68,16 @@ class AssertKeywords(Keywords):
         element = self.find(step)
         assert element, f"元素({step['by']}, {step['value']}) 不存在"
         logging.info(f"元素({step['by']}, {step['value']}) 存在")
+
+    @kw_step
+    def assert_element_not_exist(self, step):
+        '''元素不存在断言'''
+        try:
+            WebDriverWait(self.driver, 3).until(
+                EC.presence_of_element_located((step["by"], step["value"]))
+            )
+            exists = True
+        except TimeoutException:
+            exists = False
+        assert not exists, f"元素({step['by']}, {step['value']}) 不应存在"
+        logging.info(f"元素({step['by']}, {step['value']}) 不存在")

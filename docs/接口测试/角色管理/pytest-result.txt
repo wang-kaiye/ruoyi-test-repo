@@ -1,0 +1,395 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 1 模块: 登录 场景: 登录成功 标题: admin 登录并提取 token
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/login', 'headers': None, 'params': None, 'data': None, 'json': {'username': 'admin', 'password': 'admin123'}, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"token":"eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:51 extractor.py     [函数:json_extractor    ] [line:16 ] INFO -- 4.JSON提取，根据 {"token":"$..token"} 提取数据，此时全局变量为: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}
+PASSED                                                                   [  3%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 2 模块: 角色管理-查询 场景: 默认分页 标题: 角色列表默认第1页
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 1, 'pageSize': 10}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":4,"rows":[{"createBy":null,"createTime":"2026-12-12 14:02:46","updateBy":null,"updateTime":null,"remark":null,"roleId":101,"roleName":"用户管理权限角色","roleKey":"user-manager","roleSort":0,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"超级管理员","roleId":1,"roleName":"超级管理员","roleKey":"admin","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":true},{"createBy":null,"createTime":"2026-12-12 11:31:30","updateBy":null,"updateTime":null,"remark":"用于验证无用户管理权限的账号不能查询用户列表","roleId":100,"roleName":"无用户权限","roleKey":"no_user","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"普通角色","roleId":2,"roleName":"普通角色","roleKey":"common","roleSort":2,"dataScope":"2","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [  6%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 3 模块: 角色管理-查询 场景: 名称查询 标题: 按角色名称 超级管理员 查询
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 1, 'pageSize': 10, 'roleName': '超级管理员'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":1,"rows":[{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"超级管理员","roleId":1,"roleName":"超级管理员","roleKey":"admin","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":true}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [  9%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 4 模块: 角色管理-查询 场景: 权限字符查询 标题: 按 roleKey=admin 查询
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 1, 'pageSize': 10, 'roleKey': 'admin'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":1,"rows":[{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"超级管理员","roleId":1,"roleName":"超级管理员","roleKey":"admin","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":true}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 12%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 5 模块: 角色管理-查询 场景: 状态查询 标题: 按状态正常查询
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 1, 'pageSize': 10, 'status': '0'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":4,"rows":[{"createBy":null,"createTime":"2026-12-12 14:02:46","updateBy":null,"updateTime":null,"remark":null,"roleId":101,"roleName":"用户管理权限角色","roleKey":"user-manager","roleSort":0,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"超级管理员","roleId":1,"roleName":"超级管理员","roleKey":"admin","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":true},{"createBy":null,"createTime":"2026-12-12 11:31:30","updateBy":null,"updateTime":null,"remark":"用于验证无用户管理权限的账号不能查询用户列表","roleId":100,"roleName":"无用户权限","roleKey":"no_user","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"普通角色","roleId":2,"roleName":"普通角色","roleKey":"common","roleSort":2,"dataScope":"2","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 15%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 6 模块: 角色管理-查询 场景: 页码边界 标题: pageNum=0 按第1页返回
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 0, 'pageSize': 10}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":4,"rows":[{"createBy":null,"createTime":"2026-12-12 14:02:46","updateBy":null,"updateTime":null,"remark":null,"roleId":101,"roleName":"用户管理权限角色","roleKey":"user-manager","roleSort":0,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"超级管理员","roleId":1,"roleName":"超级管理员","roleKey":"admin","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":true},{"createBy":null,"createTime":"2026-12-12 11:31:30","updateBy":null,"updateTime":null,"remark":"用于验证无用户管理权限的账号不能查询用户列表","roleId":100,"roleName":"无用户权限","roleKey":"no_user","roleSort":1,"dataScope":"1","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false},{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":"普通角色","roleId":2,"roleName":"普通角色","roleKey":"common","roleSort":2,"dataScope":"2","menuCheckStrictly":true,"deptCheckStrictly":true,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 18%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:51 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 7 模块: 角色管理-新增 场景: 新增成功 标题: 新增角色 at_role_api
+2026-12-14 14:15:51 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_api', 'roleKey': 'at_role:api', 'roleSort': 50, 'status': '0', 'menuIds': [1], 'remark': '接口测试角色'}, 'files': None}
+2026-12-14 14:15:51 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:51 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:52 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(1) == 预期结果(1)
+2026-12-14 14:15:52 extractor.py     [函数:jdbc_extractor    ] [line:25 ] INFO -- 4.JDBC提取，根据 {"roleId":"select role_id from sys_role where role_key='at_role:api' and del_flag='0'"} 提取数据，此时全局变量为: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ', 'roleId': 110}
+PASSED                                                                   [ 21%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 8 模块: 角色管理-新增 场景: 名称重复 标题: 新增同名角色失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_api', 'roleKey': 'at_role:api', 'roleSort': 50, 'status': '0', 'menuIds': [1], 'remark': '接口测试角色'}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"新增角色'at_role_api'失败，角色名称已存在","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 25%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 9 模块: 角色管理-新增 场景: 权限字符重复 标题: roleKey=admin 新增失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_dupkey', 'roleKey': 'admin', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"新增角色'at_role_dupkey'失败，角色权限已存在","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 28%]
+testcases/test_runner.py::TestRunner::test_case[case9] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 10 模块: 角色管理-新增 场景: 角色名称为空 标题: 空角色名称创建失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': '', 'roleKey': 'at_role:empty', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"角色名称不能为空","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 31%]
+testcases/test_runner.py::TestRunner::test_case[case10] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 11 模块: 角色管理-新增 场景: 角色名称31字符 标题: 31字符角色名创建失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR', 'roleKey': 'at_role:long', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"角色名称长度不能超过30个字符","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 34%]
+testcases/test_runner.py::TestRunner::test_case[case11] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 12 模块: 角色管理-新增 场景: 权限字符101字符 标题: 101字符roleKey创建失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_keylong', 'roleKey': 'k1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"权限字符长度不能超过100个字符","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 37%]
+testcases/test_runner.py::TestRunner::test_case[case12] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 13 模块: 角色管理-新增 场景: 权限字符非法 标题: roleKey 含中文创建失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_cn', 'roleKey': '角色:测试', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"权限字符只能包含字母、数字、冒号、下划线和横竖线","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 40%]
+testcases/test_runner.py::TestRunner::test_case[case13] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 14 模块: 角色管理-新增 场景: 角色顺序负数 标题: roleSort=-1 应拒绝（缺陷验证）
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_neg', 'roleKey': 'at_role:neg', 'roleSort': -1, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(500)
+FAILED                                                                   [ 43%]
+testcases/test_runner.py::TestRunner::test_case[case14] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 15 模块: 角色管理-新增 场景: 名称XSS 标题: 角色名称含脚本，应转义/拒绝
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': '<script>alert(1)</script>', 'roleKey': 'at_role:xss', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(500)
+FAILED                                                                   [ 46%]
+testcases/test_runner.py::TestRunner::test_case[case15] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 16 模块: 角色管理-查询 场景: 详情 标题: 按 roleId 查角色详情
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/110', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"data":{"createBy":null,"createTime":"2026-12-14 14:15:51","updateBy":null,"updateTime":null,"remark":"接口测试角色","roleId":110,"roleName":"at_role_api","roleKey":"at_role:api","roleSort":50,"dataScope":"1","menuCheckStrictly":false,"deptCheckStrictly":false,"status":"0","delFlag":"0","flag":false,"menuIds":null,"deptIds":null,"permissions":null,"admin":false}}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 50%]
+testcases/test_runner.py::TestRunner::test_case[case16] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 17 模块: 角色管理-修改 场景: 修改成功 标题: 修改角色名称/排序/备注
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'roleName': 'at_role_api_new', 'roleKey': 'at_role:api', 'roleSort': 60, 'status': '0', 'menuIds': [1], 'remark': '修改后'}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:52 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(at_role_api_new) == 预期结果(at_role_api_new)
+PASSED                                                                   [ 53%]
+testcases/test_runner.py::TestRunner::test_case[case17] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 18 模块: 角色管理-修改 场景: 名称重复 标题: 改成已有角色名称失败
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'roleName': '超级管理员', 'roleKey': 'at_role:api', 'roleSort': 60, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"修改角色'超级管理员'失败，角色名称已存在","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 56%]
+testcases/test_runner.py::TestRunner::test_case[case18] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 19 模块: 角色管理-修改 场景: 超管保护 标题: 修改 roleId=1 被拒绝
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': 1, 'roleName': '超级管理员', 'roleKey': 'admin', 'roleSort': 1, 'status': '0', 'menuIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"不允许操作超级管理员角色","code":500}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 59%]
+testcases/test_runner.py::TestRunner::test_case[case19] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 20 模块: 角色管理-数据权限 场景: 全部数据 标题: 设置全部数据权限
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/dataScope', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'dataScope': '1', 'deptIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:52 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(1) == 预期结果(1)
+PASSED                                                                   [ 62%]
+testcases/test_runner.py::TestRunner::test_case[case20] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 21 模块: 角色管理-数据权限 场景: 自定义部门 标题: 设置自定义部门 103
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/dataScope', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'dataScope': '2', 'deptIds': [103]}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 65%]
+testcases/test_runner.py::TestRunner::test_case[case21] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 22 模块: 角色管理-数据权限 场景: 本部门 标题: 设置本部门数据权限
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/dataScope', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'dataScope': '3', 'deptIds': []}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:52 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(3) == 预期结果(3)
+PASSED                                                                   [ 68%]
+testcases/test_runner.py::TestRunner::test_case[case22] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 23 模块: 角色管理-状态 场景: 停用 标题: 停用角色
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/changeStatus', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'status': '1'}, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:52 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(1) == 预期结果(1)
+PASSED                                                                   [ 71%]
+testcases/test_runner.py::TestRunner::test_case[case23] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:52 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 24 模块: 角色管理-分配用户 场景: 授权用户 标题: 给 userId=2 分配角色
+2026-12-14 14:15:52 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/authUser/selectAll', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'roleId': '110', 'userIds': '2'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:52 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:52 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 75%]
+testcases/test_runner.py::TestRunner::test_case[case24] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 25 模块: 角色管理-分配用户 场景: 已分配列表 标题: 查询角色已分配用户
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/authUser/allocatedList', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': {'pageNum': 1, 'pageSize': 10, 'roleId': '110'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"total":1,"rows":[{"createBy":null,"createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"userId":2,"deptId":105,"userName":"ry","nickName":"若依","email":"ry@qq.com","phonenumber":"15666666666","sex":null,"avatar":null,"status":"0","delFlag":null,"loginIp":null,"loginDate":null,"pwdUpdateDate":null,"dept":{"createBy":null,"createTime":null,"updateBy":null,"updateTime":null,"remark":null,"deptId":105,"parentId":null,"ancestors":null,"deptName":null,"orderNum":null,"leader":null,"phone":null,"email":null,"status":null,"delFlag":null,"parentName":null,"children":[]},"roles":[],"roleIds":null,"postIds":null,"roleId":null,"admin":false}],"code":200,"msg":"查询成功"}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 78%]
+testcases/test_runner.py::TestRunner::test_case[case25] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 27 模块: 角色管理-删除 场景: 有用户不能删 标题: 删除已分配角色失败
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/role/110', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"at_role_api_new已分配,不能删除","code":500}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 81%]
+testcases/test_runner.py::TestRunner::test_case[case26] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 26 模块: 角色管理-分配用户 场景: 取消授权 标题: 取消 userId=2 的角色
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/authUser/cancel', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleId': '110', 'userId': 2}, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 84%]
+testcases/test_runner.py::TestRunner::test_case[case27] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 28 模块: 角色管理-删除 场景: 删除成功 标题: 删除未分配角色
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/role/110', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+2026-12-14 14:15:53 asserts.py       [函数:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC响应断言: 实际结果(2) == 预期结果(2)
+PASSED                                                                   [ 87%]
+testcases/test_runner.py::TestRunner::test_case[case28] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 29 模块: 角色管理-删除 场景: 不存在 标题: 删除不存在 roleId 失败
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/role/99999999', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作失败","code":500}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
+PASSED                                                                   [ 90%]
+testcases/test_runner.py::TestRunner::test_case[case29] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 30 模块: 角色管理-权限 场景: 未登录 标题: 不带 token 查询角色列表
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/list', 'headers': None, 'params': {'pageNum': 1, 'pageSize': 10}, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"请求访问：/system/role/list，认证失败，无法访问系统资源","code":401}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(401) == 预期结果(401)
+PASSED                                                                   [ 93%]
+testcases/test_runner.py::TestRunner::test_case[case30] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 31 模块: 角色管理-菜单 场景: 菜单树 标题: 查询角色菜单树
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/menu/roleMenuTreeselect/2', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"menus":[{"id":1,"label":"系统管理","disabled":false,"children":[{"id":100,"label":"用户管理","disabled":false,"children":[{"id":1000,"label":"用户查询","disabled":false},{"id":1001,"label":"用户新增","disabled":false},{"id":1002,"label":"用户修改","disabled":false},{"id":1003,"label":"用户删除","disabled":false},{"id":1004,"label":"用户导出","disabled":false},{"id":1005,"label":"用户导入","disabled":false},{"id":1006,"label":"重置密码","disabled":false}]},{"id":101,"label":"角色管理","disabled":false,"children":[{"id":1007,"label":"角色查询","disabled":false},{"id":1008,"label":"角色新增","disabled":false},{"id":1009,"label":"角色修改","disabled":false},{"id":1010,"label":"角色删除","disabled":false},{"id":1011,"label":"角色导出","disabled":false}]},{"id":102,"label":"菜单管理","disabled":false,"children":[{"id":1012,"label":"菜单查询","disabled":false},{"id":1013,"label":"菜单新增","disabled":false},{"id":1014,"label":"菜单修改","disabled":false},{"id":1015,"label":"菜单删除","disabled":false}]},{"id":103,"label":"部门管理","disabled":false,"children":[{"id":1016,"label":"部门查询","disabled":false},{"id":1017,"label":"部门新增","disabled":false},{"id":1018,"label":"部门修改","disabled":false},{"id":1019,"label":"部门删除","disabled":false}]},{"id":104,"label":"岗位管理","disabled":false,"children":[{"id":1020,"label":"岗位查询","disabled":false},{"id":1021,"label":"岗位新增","disabled":false},{"id":1022,"label":"岗位修改","disabled":false},{"id":1023,"label":"岗位删除","disabled":false},{"id":1024,"label":"岗位导出","disabled":false}]},{"id":105,"label":"字典管理","disabled":false,"children":[{"id":1025,"label":"字典查询","disabled":false},{"id":1026,"label":"字典新增","disabled":false},{"id":1027,"label":"字典修改","disabled":false},{"id":1028,"label":"字典删除","disabled":false},{"id":1029,"label":"字典导出","disabled":false}]},{"id":106,"label":"参数设置","disabled":false,"children":[{"id":1030,"label":"参数查询","disabled":false},{"id":1031,"label":"参数新增","disabled":false},{"id":1032,"label":"参数修改","disabled":false},{"id":1033,"label":"参数删除","disabled":false},{"id":1034,"label":"参数导出","disabled":false}]},{"id":107,"label":"通知公告","disabled":false,"children":[{"id":1035,"label":"公告查询","disabled":false},{"id":1036,"label":"公告新增","disabled":false},{"id":1037,"label":"公告修改","disabled":false},{"id":1038,"label":"公告删除","disabled":false}]},{"id":108,"label":"日志管理","disabled":false,"children":[{"id":500,"label":"操作日志","disabled":false,"children":[{"id":1039,"label":"操作查询","disabled":false},{"id":1040,"label":"操作删除","disabled":false},{"id":1041,"label":"日志导出","disabled":false}]},{"id":501,"label":"登录日志","disabled":false,"children":[{"id":1042,"label":"登录查询","disabled":false},{"id":1043,"label":"登录删除","disabled":false},{"id":1044,"label":"日志导出","disabled":false},{"id":1045,"label":"账户解锁","disabled":false}]}]}]},{"id":2,"label":"系统监控","disabled":false,"children":[{"id":109,"label":"在线用户","disabled":false,"children":[{"id":1046,"label":"在线查询","disabled":false},{"id":1047,"label":"批量强退","disabled":false},{"id":1048,"label":"单条强退","disabled":false}]},{"id":110,"label":"定时任务","disabled":false,"children":[{"id":1049,"label":"任务查询","disabled":false},{"id":1050,"label":"任务新增","disabled":false},{"id":1051,"label":"任务修改","disabled":false},{"id":1052,"label":"任务删除","disabled":false},{"id":1053,"label":"状态修改","disabled":false},{"id":1054,"label":"任务导出","disabled":false}]},{"id":111,"label":"数据监控","disabled":false},{"id":112,"label":"服务监控","disabled":false},{"id":113,"label":"缓存监控","disabled":false},{"id":114,"label":"缓存列表","disabled":false}]},{"id":3,"label":"系统工具","disabled":false,"children":[{"id":115,"label":"表单构建","disabled":false},{"id":116,"label":"代码生成","disabled":false,"children":[{"id":1055,"label":"生成查询","disabled":false},{"id":1056,"label":"生成修改","disabled":false},{"id":1057,"label":"生成删除","disabled":false},{"id":1058,"label":"导入代码","disabled":false},{"id":1059,"label":"预览代码","disabled":false},{"id":1060,"label":"生成代码","disabled":false}]},{"id":117,"label":"系统接口","disabled":false}]},{"id":4,"label":"若依官网","disabled":false}],"checkedKeys":[4,111,112,113,114,115,117,1000,1001,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,1014,1015,1016,1017,1018,1019,1020,1021,1022,1023,1024,1025,1026,1027,1028,1029,1030,1031,1032,1033,1034,1035,1036,1037,1038,1046,1047,1048,1049,1050,1051,1052,1053,1054,1055,1056,1057,1058,1059,1060,1039,1040,1041,1042,1043,1044,1045]}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [ 96%]
+testcases/test_runner.py::TestRunner::test_case[case31] 
+-------------------------------- live log call --------------------------------
+2026-12-14 14:15:53 test_runner.py   [函数:test_case         ] [line:40 ] INFO -- 0.用例ID: 32 模块: 角色管理-菜单 场景: 部门树 标题: 查询角色部门树
+2026-12-14 14:15:53 analyse_case.py  [函数:analyse_case      ] [line:28 ] INFO -- 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/role/deptTree/2', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 14:15:53 send_request.py  [函数:send_http_request ] [line:13 ] INFO -- 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"depts":[{"id":100,"label":"若依科技","disabled":false,"children":[{"id":101,"label":"深圳总公司","disabled":false,"children":[{"id":103,"label":"研发部门","disabled":false},{"id":104,"label":"市场部门","disabled":false},{"id":105,"label":"测试部门","disabled":false},{"id":106,"label":"财务部门","disabled":false},{"id":107,"label":"运维部门","disabled":false}]},{"id":102,"label":"长沙分公司","disabled":false,"children":[{"id":108,"label":"市场部门","disabled":false},{"id":109,"label":"财务部门","disabled":false}]}]}],"checkedKeys":[105]}
+2026-12-14 14:15:53 asserts.py       [函数:http_assert       ] [line:13 ] INFO -- 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+PASSED                                                                   [100%]
+
+================================== FAILURES ===================================
+________________________ TestRunner.test_case[case13] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x000002144A86EB60>
+case = {'id': 14, 'feature': '角色管理-新增', 'story': '角色顺序负数', 'title': 'roleSort=-1 应拒绝（缺陷验证）', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # 在类中引用全局变量（建立测试函数内外all变量的对应关系）
+        all = self.all
+    
+        # 根据 all 的值渲染 {{变量}}，再解析回 dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # 初始化allure报告
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.测试用例的描述信息日志
+        logging.info(f"0.用例ID: {case['id']} 模块: {case['feature']} 场景: {case['story']} 标题: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '登录成功'}
+    
+        # 核心步骤1：解析请求数据
+        result_data = analyse_case(case=case)
+        # 数据解析：1.url不存在 2.部分字符串的值需变为字典 3.预期结果这个参数不能在请求中传输，会报错
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # 核心步骤2：发起请求，得到响应结果
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # 核心步骤3：处理断言
+        # 响应断言
+        # assert res.json()["meta"]["msg"] == case["expected"] # 实际 == 期望
+    
+        # HTTP响应断言
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 14, 'feature': '角色管理-新增', 'story': '角色顺序负数', 'title': 'roleSort=-1 应拒绝（缺陷验证）', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP响应断言")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP响应断言: 实际结果({result}) == 预期结果({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.用例ID: 14 模块: 角色管理-新增 场景: 角色顺序负数 标题: roleSort=-1 应拒绝（缺陷验证）
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': 'at_role_neg', 'roleKey': 'at_role:neg', 'roleSort': -1, 'status': '0', 'menuIds': []}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(500)
+________________________ TestRunner.test_case[case14] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x000002144A7CDC10>
+case = {'id': 15, 'feature': '角色管理-新增', 'story': '名称XSS', 'title': '角色名称含脚本，应转义/拒绝', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # 在类中引用全局变量（建立测试函数内外all变量的对应关系）
+        all = self.all
+    
+        # 根据 all 的值渲染 {{变量}}，再解析回 dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # 初始化allure报告
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.测试用例的描述信息日志
+        logging.info(f"0.用例ID: {case['id']} 模块: {case['feature']} 场景: {case['story']} 标题: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '登录成功'}
+    
+        # 核心步骤1：解析请求数据
+        result_data = analyse_case(case=case)
+        # 数据解析：1.url不存在 2.部分字符串的值需变为字典 3.预期结果这个参数不能在请求中传输，会报错
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # 核心步骤2：发起请求，得到响应结果
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # 核心步骤3：处理断言
+        # 响应断言
+        # assert res.json()["meta"]["msg"] == case["expected"] # 实际 == 期望
+    
+        # HTTP响应断言
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 15, 'feature': '角色管理-新增', 'story': '名称XSS', 'title': '角色名称含脚本，应转义/拒绝', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP响应断言")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP响应断言: 实际结果({result}) == 预期结果({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.用例ID: 15 模块: 角色管理-新增 场景: 名称XSS 标题: 角色名称含脚本，应转义/拒绝
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/role', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMmExN2E4MTYtMWU4ZC00NjA1LTljYmMtNzE4YzI0MzUwZjI4In0.ukPIwq7GzqLTrJ9NTMoS8bxE4I9973bXjiV_9pGzZZNwfB6UAW96tGQdpQf2QYF5hJvGw-LSMnJweTS-x5WDEQ'}, 'params': None, 'data': None, 'json': {'roleName': '<script>alert(1)</script>', 'roleKey': 'at_role:xss', 'roleSort': 10, 'status': '0', 'menuIds': []}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(500)
+=========================== short test summary info ===========================
+FAILED testcases/test_runner.py::TestRunner::test_case[case13] - AssertionError
+FAILED testcases/test_runner.py::TestRunner::test_case[case14] - AssertionError
+======================== 2 failed, 30 passed in 2.45s =========================

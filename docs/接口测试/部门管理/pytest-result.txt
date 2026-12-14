@@ -1,0 +1,545 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 1 ģ��: ��¼ ����: ��¼�ɹ� ����: admin ��¼����ȡ token
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/login', 'headers': None, 'params': None, 'data': None, 'json': {'username': 'admin', 'password': 'admin123'}, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"token":"eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA"}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:45 extractor.py     [����:json_extractor    ] [line:16 ] INFO -- 4.JSON��ȡ������ {"token":"$..token"} ��ȡ���ݣ���ʱȫ�ֱ���Ϊ: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}
+PASSED                                                                   [  3%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 2 ģ��: ���Ź���-��ѯ ����: Ĭ���б� ����: �����б�Ĭ�Ϸ���ȫ������
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":[{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":100,"parentId":0,"ancestors":"0","deptName":"�����Ƽ�","orderNum":0,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":101,"parentId":100,"ancestors":"0,100","deptName":"�����ܹ�˾","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":102,"parentId":100,"ancestors":"0,100","deptName":"��ɳ�ֹ�˾","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":103,"parentId":101,"ancestors":"0,100,101","deptName":"�з�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":104,"parentId":101,"ancestors":"0,100,101","deptName":"�г�����","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":105,"parentId":101,"ancestors":"0,100,101","deptName":"���Բ���","orderNum":3,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":106,"parentId":101,"ancestors":"0,100,101","deptName":"������","orderNum":4,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":107,"parentId":101,"ancestors":"0,100,101","deptName":"��ά����","orderNum":5,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":108,"parentId":102,"ancestors":"0,100,102","deptName":"�г�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":109,"parentId":102,"ancestors":"0,100,102","deptName":"������","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]}]}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [  6%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 3 ģ��: ���Ź���-��ѯ ����: ����ģ����ѯ ����: ���������� �г� ��ѯ
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': {'deptName': '�г�'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":[{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":104,"parentId":101,"ancestors":"0,100,101","deptName":"�г�����","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":108,"parentId":102,"ancestors":"0,100,102","deptName":"�г�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]}]}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [  9%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 4 ģ��: ���Ź���-��ѯ ����: ״̬��ѯ ����: ��״̬������ѯ
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': {'status': '0'}, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":[{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":100,"parentId":0,"ancestors":"0","deptName":"�����Ƽ�","orderNum":0,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":101,"parentId":100,"ancestors":"0,100","deptName":"�����ܹ�˾","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":102,"parentId":100,"ancestors":"0,100","deptName":"��ɳ�ֹ�˾","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":103,"parentId":101,"ancestors":"0,100,101","deptName":"�з�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":104,"parentId":101,"ancestors":"0,100,101","deptName":"�г�����","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":105,"parentId":101,"ancestors":"0,100,101","deptName":"���Բ���","orderNum":3,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":106,"parentId":101,"ancestors":"0,100,101","deptName":"������","orderNum":4,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":107,"parentId":101,"ancestors":"0,100,101","deptName":"��ά����","orderNum":5,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":108,"parentId":102,"ancestors":"0,100,102","deptName":"�г�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":109,"parentId":102,"ancestors":"0,100,102","deptName":"������","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]}]}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [ 12%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 5 ģ��: ���Ź���-���� ����: �ų��ڵ� ����: ��ѯ�����б��ų� 101 ���Ӳ���
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list/exclude/101', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":[{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":100,"parentId":0,"ancestors":"0","deptName":"�����Ƽ�","orderNum":0,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":102,"parentId":100,"ancestors":"0,100","deptName":"��ɳ�ֹ�˾","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":108,"parentId":102,"ancestors":"0,100,102","deptName":"�г�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":109,"parentId":102,"ancestors":"0,100,102","deptName":"������","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]}]}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [ 16%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 6 ģ��: ���Ź���-��ѯ ����: ���� ����: ��ѯ�з����� 103 ����
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/103', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":{"createBy":null,"createTime":null,"updateBy":null,"updateTime":null,"remark":null,"deptId":103,"parentId":101,"ancestors":"0,100,101","deptName":"�з�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":null,"parentName":"�����ܹ�˾","children":[]}}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [ 19%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:45 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 7 ģ��: ���Ź���-���� ����: �����ɹ� ����: �������� at_dept_api_parent
+2026-12-14 16:50:45 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_parent', 'orderNum': 10, 'leader': '����', 'phone': '13800000000', 'email': 'at_dept@test.com', 'status': '0'}, 'files': None}
+2026-12-14 16:50:45 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:45 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:45 asserts.py       [����:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC��Ӧ����: ʵ�ʽ��(1) == Ԥ�ڽ��(1)
+2026-12-14 16:50:46 extractor.py     [����:jdbc_extractor    ] [line:25 ] INFO -- 4.JDBC��ȡ������ {"deptId":"select dept_id from sys_dept where dept_name='at_dept_api_parent' and del_flag='0'"} ��ȡ���ݣ���ʱȫ�ֱ���Ϊ: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA', 'deptId': 221}
+PASSED                                                                   [ 22%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 8 ģ��: ���Ź���-���� ����: ͬ������ ����: ͬ�ϼ�����ͬ������ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_parent', 'orderNum': 10, 'leader': '����', 'phone': '13800000000', 'email': 'at_dept@test.com', 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"��������'at_dept_api_parent'ʧ�ܣ����������Ѵ���","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 25%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 9 ģ��: ���Ź���-���� ����: ��ͬ�ϼ�ͬ�� ����: ��ͬ�ϼ�������ͬ�����ųɹ�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_dup', 'orderNum': 11, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [ 29%]
+testcases/test_runner.py::TestRunner::test_case[case9] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 10 ģ��: ���Ź���-���� ����: ����Ϊ�� ����: �ղ������ƴ���ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': '', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�������Ʋ���Ϊ��","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 32%]
+testcases/test_runner.py::TestRunner::test_case[case10] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 11 ģ��: ���Ź���-���� ����: ����31�ַ� ����: 31�ַ�����������ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�������Ƴ��Ȳ��ܳ���30���ַ�","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 35%]
+testcases/test_runner.py::TestRunner::test_case[case11] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 12 ģ��: ���Ź���-���� ����: ������ ����: orderNum=-1 Ӧ�ܾ���ȱ����֤��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_neg', 'orderNum': -1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+FAILED                                                                   [ 38%]
+testcases/test_runner.py::TestRunner::test_case[case12] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 13 ģ��: ���Ź���-���� ����: �绰��ʽ ����: phone=abc Ӧ�ܾ���ȱ����֤��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_badphone', 'orderNum': 1, 'phone': 'abc', 'email': 'ok@test.com', 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+FAILED                                                                   [ 41%]
+testcases/test_runner.py::TestRunner::test_case[case13] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 14 ģ��: ���Ź���-���� ����: �����ʽ ����: �����ʽ�Ƿ�����ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_bademail', 'orderNum': 1, 'email': 'not-an-email', 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ʽ����ȷ","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 45%]
+testcases/test_runner.py::TestRunner::test_case[case14] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 15 ģ��: ���Ź���-���� ����: �ϼ������� ����: parentId=99999999 ����ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 99999999, 'deptName': 'at_dept_api_badparent', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"Cannot invoke \"com.ruoyi.common.core.domain.entity.SysDept.getStatus()\" because \"info\" is null","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 48%]
+testcases/test_runner.py::TestRunner::test_case[case15] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 16 ģ��: ���Ź���-���� ����: ����XSS ����: �������ƺ��ű���Ӧ�ܾ�/ת��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': '<script>alert(1)</script>', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+FAILED                                                                   [ 51%]
+testcases/test_runner.py::TestRunner::test_case[case16] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 17 ģ��: ���Ź���-���� ����: �����Ӳ��� ����: �� at_dept_api_parent �������Ӳ���
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': '221', 'deptName': 'at_dept_api_child', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:46 extractor.py     [����:jdbc_extractor    ] [line:25 ] INFO -- 4.JDBC��ȡ������ {"childId":"select dept_id from sys_dept where dept_name='at_dept_api_child' and del_flag='0'"} ��ȡ���ݣ���ʱȫ�ֱ���Ϊ: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA', 'deptId': 221, 'childId': 226}
+PASSED                                                                   [ 54%]
+testcases/test_runner.py::TestRunner::test_case[case17] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 18 ģ��: ���Ź���-��ѯ ����: ���������� ����: ��ѯ�����ĸ���������
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/221', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":{"createBy":null,"createTime":null,"updateBy":null,"updateTime":null,"remark":null,"deptId":221,"parentId":100,"ancestors":"0,100","deptName":"at_dept_api_parent","orderNum":10,"leader":"����","phone":"13800000000","email":"at_dept@test.com","status":"0","delFlag":null,"parentName":"�����Ƽ�","children":[]}}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [ 58%]
+testcases/test_runner.py::TestRunner::test_case[case18] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 19 ģ��: ���Ź���-�޸� ����: �޸ĳɹ� ����: �޸�����/����/������/�绰/����
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': 100, 'deptName': 'at_dept_api_parent_new', 'orderNum': 88, 'leader': '����', 'phone': '13900000000', 'email': 'at_dept_new@test.com', 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:46 asserts.py       [����:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC��Ӧ����: ʵ�ʽ��(at_dept_api_parent_new) == Ԥ�ڽ��(at_dept_api_parent_new)
+PASSED                                                                   [ 61%]
+testcases/test_runner.py::TestRunner::test_case[case19] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 20 ģ��: ���Ź���-�޸� ����: ͬ������ ����: �޸�Ϊͬ���Ѵ�������ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': 100, 'deptName': 'at_dept_api_dup', 'orderNum': 10, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�޸Ĳ���'at_dept_api_dup'ʧ�ܣ����������Ѵ���","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 64%]
+testcases/test_runner.py::TestRunner::test_case[case20] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 21 ģ��: ���Ź���-�޸� ����: �ϼ�Ϊ�Լ� ����: parentId=deptId ���ܾ�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': '221', 'deptName': 'at_dept_api_parent_new', 'orderNum': 10, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�޸Ĳ���'at_dept_api_parent_new'ʧ�ܣ��ϼ����Ų������Լ�","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 67%]
+testcases/test_runner.py::TestRunner::test_case[case21] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 22 ģ��: ���Ź���-״̬ ����: ͣ�����Ӳ��� ����: �������Ӳ���ʱͣ�ø�����ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': 100, 'deptName': 'at_dept_api_parent_new', 'orderNum': 10, 'status': '1'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�ò��Ű���δͣ�õ��Ӳ��ţ�","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 70%]
+testcases/test_runner.py::TestRunner::test_case[case22] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 23 ģ��: ���Ź���-�޸� ����: �����ڲ��� ����: �޸Ĳ����ڵ� deptId ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': 99999999, 'parentId': 100, 'deptName': 'at_dept_api_notexist', 'orderNum': 1, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"����ʧ��","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 74%]
+testcases/test_runner.py::TestRunner::test_case[case23] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 24 ģ��: ���Ź���-ɾ�� ����: ���Ӳ��� ����: ɾ�����Ӳ��ŵĸ����ű��ܾ�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/dept/221', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����¼�����,������ɾ��","code":601}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(601) == Ԥ�ڽ��(601)
+PASSED                                                                   [ 77%]
+testcases/test_runner.py::TestRunner::test_case[case24] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 25 ģ��: ���Ź���-ɾ�� ����: ɾ��Ҷ�� ����: ɾ��Ҷ���Ӳ��ųɹ�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/dept/226', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:46 asserts.py       [����:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC��Ӧ����: ʵ�ʽ��(2) == Ԥ�ڽ��(2)
+PASSED                                                                   [ 80%]
+testcases/test_runner.py::TestRunner::test_case[case25] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 26 ģ��: ���Ź���-ɾ�� ����: ɾ�������� ����: ɾ�������� deptId ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/dept/99999999', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"����ʧ��","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 83%]
+testcases/test_runner.py::TestRunner::test_case[case26] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 27 ģ��: ���Ź���-���� ����: �������� ����: updateSort �޸� orderNum
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept/updateSort', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptIds': '221', 'orderNums': '77'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+2026-12-14 16:50:46 asserts.py       [����:jdbc_assert       ] [line:24 ] INFO -- 3.JDBC��Ӧ����: ʵ�ʽ��(77) == Ԥ�ڽ��(77)
+PASSED                                                                   [ 87%]
+testcases/test_runner.py::TestRunner::test_case[case27] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 28 ģ��: ���Ź���-���� ����: ����ȱʧ ����: updateSort ȱ�ٲ���ʧ��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept/updateSort', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"Cannot invoke \"String.split(String)\" because the return value of \"java.util.Map.get(Object)\" is null","code":500}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(500) == Ԥ�ڽ��(500)
+PASSED                                                                   [ 90%]
+testcases/test_runner.py::TestRunner::test_case[case28] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 29 ģ��: ���Ź���-�޸� ����: �ϼ�Ϊ�Ӳ��� ����: parentId ָ���Ӳ���Ӧ�ܾ���ȱ����֤��
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': '226', 'deptName': 'at_dept_api_parent_new', 'orderNum': 10, 'status': '0'}, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+FAILED                                                                   [ 93%]
+testcases/test_runner.py::TestRunner::test_case[case29] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 30 ģ��: ���Ź���-Ȩ�� ����: δ��¼ ����: ���� token ��ѯ�����б�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"������ʣ�/system/dept/list����֤ʧ�ܣ��޷�����ϵͳ��Դ","code":401}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(401) == Ԥ�ڽ��(401)
+PASSED                                                                   [ 96%]
+testcases/test_runner.py::TestRunner::test_case[case30] 
+-------------------------------- live log call --------------------------------
+2026-12-14 16:50:46 test_runner.py   [����:test_case         ] [line:40 ] INFO -- 0.����ID: 31 ģ��: ���Ź���-���� ����: �ų������� ����: exclude ������ deptId ���������б�
+2026-12-14 16:50:46 analyse_case.py  [����:analyse_case      ] [line:28 ] INFO -- 1.�����������ݣ���������Ϊ: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/list/exclude/99999999', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': None, 'files': None}
+2026-12-14 16:50:46 send_request.py  [����:send_http_request ] [line:13 ] INFO -- 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200,"data":[{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":100,"parentId":0,"ancestors":"0","deptName":"�����Ƽ�","orderNum":0,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-14 16:50:46","updateBy":null,"updateTime":null,"remark":null,"deptId":223,"parentId":100,"ancestors":"0,100","deptName":"at_dept_api_neg","orderNum":-1,"leader":null,"phone":null,"email":null,"status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":101,"parentId":100,"ancestors":"0,100","deptName":"�����ܹ�˾","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-14 16:50:46","updateBy":null,"updateTime":null,"remark":null,"deptId":224,"parentId":100,"ancestors":"0,100","deptName":"at_dept_api_badphone","orderNum":1,"leader":null,"phone":"abc","email":"ok@test.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-14 16:50:46","updateBy":null,"updateTime":null,"remark":null,"deptId":225,"parentId":100,"ancestors":"0,100","deptName":"alert(1)","orderNum":1,"leader":null,"phone":null,"email":null,"status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":102,"parentId":100,"ancestors":"0,100","deptName":"��ɳ�ֹ�˾","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-14 16:50:46","updateBy":null,"updateTime":null,"remark":null,"deptId":222,"parentId":100,"ancestors":"0,100","deptName":"at_dept_api_dup","orderNum":11,"leader":null,"phone":null,"email":null,"status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":103,"parentId":101,"ancestors":"0,100,101","deptName":"�з�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":104,"parentId":101,"ancestors":"0,100,101","deptName":"�г�����","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":105,"parentId":101,"ancestors":"0,100,101","deptName":"���Բ���","orderNum":3,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":106,"parentId":101,"ancestors":"0,100,101","deptName":"������","orderNum":4,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":107,"parentId":101,"ancestors":"0,100,101","deptName":"��ά����","orderNum":5,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":108,"parentId":102,"ancestors":"0,100,102","deptName":"�г�����","orderNum":1,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-11 12:00:55","updateBy":null,"updateTime":null,"remark":null,"deptId":109,"parentId":102,"ancestors":"0,100,102","deptName":"������","orderNum":2,"leader":"����","phone":"15888888888","email":"ry@qq.com","status":"0","delFlag":"0","parentName":null,"children":[]},{"createBy":"admin","createTime":"2026-12-14 16:50:45","updateBy":null,"updateTime":null,"remark":null,"deptId":221,"parentId":226,"ancestors":"0,100,221,226","deptName":"at_dept_api_parent_new","orderNum":10,"leader":"����","phone":"13900000000","email":"at_dept_new@test.com","status":"0","delFlag":"0","parentName":null,"children":[]}]}
+2026-12-14 16:50:46 asserts.py       [����:http_assert       ] [line:13 ] INFO -- 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(200)
+PASSED                                                                   [100%]
+
+================================== FAILURES ===================================
+________________________ TestRunner.test_case[case11] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x000002450382A350>
+case = {'id': 12, 'feature': '���Ź���-����', 'story': '������', 'title': 'orderNum=-1 Ӧ�ܾ���ȱ����֤��', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # ����������ȫ�ֱ������������Ժ�������all�����Ķ�Ӧ��ϵ��
+        all = self.all
+    
+        # ���� all ��ֵ��Ⱦ {{����}}���ٽ����� dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # ��ʼ��allure����
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.����������������Ϣ��־
+        logging.info(f"0.����ID: {case['id']} ģ��: {case['feature']} ����: {case['story']} ����: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '��¼�ɹ�'}
+    
+        # ���Ĳ���1��������������
+        result_data = analyse_case(case=case)
+        # ���ݽ�����1.url������ 2.�����ַ�����ֵ���Ϊ�ֵ� 3.Ԥ�ڽ��������������������д��䣬�ᱨ��
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # ���Ĳ���2���������󣬵õ���Ӧ���
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # ���Ĳ���3����������
+        # ��Ӧ����
+        # assert res.json()["meta"]["msg"] == case["expected"] # ʵ�� == ����
+    
+        # HTTP��Ӧ����
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 12, 'feature': '���Ź���-����', 'story': '������', 'title': 'orderNum=-1 Ӧ�ܾ���ȱ����֤��', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP��Ӧ����")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP��Ӧ����: ʵ�ʽ��({result}) == Ԥ�ڽ��({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.����ID: 12 ģ��: ���Ź���-���� ����: ������ ����: orderNum=-1 Ӧ�ܾ���ȱ����֤��
+INFO     root:analyse_case.py:28 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_neg', 'orderNum': -1, 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+INFO     root:asserts.py:13 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+________________________ TestRunner.test_case[case12] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x000002450382A5F0>
+case = {'id': 13, 'feature': '���Ź���-����', 'story': '�绰��ʽ', 'title': 'phone=abc Ӧ�ܾ���ȱ����֤��', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # ����������ȫ�ֱ������������Ժ�������all�����Ķ�Ӧ��ϵ��
+        all = self.all
+    
+        # ���� all ��ֵ��Ⱦ {{����}}���ٽ����� dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # ��ʼ��allure����
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.����������������Ϣ��־
+        logging.info(f"0.����ID: {case['id']} ģ��: {case['feature']} ����: {case['story']} ����: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '��¼�ɹ�'}
+    
+        # ���Ĳ���1��������������
+        result_data = analyse_case(case=case)
+        # ���ݽ�����1.url������ 2.�����ַ�����ֵ���Ϊ�ֵ� 3.Ԥ�ڽ��������������������д��䣬�ᱨ��
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # ���Ĳ���2���������󣬵õ���Ӧ���
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # ���Ĳ���3����������
+        # ��Ӧ����
+        # assert res.json()["meta"]["msg"] == case["expected"] # ʵ�� == ����
+    
+        # HTTP��Ӧ����
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 13, 'feature': '���Ź���-����', 'story': '�绰��ʽ', 'title': 'phone=abc Ӧ�ܾ���ȱ����֤��', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP��Ӧ����")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP��Ӧ����: ʵ�ʽ��({result}) == Ԥ�ڽ��({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.����ID: 13 ģ��: ���Ź���-���� ����: �绰��ʽ ����: phone=abc Ӧ�ܾ���ȱ����֤��
+INFO     root:analyse_case.py:28 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_badphone', 'orderNum': 1, 'phone': 'abc', 'email': 'ok@test.com', 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+INFO     root:asserts.py:13 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+________________________ TestRunner.test_case[case15] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x00000245036EE750>
+case = {'id': 16, 'feature': '���Ź���-����', 'story': '����XSS', 'title': '�������ƺ��ű���Ӧ�ܾ�/ת��', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # ����������ȫ�ֱ������������Ժ�������all�����Ķ�Ӧ��ϵ��
+        all = self.all
+    
+        # ���� all ��ֵ��Ⱦ {{����}}���ٽ����� dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # ��ʼ��allure����
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.����������������Ϣ��־
+        logging.info(f"0.����ID: {case['id']} ģ��: {case['feature']} ����: {case['story']} ����: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '��¼�ɹ�'}
+    
+        # ���Ĳ���1��������������
+        result_data = analyse_case(case=case)
+        # ���ݽ�����1.url������ 2.�����ַ�����ֵ���Ϊ�ֵ� 3.Ԥ�ڽ��������������������д��䣬�ᱨ��
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # ���Ĳ���2���������󣬵õ���Ӧ���
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # ���Ĳ���3����������
+        # ��Ӧ����
+        # assert res.json()["meta"]["msg"] == case["expected"] # ʵ�� == ����
+    
+        # HTTP��Ӧ����
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 16, 'feature': '���Ź���-����', 'story': '����XSS', 'title': '�������ƺ��ű���Ӧ�ܾ�/ת��', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP��Ӧ����")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP��Ӧ����: ʵ�ʽ��({result}) == Ԥ�ڽ��({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.����ID: 16 ģ��: ���Ź���-���� ����: ����XSS ����: �������ƺ��ű���Ӧ�ܾ�/ת��
+INFO     root:analyse_case.py:28 1.�����������ݣ���������Ϊ: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': '<script>alert(1)</script>', 'orderNum': 1, 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+INFO     root:asserts.py:13 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+________________________ TestRunner.test_case[case28] _________________________
+
+self = <testcases.test_runner.TestRunner object at 0x000002450385F750>
+case = {'id': 29, 'feature': '���Ź���-�޸�', 'story': '�ϼ�Ϊ�Ӳ���', 'title': 'parentId ָ���Ӳ���Ӧ�ܾ���ȱ����֤��', ...}
+
+    @pytest.mark.parametrize("case", data)
+    def test_case(self, case):
+    
+        # ����������ȫ�ֱ������������Ժ�������all�����Ķ�Ӧ��ϵ��
+        all = self.all
+    
+        # ���� all ��ֵ��Ⱦ {{����}}���ٽ����� dict
+        case = parse_case_dict(Template(str(case)).render(all))
+    
+        # ��ʼ��allure����
+        allure_init(case=case)
+        # allure.dynamic.feature(case["feature"])
+        # allure.dynamic.story(case["story"])
+        # allure.dynamic.title(case["title"])
+        # allure.dynamic.title(f"ID:{case['id']} -- {case['title']}")
+    
+        #0.����������������Ϣ��־
+        logging.info(f"0.����ID: {case['id']} ģ��: {case['feature']} ����: {case['story']} ����: {case['title']}")
+        # print(case) # {'method': 'post', 'path': '/login', 'headers': None, 'params': None, 'data': '{"username": "admin", "password": "123456"}', 'json': None, 'files': None, 'expected': '��¼�ɹ�'}
+    
+        # ���Ĳ���1��������������
+        result_data = analyse_case(case=case)
+        # ���ݽ�����1.url������ 2.�����ַ�����ֵ���Ϊ�ֵ� 3.Ԥ�ڽ��������������������д��䣬�ᱨ��
+        # method = case["method"]
+        # url = "http://192.168.10.131:8888/api/private/v1" + case["path"]
+        # headers = eval(case["headers"]) if isinstance(case["headers"], str) else None
+        # params = eval(case["params"]) if isinstance(case["params"], str) else None
+        # data = eval(case["data"]) if isinstance(case["data"], str) else None
+        # json = eval(case["json"]) if isinstance(case["json"], str) else None
+        # files = eval(case["files"]) if isinstance(case["files"], str) else None
+        #
+        # result_data = {
+        #     "method": method,
+        #     "url": url,
+        #     "headers": headers,
+        #     "params": params,
+        #     "data": data,
+        #     "json": json,
+        #     "files": files
+        # }
+    
+        # ���Ĳ���2���������󣬵õ���Ӧ���
+        # res = requests.request(**result_data)
+        res = send_http_request(**result_data)
+    
+        # ���Ĳ���3����������
+        # ��Ӧ����
+        # assert res.json()["meta"]["msg"] == case["expected"] # ʵ�� == ����
+    
+        # HTTP��Ӧ����
+>       http_assert(case, res)
+
+testcases\test_runner.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+case = {'id': 29, 'feature': '���Ź���-�޸�', 'story': '�ϼ�Ϊ�Ӳ���', 'title': 'parentId ָ���Ӳ���Ӧ�ܾ���ȱ����֤��', ...}
+res = <Response [200]>
+
+    @allure.step("3.HTTP��Ӧ����")
+    def http_assert(case, res):
+        if case["check"]:
+            result = jsonpath.jsonpath(res.json(), case["check"])[0]
+            logging.info(f"3.HTTP��Ӧ����: ʵ�ʽ��({result}) == Ԥ�ڽ��({case['expected']})")
+>           assert result == case["expected"]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           AssertionError
+
+utils\asserts.py:14: AssertionError
+------------------------------ Captured log call ------------------------------
+INFO     root:test_runner.py:40 0.����ID: 29 ģ��: ���Ź���-�޸� ����: �ϼ�Ϊ�Ӳ��� ����: parentId ָ���Ӳ���Ӧ�ܾ���ȱ����֤��
+INFO     root:analyse_case.py:28 1.�����������ݣ���������Ϊ: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMDEwNzZhNjgtM2QxZi00Mzk4LWFjMzYtNGQ1Mzc2YmE5NTFmIn0.finFZuimcRuRI-KbTtirkB20PU9x3rSWgUjj5MqnKUs8qa-8CSLFkrfdZEP2XU1nfdt3kQErEUxpihL3q7UjYA'}, 'params': None, 'data': None, 'json': {'deptId': '221', 'parentId': '226', 'deptName': 'at_dept_api_parent_new', 'orderNum': 10, 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.����HTTP������Ӧ�ı�Ϊ: {"msg":"�����ɹ�","code":200}
+INFO     root:asserts.py:13 3.HTTP��Ӧ����: ʵ�ʽ��(200) == Ԥ�ڽ��(500)
+=========================== short test summary info ===========================
+FAILED testcases/test_runner.py::TestRunner::test_case[case11] - AssertionError
+FAILED testcases/test_runner.py::TestRunner::test_case[case12] - AssertionError
+FAILED testcases/test_runner.py::TestRunner::test_case[case15] - AssertionError
+FAILED testcases/test_runner.py::TestRunner::test_case[case28] - AssertionError
+======================== 4 failed, 27 passed in 2.23s =========================

@@ -21,10 +21,24 @@ ruoyi-repo/
 ├─ backend/                 RuoYi 后端源码
 ├─ frontend/                RuoYi 前端源码
 ├─ docs/
-│  ├─ 功能测试/             脑图、测试计划、用例、缺陷、测试点评审
-│  ├─ 接口测试/             接口框架 + 用户管理接口用例 + 执行结果
-│  ├─ UI测试/               KDT UI 框架 + 用户管理 UI 用例 + 执行结果
-│  └─ 性能测试/             JMeter 脚本、造数 SQL、性能报告、监控数据
+│  ├─ 功能测试/
+│  │  ├─ 用户管理/           测试计划、测试点、XMind、执行结果、导入导出
+│  │  ├─ 角色管理/
+│  │  ├─ 部门管理/
+│  │  └─ 菜单管理/
+│  ├─ 接口测试/
+│  │  ├─ 用户管理/           34 条用例 + 执行结果
+│  │  ├─ 角色管理/
+│  │  ├─ 部门管理/
+│  │  ├─ 菜单管理/
+│  │  └─ api-automatic-frame-demo/   共享接口框架
+│  ├─ UI测试/
+│  │  ├─ 用户管理/           13 条 KDT 用例 + 执行结果
+│  │  ├─ 角色管理/
+│  │  ├─ 部门管理/
+│  │  ├─ 菜单管理/
+│  │  └─ web-auto-frame-demo-test/   共享 KDT 框架
+│  └─ 性能测试/              JMeter 脚本、造数 SQL、性能报告、监控数据
 ├─ api-automation/          通用接口自动化模板（Excel 驱动）
 ├─ ui-automation-kdt/       通用 KDT UI 模板
 └─ ui-automation-po/        通用 PO UI 模板
@@ -32,9 +46,9 @@ ruoyi-repo/
 
 ## 文档入口
 
-- 功能测试：[测试计划](docs/功能测试/测试计划.md)、[测试点评审](docs/功能测试/测试点评审.md)、[测试点说明](docs/功能测试/测试点梳理说明.md)
-- 接口测试：[框架说明](docs/接口测试/api-automatic-frame-demo/README.md)、[执行结果](docs/接口测试/api-automatic-frame-demo/report/summary.md)
-- UI 测试：[KDT 框架说明](docs/UI测试/README.md)、[执行结果](docs/UI测试/web-auto-frame-demo-test/report/summary.md)
+- 功能测试：[用户管理测试计划](docs/功能测试/用户管理/测试计划.md)、[测试点评审](docs/功能测试/用户管理/测试点评审.md)、[测试点说明](docs/功能测试/用户管理/测试点梳理说明.md)
+- 接口测试：[框架说明](docs/接口测试/api-automatic-frame-demo/README.md)、[用户管理执行结果](docs/接口测试/用户管理/README.md)
+- UI 测试：[KDT 框架说明](docs/UI测试/README.md)、[用户管理执行结果](docs/UI测试/用户管理/README.md)
 - 性能测试：[测试报告](docs/性能测试/测试报告.md)、[JMeter 说明](docs/性能测试/README.md)
 
 ## 缺陷摘要

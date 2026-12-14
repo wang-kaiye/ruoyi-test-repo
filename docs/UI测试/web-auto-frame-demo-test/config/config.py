@@ -1,4 +1,6 @@
 # 浏览器相关配置
+import os
+
 BROWSER_TYPE = "chrome"
 # local: 用本地 driver；auto: 用 Selenium Manager 自动匹配驱动
 DRIVER_TYPE = "local"
@@ -10,7 +12,7 @@ HEADLESS = False
 BASE_URL = "http://127.0.0.1:80"
 
 # UI 用例
-EXCEL_FILE = "./data/若依用户管理UI用例.xlsx"
+EXCEL_FILE = os.getenv("UI_EXCEL_FILE", "./data/若依用户管理UI用例.xlsx")
 
 # 本地 MySQL（清理测试数据用）
 DB_HOST = "127.0.0.1"
