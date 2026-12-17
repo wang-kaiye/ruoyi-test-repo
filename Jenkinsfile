@@ -20,6 +20,7 @@ pipeline {
                     python3 -m venv .venv
                     . .venv/bin/activate
                     pip install -q -r docs/接口测试/api-automatic-frame-demo/requirements.txt
+                    pip install -q "urllib3<2"
                     cd docs/接口测试/api-automatic-frame-demo
                     BASE_URL=http://127.0.0.1:8081 \
                     DB_PORT=3307 \
