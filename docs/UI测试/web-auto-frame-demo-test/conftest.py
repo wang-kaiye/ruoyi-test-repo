@@ -29,6 +29,16 @@ def _cleanup():
     cur.execute("delete from sys_user_post where user_id in (select user_id from sys_user where user_name like 'at_ui_dept%')")
     cur.execute("delete from sys_user where user_name like 'at_ui_dept%'")
     cur.execute("delete from sys_dept where dept_name like 'at_ui_dept%'")
+    # 菜单 / 字典 / 通知 / 定时任务 UI 自动化测试数据
+    cur.execute("delete from sys_role_menu where menu_id in (select menu_id from sys_menu where menu_name like 'at_ui_menu%')")
+    cur.execute("delete from sys_menu where menu_name like 'at_ui_menu%'")
+    cur.execute("delete from sys_dict_data where dict_type like 'at_ui_dict%'")
+    cur.execute("delete from sys_dict_data where dict_label like 'at_ui_dict%'")
+    cur.execute("delete from sys_dict_type where dict_type like 'at_ui_dict%'")
+    cur.execute("delete from sys_notice_read where notice_id in (select notice_id from sys_notice where notice_title like 'at_ui_notice%')")
+    cur.execute("delete from sys_notice where notice_title like 'at_ui_notice%'")
+    cur.execute("delete from sys_job_log where job_name like 'at_ui_job%'")
+    cur.execute("delete from sys_job where job_name like 'at_ui_job%'")
     cur.close()
     conn.close()
 

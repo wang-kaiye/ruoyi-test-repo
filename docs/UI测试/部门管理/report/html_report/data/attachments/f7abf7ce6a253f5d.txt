@@ -1,0 +1,8 @@
+INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
+INFO     root:test_runner.py:36 用例ID: ui_dept_003 模块: 部门管理 场景: 查询空结果 标题: 查询不存在部门显示暂无数据
+INFO     root:keywords_utils.py:15 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第3步: 输入不存在部门 - 数据(zzz_no_dept) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+INFO     root:keywords_utils.py:15 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+INFO     root:keywords_utils.py:15 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+INFO     root:assert_keywords.py:70 元素(xpath, //*[contains(.,'暂无数据')]) 存在

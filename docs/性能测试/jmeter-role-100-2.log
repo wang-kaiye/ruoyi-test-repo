@@ -1,0 +1,456 @@
+2026-12-14 20:06:02,124 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-14 20:06:02,136 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-12-14 20:06:02,137 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-12-14 20:06:02,143 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-14 20:06:02,143 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-14 20:06:02,144 INFO o.a.j.JMeter: java.version=1.8.0_211
+2026-12-14 20:06:02,144 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-14 20:06:02,144 INFO o.a.j.JMeter: os.name=Windows 10
+2026-12-14 20:06:02,144 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-14 20:06:02,144 INFO o.a.j.JMeter: os.version=10.0
+2026-12-14 20:06:02,145 INFO o.a.j.JMeter: file.encoding=GBK
+2026-12-14 20:06:02,145 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-14 20:06:02,145 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-14 20:06:02,145 INFO o.a.j.JMeter: Available Processors =16
+2026-12-14 20:06:02,147 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-14 20:06:02,148 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-14 20:06:02,148 INFO o.a.j.JMeter: JMeterHome=E:\develop\Jmeter\apache-jmeter-5.6.3
+2026-12-14 20:06:02,148 INFO o.a.j.JMeter: user.dir  =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-14 20:06:02,148 INFO o.a.j.JMeter: PWD       =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-14 20:06:07,104 INFO o.a.j.JMeter: IP: 192.168.10.1 Name: LAPTOP-IVK0J8K6 FullName: LAPTOP-IVK0J8K6
+2026-12-14 20:06:07,117 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2'
+2026-12-14 20:06:07,119 INFO o.a.j.s.FileServer: Default base='E:\develop\Jmeter\apache-jmeter-5.6.3\bin'
+2026-12-14 20:06:07,120 INFO o.a.j.s.FileServer: Set new base='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx'
+2026-12-14 20:06:07,225 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-14 20:06:07,237 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-14 20:06:07,241 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-14 20:06:07,246 INFO o.a.j.s.SaveService: Loading file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx\role-list-100.jmx
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-14 20:06:07,298 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-14 20:06:07,582 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-14 20:06:07,586 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-14 20:06:07,586 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-2.jtl
+2026-12-14 20:06:07,587 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: E:\develop\Jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-14 20:06:07,587 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-14 20:06:07,591 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-14 20:06:07,594 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-14 20:06:07,595 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-14 20:06:07,597 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,597 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,597 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,598 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-14 20:06:07,599 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-14 20:06:07,599 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-14 20:06:07,599 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-14 20:06:07,600 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-14 20:06:07,600 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-14 20:06:07,600 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-14 20:06:07,607 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-14 20:06:07,607 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-14 20:06:07,607 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-14 20:06:07,612 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-14 20:06:07,612 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-14 20:06:07,985 INFO o.a.j.JMeter: Running test (1797249967985)
+2026-12-14 20:06:07,987 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-14 20:06:07,987 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : setUp-登录获取token 
+2026-12-14 20:06:07,987 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group setUp-登录获取token.
+2026-12-14 20:06:07,987 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-14 20:06:07,987 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-14 20:06:07,991 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-14 20:06:07,991 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-14 20:06:07,994 INFO o.a.j.t.JMeterThread: Thread started: setUp-登录获取token 1-1
+2026-12-14 20:06:08,013 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-IVK0J8K6
+2026-12-14 20:06:08,019 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-14 20:06:08,021 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-14 20:06:08,021 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-14 20:06:08,021 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-14 20:06:08,021 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-14 20:06:08,731 INFO o.a.j.t.JMeterThread: Thread is done: setUp-登录获取token 1-1
+2026-12-14 20:06:08,731 INFO o.a.j.t.JMeterThread: Thread finished: setUp-登录获取token 1-1
+2026-12-14 20:06:08,732 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-14 20:06:08,780 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 压测-角色列表查询
+2026-12-14 20:06:08,781 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group 压测-角色列表查询.
+2026-12-14 20:06:08,781 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-14 20:06:08,781 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=30 delayedStart=false
+2026-12-14 20:06:08,783 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-1
+2026-12-14 20:06:08,811 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-14 20:06:08,811 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-14 20:06:09,091 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-2
+2026-12-14 20:06:09,383 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-3
+2026-12-14 20:06:09,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-4
+2026-12-14 20:06:09,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-5
+2026-12-14 20:06:10,281 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-6
+2026-12-14 20:06:10,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-7
+2026-12-14 20:06:10,883 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-8
+2026-12-14 20:06:11,183 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-9
+2026-12-14 20:06:11,483 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-10
+2026-12-14 20:06:11,783 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-11
+2026-12-14 20:06:12,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-12
+2026-12-14 20:06:12,393 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-13
+2026-12-14 20:06:12,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-14
+2026-12-14 20:06:12,981 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-15
+2026-12-14 20:06:13,282 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-16
+2026-12-14 20:06:13,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-17
+2026-12-14 20:06:13,881 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-18
+2026-12-14 20:06:14,183 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-19
+2026-12-14 20:06:14,481 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-20
+2026-12-14 20:06:14,781 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-21
+2026-12-14 20:06:15,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-22
+2026-12-14 20:06:15,383 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-23
+2026-12-14 20:06:15,681 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-24
+2026-12-14 20:06:15,981 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-25
+2026-12-14 20:06:16,281 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-26
+2026-12-14 20:06:16,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-27
+2026-12-14 20:06:16,883 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-28
+2026-12-14 20:06:17,182 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-29
+2026-12-14 20:06:17,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-30
+2026-12-14 20:06:17,783 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-31
+2026-12-14 20:06:18,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-32
+2026-12-14 20:06:18,381 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-33
+2026-12-14 20:06:18,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-34
+2026-12-14 20:06:18,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-35
+2026-12-14 20:06:19,283 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-36
+2026-12-14 20:06:19,583 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-37
+2026-12-14 20:06:19,881 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-38
+2026-12-14 20:06:20,182 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-39
+2026-12-14 20:06:20,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-40
+2026-12-14 20:06:20,781 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-41
+2026-12-14 20:06:21,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-42
+2026-12-14 20:06:21,382 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-43
+2026-12-14 20:06:21,681 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-44
+2026-12-14 20:06:21,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-45
+2026-12-14 20:06:22,282 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-46
+2026-12-14 20:06:22,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-47
+2026-12-14 20:06:22,882 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-48
+2026-12-14 20:06:23,182 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-49
+2026-12-14 20:06:23,481 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-50
+2026-12-14 20:06:23,782 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-51
+2026-12-14 20:06:24,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-52
+2026-12-14 20:06:24,381 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-53
+2026-12-14 20:06:24,683 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-54
+2026-12-14 20:06:24,983 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-55
+2026-12-14 20:06:25,282 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-56
+2026-12-14 20:06:25,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-57
+2026-12-14 20:06:25,882 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-58
+2026-12-14 20:06:26,181 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-59
+2026-12-14 20:06:26,483 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-60
+2026-12-14 20:06:26,782 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-61
+2026-12-14 20:06:27,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-62
+2026-12-14 20:06:27,382 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-63
+2026-12-14 20:06:27,695 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-64
+2026-12-14 20:06:27,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-65
+2026-12-14 20:06:28,283 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-66
+2026-12-14 20:06:28,583 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-67
+2026-12-14 20:06:28,881 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-68
+2026-12-14 20:06:29,182 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-69
+2026-12-14 20:06:29,483 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-70
+2026-12-14 20:06:29,782 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-71
+2026-12-14 20:06:30,007 INFO o.a.j.r.Summariser: summary +  27082 in 00:00:22 = 1229.9/s Avg:    27 Min:     4 Max:   187 Err:     0 (0.00%) Active: 71 Started: 71 Finished: 0
+2026-12-14 20:06:30,081 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-72
+2026-12-14 20:06:30,382 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-73
+2026-12-14 20:06:30,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-74
+2026-12-14 20:06:30,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-75
+2026-12-14 20:06:31,283 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-76
+2026-12-14 20:06:31,581 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-77
+2026-12-14 20:06:31,882 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-78
+2026-12-14 20:06:32,182 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-79
+2026-12-14 20:06:32,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-80
+2026-12-14 20:06:32,781 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-81
+2026-12-14 20:06:33,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-82
+2026-12-14 20:06:33,382 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-83
+2026-12-14 20:06:33,681 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-84
+2026-12-14 20:06:33,996 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-85
+2026-12-14 20:06:34,283 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-86
+2026-12-14 20:06:34,581 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-87
+2026-12-14 20:06:34,881 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-88
+2026-12-14 20:06:35,181 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-89
+2026-12-14 20:06:35,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-90
+2026-12-14 20:06:35,782 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-91
+2026-12-14 20:06:36,082 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-92
+2026-12-14 20:06:36,381 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-93
+2026-12-14 20:06:36,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-94
+2026-12-14 20:06:36,983 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-95
+2026-12-14 20:06:37,282 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-96
+2026-12-14 20:06:37,582 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-97
+2026-12-14 20:06:37,882 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-98
+2026-12-14 20:06:38,185 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-99
+2026-12-14 20:06:38,481 INFO o.a.j.t.JMeterThread: Thread started: 压测-角色列表查询 1-100
+2026-12-14 20:07:00,000 INFO o.a.j.r.Summariser: summary +  43192 in 00:00:30 = 1440.0/s Avg:    66 Min:    15 Max:   181 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:07:00,001 INFO o.a.j.r.Summariser: summary =  70274 in 00:00:52 = 1351.0/s Avg:    51 Min:     4 Max:   187 Err:     0 (0.00%)
+2026-12-14 20:07:30,003 INFO o.a.j.r.Summariser: summary +  43146 in 00:00:30 = 1438.1/s Avg:    69 Min:    15 Max:   271 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:07:30,003 INFO o.a.j.r.Summariser: summary = 113420 in 00:01:22 = 1382.9/s Avg:    58 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:08:00,002 INFO o.a.j.r.Summariser: summary +  43390 in 00:00:30 = 1446.4/s Avg:    69 Min:    15 Max:   216 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:08:00,003 INFO o.a.j.r.Summariser: summary = 156810 in 00:01:52 = 1399.9/s Avg:    61 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:08:30,000 INFO o.a.j.r.Summariser: summary +  43005 in 00:00:30 = 1433.5/s Avg:    69 Min:    15 Max:   206 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:08:30,000 INFO o.a.j.r.Summariser: summary = 199815 in 00:02:22 = 1407.0/s Avg:    63 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:09:00,003 INFO o.a.j.r.Summariser: summary +  43084 in 00:00:30 = 1436.0/s Avg:    69 Min:    15 Max:   162 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:09:00,003 INFO o.a.j.r.Summariser: summary = 242899 in 00:02:52 = 1412.1/s Avg:    64 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:09:30,009 INFO o.a.j.r.Summariser: summary +  41823 in 00:00:30 = 1393.8/s Avg:    71 Min:    15 Max:   259 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:09:30,010 INFO o.a.j.r.Summariser: summary = 284722 in 00:03:22 = 1409.3/s Avg:    65 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:10:00,000 INFO o.a.j.r.Summariser: summary +  42979 in 00:00:30 = 1433.1/s Avg:    69 Min:    14 Max:   189 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:10:00,001 INFO o.a.j.r.Summariser: summary = 327701 in 00:03:52 = 1412.4/s Avg:    65 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:10:30,009 INFO o.a.j.r.Summariser: summary +  43256 in 00:00:30 = 1441.5/s Avg:    69 Min:    15 Max:   210 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:10:30,009 INFO o.a.j.r.Summariser: summary = 370957 in 00:04:22 = 1415.7/s Avg:    66 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:11:00,002 INFO o.a.j.r.Summariser: summary +  43156 in 00:00:30 = 1438.9/s Avg:    69 Min:    15 Max:   192 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-14 20:11:00,002 INFO o.a.j.r.Summariser: summary = 414113 in 00:04:52 = 1418.1/s Avg:    66 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:11:08,783 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-3
+2026-12-14 20:11:08,783 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-3
+2026-12-14 20:11:08,787 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-4
+2026-12-14 20:11:08,787 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-4
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-21
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-39
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-7
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-40
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-7
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-21
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-34
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-39
+2026-12-14 20:11:08,797 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-40
+2026-12-14 20:11:08,798 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-34
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-8
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-47
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-1
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-8
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-1
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-11
+2026-12-14 20:11:08,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-2
+2026-12-14 20:11:08,802 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-2
+2026-12-14 20:11:08,802 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-11
+2026-12-14 20:11:08,802 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-47
+2026-12-14 20:11:08,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-10
+2026-12-14 20:11:08,809 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-10
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-15
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-31
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-27
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-83
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-27
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-84
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-83
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-9
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-37
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-31
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-80
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-99
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-15
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-93
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-23
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-61
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-14
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-23
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-99
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-14
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-43
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-80
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-84
+2026-12-14 20:11:08,817 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-43
+2026-12-14 20:11:08,812 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-69
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-37
+2026-12-14 20:11:08,811 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-9
+2026-12-14 20:11:08,817 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-93
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-20
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-28
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-48
+2026-12-14 20:11:08,818 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-20
+2026-12-14 20:11:08,813 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-42
+2026-12-14 20:11:08,818 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-42
+2026-12-14 20:11:08,818 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-28
+2026-12-14 20:11:08,818 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-61
+2026-12-14 20:11:08,817 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-69
+2026-12-14 20:11:08,818 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-48
+2026-12-14 20:11:08,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-33
+2026-12-14 20:11:08,822 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-33
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-78
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-12
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-6
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-49
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-6
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-54
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-22
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-12
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-54
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-49
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-78
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-32
+2026-12-14 20:11:08,823 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-32
+2026-12-14 20:11:08,824 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-22
+2026-12-14 20:11:08,824 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-18
+2026-12-14 20:11:08,824 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-18
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-74
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-74
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-88
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-70
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-95
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-88
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-72
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-70
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-72
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-58
+2026-12-14 20:11:08,825 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-95
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-58
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-29
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-100
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-5
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-16
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-29
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-100
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-16
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-5
+2026-12-14 20:11:08,826 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-92
+2026-12-14 20:11:08,827 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-92
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-30
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-81
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-44
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-96
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-30
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-44
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-35
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-96
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-13
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-64
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-46
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-90
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-46
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-13
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-35
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-64
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-90
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-81
+2026-12-14 20:11:08,835 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-57
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-57
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-65
+2026-12-14 20:11:08,836 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-65
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-53
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-67
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-53
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-56
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-67
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-52
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-94
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-52
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-94
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-91
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-62
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-56
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-62
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-91
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-55
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-97
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-55
+2026-12-14 20:11:08,838 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-97
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-66
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-98
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-59
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-98
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-66
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-24
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-51
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-17
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-51
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-25
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-36
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-17
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-25
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-41
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-24
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-26
+2026-12-14 20:11:08,846 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-59
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-26
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-85
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-86
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-19
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-41
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-36
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-86
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-85
+2026-12-14 20:11:08,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-50
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-19
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-50
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-45
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-89
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-68
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-45
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-89
+2026-12-14 20:11:08,848 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-68
+2026-12-14 20:11:08,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-63
+2026-12-14 20:11:08,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-87
+2026-12-14 20:11:08,849 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-87
+2026-12-14 20:11:08,849 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-63
+2026-12-14 20:11:08,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-38
+2026-12-14 20:11:08,850 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-38
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-77
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-71
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-73
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-75
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-77
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-60
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-76
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-82
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-76
+2026-12-14 20:11:08,854 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-角色列表查询 1-79
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-60
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-75
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-71
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-73
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-79
+2026-12-14 20:11:08,855 INFO o.a.j.t.JMeterThread: Thread finished: 压测-角色列表查询 1-82
+2026-12-14 20:11:08,855 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-14 20:11:08,859 INFO o.a.j.r.Summariser: summary +  12461 in 00:00:09 = 1406.8/s Avg:    71 Min:    16 Max:   205 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-12-14 20:11:08,859 INFO o.a.j.r.Summariser: summary = 426574 in 00:05:01 = 1417.8/s Avg:    66 Min:     4 Max:   271 Err:     0 (0.00%)
+2026-12-14 20:11:08,859 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-14 20:11:08,859 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-14 20:11:08,881 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-14 20:11:13,899 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-14 20:11:13,899 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-14 20:11:13,902 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-14 20:11:13,902 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-14 20:11:13,914 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-14 20:11:13,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-14 20:11:13,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-14 20:11:13,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-14 20:11:14,915 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-14 20:11:14,922 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-14 20:11:14,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-14 20:11:14,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-14 20:11:15,819 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 2986018 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-14 20:11:15,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-14 20:11:15,824 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 6398610 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 1279722 samples
+2026-12-14 20:11:15,828 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 426574 samples
+2026-12-14 20:11:15,829 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 426574 samples produced in 6s 922 ms on channel 0
+2026-12-14 20:11:15,829 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-14 20:11:15,952 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-12-14 20:11:15,953 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-14 20:11:15,953 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-14 20:11:15,954 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-14 20:11:15,955 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2\statistics.json
+2026-12-14 20:11:16,020 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-14 20:11:16,023 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2
+2026-12-14 20:11:16,140 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2, creating folder structure
+2026-12-14 20:11:16,143 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'E:\develop\Jmeter\apache-jmeter-5.6.3\bin\report-template' to 'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2', got message: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2, found non empty folder with following content [E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\role-list-100-html-2\statistics.json], will be ignored
+2026-12-14 20:11:16,593 INFO o.a.j.JMeter: Dashboard generated

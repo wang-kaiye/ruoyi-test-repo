@@ -1,0 +1,758 @@
+2026-12-15 15:35:53,553 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-15 15:35:53,563 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-12-15 15:35:53,564 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: java.version=1.8.0_211
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: os.name=Windows 10
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-15 15:35:53,569 INFO o.a.j.JMeter: os.version=10.0
+2026-12-15 15:35:53,570 INFO o.a.j.JMeter: file.encoding=GBK
+2026-12-15 15:35:53,570 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-15 15:35:53,570 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-15 15:35:53,570 INFO o.a.j.JMeter: Available Processors =16
+2026-12-15 15:35:53,573 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-15 15:35:53,573 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-15 15:35:53,573 INFO o.a.j.JMeter: JMeterHome=E:\develop\Jmeter\apache-jmeter-5.6.3
+2026-12-15 15:35:53,573 INFO o.a.j.JMeter: user.dir  =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-15 15:35:53,574 INFO o.a.j.JMeter: PWD       =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-15 15:35:58,513 INFO o.a.j.JMeter: IP: 192.168.10.1 Name: LAPTOP-IVK0J8K6 FullName: LAPTOP-IVK0J8K6
+2026-12-15 15:35:58,526 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200'
+2026-12-15 15:35:58,528 INFO o.a.j.s.FileServer: Default base='E:\develop\Jmeter\apache-jmeter-5.6.3\bin'
+2026-12-15 15:35:58,530 INFO o.a.j.s.FileServer: Set new base='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理'
+2026-12-15 15:35:58,624 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-15 15:35:58,637 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-15 15:35:58,641 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-15 15:35:58,646 INFO o.a.j.s.SaveService: Loading file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\test-log-200.jmx
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-15 15:35:58,696 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-15 15:35:58,944 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-15 15:35:58,948 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-15 15:35:58,948 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\result-log-200.jtl
+2026-12-15 15:35:58,948 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: E:\develop\Jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-15 15:35:58,949 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-15 15:35:58,953 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-15 15:35:58,955 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-15 15:35:58,955 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-15 15:35:58,955 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-15 15:35:58,955 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-15 15:35:58,956 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-15 15:35:58,956 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-15 15:35:58,956 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-15 15:35:58,956 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-15 15:35:58,959 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,959 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,959 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,960 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-15 15:35:58,961 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-15 15:35:58,961 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-15 15:35:58,961 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-15 15:35:58,962 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-15 15:35:58,962 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-15 15:35:58,962 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-15 15:35:58,968 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-15 15:35:58,969 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-15 15:35:58,969 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-15 15:35:58,974 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-15 15:35:58,974 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-15 15:35:59,353 INFO o.a.j.JMeter: Running test (1797320159353)
+2026-12-15 15:35:59,355 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-15 15:35:59,355 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : 登录获取token 
+2026-12-15 15:35:59,355 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group 登录获取token.
+2026-12-15 15:35:59,355 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-15 15:35:59,355 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-15 15:35:59,358 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-15 15:35:59,359 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-15 15:35:59,362 INFO o.a.j.t.JMeterThread: Thread started: 登录获取token 1-1
+2026-12-15 15:35:59,378 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-IVK0J8K6
+2026-12-15 15:35:59,385 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-15 15:35:59,386 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-15 15:35:59,386 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-15 15:35:59,386 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-15 15:35:59,386 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-15 15:36:00,067 INFO o.a.j.r.Summariser: summary +      1 in 00:00:01 =    1.4/s Avg:   179 Min:   179 Max:   179 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-15 15:36:00,067 INFO o.a.j.t.JMeterThread: Thread is done: 登录获取token 1-1
+2026-12-15 15:36:00,068 INFO o.a.j.t.JMeterThread: Thread finished: 登录获取token 1-1
+2026-12-15 15:36:00,068 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-15 15:36:00,119 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 压测-操作日志查询
+2026-12-15 15:36:00,119 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group 压测-操作日志查询.
+2026-12-15 15:36:00,119 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-15 15:36:00,119 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=30 delayedStart=false
+2026-12-15 15:36:00,121 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-1
+2026-12-15 15:36:00,168 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-15 15:36:00,168 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-15 15:36:00,272 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-2
+2026-12-15 15:36:00,421 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-3
+2026-12-15 15:36:00,571 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-4
+2026-12-15 15:36:00,721 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-5
+2026-12-15 15:36:00,871 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-6
+2026-12-15 15:36:01,020 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-7
+2026-12-15 15:36:01,180 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-8
+2026-12-15 15:36:01,320 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-9
+2026-12-15 15:36:01,477 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-10
+2026-12-15 15:36:01,634 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-11
+2026-12-15 15:36:01,776 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-12
+2026-12-15 15:36:01,933 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-13
+2026-12-15 15:36:02,077 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-14
+2026-12-15 15:36:02,240 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-15
+2026-12-15 15:36:02,384 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-16
+2026-12-15 15:36:02,525 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-17
+2026-12-15 15:36:02,693 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-18
+2026-12-15 15:36:02,837 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-19
+2026-12-15 15:36:02,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-20
+2026-12-15 15:36:03,133 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-21
+2026-12-15 15:36:03,275 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-22
+2026-12-15 15:36:03,431 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-23
+2026-12-15 15:36:03,570 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-24
+2026-12-15 15:36:03,724 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-25
+2026-12-15 15:36:03,880 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-26
+2026-12-15 15:36:04,035 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-27
+2026-12-15 15:36:04,176 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-28
+2026-12-15 15:36:04,332 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-29
+2026-12-15 15:36:04,471 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-30
+2026-12-15 15:36:04,626 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-31
+2026-12-15 15:36:04,782 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-32
+2026-12-15 15:36:04,925 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-33
+2026-12-15 15:36:05,079 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-34
+2026-12-15 15:36:05,234 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-35
+2026-12-15 15:36:05,375 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-36
+2026-12-15 15:36:05,531 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-37
+2026-12-15 15:36:05,685 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-38
+2026-12-15 15:36:05,824 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-39
+2026-12-15 15:36:05,979 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-40
+2026-12-15 15:36:06,136 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-41
+2026-12-15 15:36:06,275 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-42
+2026-12-15 15:36:06,433 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-43
+2026-12-15 15:36:06,572 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-44
+2026-12-15 15:36:06,729 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-45
+2026-12-15 15:36:06,889 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-46
+2026-12-15 15:36:07,033 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-47
+2026-12-15 15:36:07,184 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-48
+2026-12-15 15:36:07,324 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-49
+2026-12-15 15:36:07,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-50
+2026-12-15 15:36:07,623 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-51
+2026-12-15 15:36:07,780 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-52
+2026-12-15 15:36:07,933 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-53
+2026-12-15 15:36:08,074 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-54
+2026-12-15 15:36:08,228 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-55
+2026-12-15 15:36:08,394 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-56
+2026-12-15 15:36:08,528 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-57
+2026-12-15 15:36:08,683 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-58
+2026-12-15 15:36:08,823 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-59
+2026-12-15 15:36:08,979 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-60
+2026-12-15 15:36:09,135 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-61
+2026-12-15 15:36:09,275 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-62
+2026-12-15 15:36:09,433 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-63
+2026-12-15 15:36:09,573 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-64
+2026-12-15 15:36:09,729 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-65
+2026-12-15 15:36:09,884 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-66
+2026-12-15 15:36:10,025 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-67
+2026-12-15 15:36:10,180 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-68
+2026-12-15 15:36:10,321 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-69
+2026-12-15 15:36:10,480 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-70
+2026-12-15 15:36:10,623 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-71
+2026-12-15 15:36:10,780 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-72
+2026-12-15 15:36:10,921 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-73
+2026-12-15 15:36:11,079 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-74
+2026-12-15 15:36:11,237 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-75
+2026-12-15 15:36:11,374 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-76
+2026-12-15 15:36:11,535 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-77
+2026-12-15 15:36:11,672 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-78
+2026-12-15 15:36:11,826 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-79
+2026-12-15 15:36:11,989 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-80
+2026-12-15 15:36:12,122 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-81
+2026-12-15 15:36:12,279 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-82
+2026-12-15 15:36:12,434 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-83
+2026-12-15 15:36:12,577 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-84
+2026-12-15 15:36:12,732 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-85
+2026-12-15 15:36:12,872 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-86
+2026-12-15 15:36:13,029 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-87
+2026-12-15 15:36:13,183 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-88
+2026-12-15 15:36:13,328 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-89
+2026-12-15 15:36:13,486 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-90
+2026-12-15 15:36:13,628 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-91
+2026-12-15 15:36:13,787 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-92
+2026-12-15 15:36:13,921 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-93
+2026-12-15 15:36:14,077 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-94
+2026-12-15 15:36:14,233 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-95
+2026-12-15 15:36:14,374 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-96
+2026-12-15 15:36:14,527 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-97
+2026-12-15 15:36:14,685 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-98
+2026-12-15 15:36:14,824 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-99
+2026-12-15 15:36:14,982 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-100
+2026-12-15 15:36:15,121 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-101
+2026-12-15 15:36:15,281 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-102
+2026-12-15 15:36:15,433 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-103
+2026-12-15 15:36:15,575 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-104
+2026-12-15 15:36:15,728 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-105
+2026-12-15 15:36:15,870 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-106
+2026-12-15 15:36:16,027 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-107
+2026-12-15 15:36:16,181 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-108
+2026-12-15 15:36:16,321 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-109
+2026-12-15 15:36:16,478 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-110
+2026-12-15 15:36:16,633 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-111
+2026-12-15 15:36:16,776 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-112
+2026-12-15 15:36:16,931 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-113
+2026-12-15 15:36:17,073 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-114
+2026-12-15 15:36:17,238 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-115
+2026-12-15 15:36:17,373 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-116
+2026-12-15 15:36:17,527 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-117
+2026-12-15 15:36:17,682 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-118
+2026-12-15 15:36:17,823 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-119
+2026-12-15 15:36:17,979 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-120
+2026-12-15 15:36:18,120 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-121
+2026-12-15 15:36:18,280 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-122
+2026-12-15 15:36:18,430 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-123
+2026-12-15 15:36:18,587 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-124
+2026-12-15 15:36:18,727 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-125
+2026-12-15 15:36:18,884 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-126
+2026-12-15 15:36:19,027 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-127
+2026-12-15 15:36:19,180 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-128
+2026-12-15 15:36:19,324 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-129
+2026-12-15 15:36:19,477 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-130
+2026-12-15 15:36:19,631 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-131
+2026-12-15 15:36:19,771 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-132
+2026-12-15 15:36:19,928 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-133
+2026-12-15 15:36:20,080 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-134
+2026-12-15 15:36:20,223 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-135
+2026-12-15 15:36:20,379 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-136
+2026-12-15 15:36:20,539 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-137
+2026-12-15 15:36:20,678 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-138
+2026-12-15 15:36:20,832 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-139
+2026-12-15 15:36:20,970 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-140
+2026-12-15 15:36:21,129 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-141
+2026-12-15 15:36:21,282 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-142
+2026-12-15 15:36:21,420 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-143
+2026-12-15 15:36:21,575 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-144
+2026-12-15 15:36:21,733 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-145
+2026-12-15 15:36:21,875 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-146
+2026-12-15 15:36:22,050 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-147
+2026-12-15 15:36:22,173 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-148
+2026-12-15 15:36:22,331 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-149
+2026-12-15 15:36:22,483 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-150
+2026-12-15 15:36:22,635 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-151
+2026-12-15 15:36:22,777 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-152
+2026-12-15 15:36:22,936 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-153
+2026-12-15 15:36:23,077 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-154
+2026-12-15 15:36:23,233 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-155
+2026-12-15 15:36:23,379 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-156
+2026-12-15 15:36:23,537 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-157
+2026-12-15 15:36:23,684 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-158
+2026-12-15 15:36:23,824 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-159
+2026-12-15 15:36:23,978 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-160
+2026-12-15 15:36:24,136 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-161
+2026-12-15 15:36:24,275 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-162
+2026-12-15 15:36:24,430 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-163
+2026-12-15 15:36:24,585 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-164
+2026-12-15 15:36:24,725 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-165
+2026-12-15 15:36:24,884 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-166
+2026-12-15 15:36:25,024 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-167
+2026-12-15 15:36:25,181 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-168
+2026-12-15 15:36:25,320 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-169
+2026-12-15 15:36:25,474 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-170
+2026-12-15 15:36:25,630 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-171
+2026-12-15 15:36:25,774 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-172
+2026-12-15 15:36:25,928 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-173
+2026-12-15 15:36:26,083 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-174
+2026-12-15 15:36:26,223 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-175
+2026-12-15 15:36:26,380 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-176
+2026-12-15 15:36:26,533 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-177
+2026-12-15 15:36:26,672 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-178
+2026-12-15 15:36:26,829 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-179
+2026-12-15 15:36:26,971 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-180
+2026-12-15 15:36:27,124 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-181
+2026-12-15 15:36:27,279 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-182
+2026-12-15 15:36:27,435 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-183
+2026-12-15 15:36:27,583 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-184
+2026-12-15 15:36:27,729 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-185
+2026-12-15 15:36:27,886 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-186
+2026-12-15 15:36:28,028 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-187
+2026-12-15 15:36:28,191 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-188
+2026-12-15 15:36:28,324 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-189
+2026-12-15 15:36:28,482 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-190
+2026-12-15 15:36:28,623 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-191
+2026-12-15 15:36:28,777 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-192
+2026-12-15 15:36:28,935 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-193
+2026-12-15 15:36:29,074 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-194
+2026-12-15 15:36:29,230 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-195
+2026-12-15 15:36:29,374 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-196
+2026-12-15 15:36:29,530 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-197
+2026-12-15 15:36:29,683 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-198
+2026-12-15 15:36:29,825 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-199
+2026-12-15 15:36:29,980 INFO o.a.j.t.JMeterThread: Thread started: 压测-操作日志查询 1-200
+2026-12-15 15:36:30,001 INFO o.a.j.r.Summariser: summary +   9632 in 00:00:30 =  321.8/s Avg:   303 Min:    20 Max:  1578 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:36:30,001 INFO o.a.j.r.Summariser: summary =   9633 in 00:00:31 =  314.3/s Avg:   303 Min:    20 Max:  1578 Err:     0 (0.00%)
+2026-12-15 15:37:00,014 INFO o.a.j.r.Summariser: summary +  10272 in 00:00:30 =  342.2/s Avg:   584 Min:    42 Max:  2665 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:37:00,014 INFO o.a.j.r.Summariser: summary =  19905 in 00:01:01 =  328.1/s Avg:   448 Min:    20 Max:  2665 Err:     0 (0.00%)
+2026-12-15 15:37:30,005 INFO o.a.j.r.Summariser: summary +   9865 in 00:00:30 =  328.9/s Avg:   608 Min:    41 Max:  2758 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:37:30,005 INFO o.a.j.r.Summariser: summary =  29770 in 00:01:31 =  328.4/s Avg:   501 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:38:00,003 INFO o.a.j.r.Summariser: summary +   9876 in 00:00:30 =  329.2/s Avg:   606 Min:    43 Max:  2236 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:38:00,004 INFO o.a.j.r.Summariser: summary =  39646 in 00:02:01 =  328.6/s Avg:   527 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:38:30,000 INFO o.a.j.r.Summariser: summary +   9470 in 00:00:30 =  315.7/s Avg:   634 Min:    42 Max:  2399 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:38:30,001 INFO o.a.j.r.Summariser: summary =  49116 in 00:02:31 =  326.0/s Avg:   548 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:39:00,000 INFO o.a.j.r.Summariser: summary +   9842 in 00:00:30 =  328.1/s Avg:   609 Min:    44 Max:  2237 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:39:00,001 INFO o.a.j.r.Summariser: summary =  58958 in 00:03:01 =  326.4/s Avg:   558 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:39:30,003 INFO o.a.j.r.Summariser: summary +  10056 in 00:00:30 =  335.2/s Avg:   596 Min:    41 Max:  1773 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:39:30,003 INFO o.a.j.r.Summariser: summary =  69014 in 00:03:31 =  327.6/s Avg:   563 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:40:00,001 INFO o.a.j.r.Summariser: summary +   9959 in 00:00:30 =  332.0/s Avg:   601 Min:    43 Max:  2439 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:40:00,002 INFO o.a.j.r.Summariser: summary =  78973 in 00:04:01 =  328.2/s Avg:   568 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:40:30,002 INFO o.a.j.r.Summariser: summary +   9768 in 00:00:30 =  325.6/s Avg:   613 Min:    45 Max:  2409 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:40:30,002 INFO o.a.j.r.Summariser: summary =  88741 in 00:04:31 =  327.9/s Avg:   573 Min:    20 Max:  2758 Err:     0 (0.00%)
+2026-12-15 15:41:00,000 INFO o.a.j.r.Summariser: summary +   9828 in 00:00:30 =  327.6/s Avg:   611 Min:    42 Max:  2831 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-15 15:41:00,000 INFO o.a.j.r.Summariser: summary =  98569 in 00:05:01 =  327.9/s Avg:   577 Min:    20 Max:  2831 Err:     0 (0.00%)
+2026-12-15 15:41:00,131 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-22
+2026-12-15 15:41:00,132 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-22
+2026-12-15 15:41:00,147 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-2
+2026-12-15 15:41:00,147 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-2
+2026-12-15 15:41:00,150 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-79
+2026-12-15 15:41:00,150 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-79
+2026-12-15 15:41:00,154 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-6
+2026-12-15 15:41:00,154 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-77
+2026-12-15 15:41:00,154 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-6
+2026-12-15 15:41:00,154 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-77
+2026-12-15 15:41:00,178 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-47
+2026-12-15 15:41:00,178 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-47
+2026-12-15 15:41:00,179 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-35
+2026-12-15 15:41:00,179 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-35
+2026-12-15 15:41:00,178 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-143
+2026-12-15 15:41:00,180 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-143
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-112
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-30
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-112
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-177
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-105
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-105
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-30
+2026-12-15 15:41:00,182 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-177
+2026-12-15 15:41:00,184 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-101
+2026-12-15 15:41:00,184 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-132
+2026-12-15 15:41:00,184 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-101
+2026-12-15 15:41:00,184 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-132
+2026-12-15 15:41:00,184 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-8
+2026-12-15 15:41:00,188 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-8
+2026-12-15 15:41:00,185 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-157
+2026-12-15 15:41:00,190 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-157
+2026-12-15 15:41:00,191 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-172
+2026-12-15 15:41:00,191 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-172
+2026-12-15 15:41:00,199 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-141
+2026-12-15 15:41:00,200 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-141
+2026-12-15 15:41:00,200 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-37
+2026-12-15 15:41:00,200 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-37
+2026-12-15 15:41:00,201 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-57
+2026-12-15 15:41:00,201 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-57
+2026-12-15 15:41:00,202 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-50
+2026-12-15 15:41:00,202 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-50
+2026-12-15 15:41:00,207 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-109
+2026-12-15 15:41:00,207 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-109
+2026-12-15 15:41:00,211 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-108
+2026-12-15 15:41:00,211 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-108
+2026-12-15 15:41:00,214 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-62
+2026-12-15 15:41:00,214 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-62
+2026-12-15 15:41:00,221 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-195
+2026-12-15 15:41:00,221 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-195
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-11
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-59
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-90
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-11
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-90
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-59
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-97
+2026-12-15 15:41:00,228 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-97
+2026-12-15 15:41:00,229 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-167
+2026-12-15 15:41:00,229 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-126
+2026-12-15 15:41:00,229 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-167
+2026-12-15 15:41:00,229 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-126
+2026-12-15 15:41:00,230 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-5
+2026-12-15 15:41:00,230 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-5
+2026-12-15 15:41:00,231 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-188
+2026-12-15 15:41:00,231 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-188
+2026-12-15 15:41:00,236 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-63
+2026-12-15 15:41:00,236 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-63
+2026-12-15 15:41:00,253 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-48
+2026-12-15 15:41:00,253 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-48
+2026-12-15 15:41:00,260 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-194
+2026-12-15 15:41:00,261 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-194
+2026-12-15 15:41:00,261 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-193
+2026-12-15 15:41:00,262 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-193
+2026-12-15 15:41:00,269 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-148
+2026-12-15 15:41:00,270 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-118
+2026-12-15 15:41:00,270 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-148
+2026-12-15 15:41:00,270 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-118
+2026-12-15 15:41:00,271 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-32
+2026-12-15 15:41:00,271 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-32
+2026-12-15 15:41:00,273 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-99
+2026-12-15 15:41:00,273 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-58
+2026-12-15 15:41:00,273 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-99
+2026-12-15 15:41:00,273 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-58
+2026-12-15 15:41:00,274 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-113
+2026-12-15 15:41:00,274 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-113
+2026-12-15 15:41:00,274 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-3
+2026-12-15 15:41:00,274 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-3
+2026-12-15 15:41:00,276 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-55
+2026-12-15 15:41:00,276 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-55
+2026-12-15 15:41:00,282 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-153
+2026-12-15 15:41:00,282 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-153
+2026-12-15 15:41:00,285 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-103
+2026-12-15 15:41:00,285 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-103
+2026-12-15 15:41:00,286 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-146
+2026-12-15 15:41:00,286 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-146
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-12
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-12
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-182
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-182
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-25
+2026-12-15 15:41:00,287 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-25
+2026-12-15 15:41:00,308 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-173
+2026-12-15 15:41:00,308 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-173
+2026-12-15 15:41:00,311 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-61
+2026-12-15 15:41:00,311 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-61
+2026-12-15 15:41:00,316 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-161
+2026-12-15 15:41:00,316 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-174
+2026-12-15 15:41:00,316 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-161
+2026-12-15 15:41:00,316 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-174
+2026-12-15 15:41:00,317 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-88
+2026-12-15 15:41:00,317 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-88
+2026-12-15 15:41:00,317 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-189
+2026-12-15 15:41:00,317 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-122
+2026-12-15 15:41:00,317 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-189
+2026-12-15 15:41:00,318 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-122
+2026-12-15 15:41:00,318 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-91
+2026-12-15 15:41:00,318 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-91
+2026-12-15 15:41:00,319 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-45
+2026-12-15 15:41:00,320 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-45
+2026-12-15 15:41:00,321 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-73
+2026-12-15 15:41:00,321 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-73
+2026-12-15 15:41:00,321 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-154
+2026-12-15 15:41:00,321 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-154
+2026-12-15 15:41:00,322 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-46
+2026-12-15 15:41:00,322 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-46
+2026-12-15 15:41:00,324 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-96
+2026-12-15 15:41:00,324 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-96
+2026-12-15 15:41:00,335 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-115
+2026-12-15 15:41:00,335 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-115
+2026-12-15 15:41:00,344 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-136
+2026-12-15 15:41:00,344 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-135
+2026-12-15 15:41:00,344 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-136
+2026-12-15 15:41:00,344 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-135
+2026-12-15 15:41:00,345 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-4
+2026-12-15 15:41:00,345 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-4
+2026-12-15 15:41:00,345 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-72
+2026-12-15 15:41:00,345 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-72
+2026-12-15 15:41:00,347 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-76
+2026-12-15 15:41:00,347 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-76
+2026-12-15 15:41:00,352 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-43
+2026-12-15 15:41:00,353 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-43
+2026-12-15 15:41:00,356 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-38
+2026-12-15 15:41:00,357 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-38
+2026-12-15 15:41:00,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-66
+2026-12-15 15:41:00,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-18
+2026-12-15 15:41:00,360 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-66
+2026-12-15 15:41:00,361 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-18
+2026-12-15 15:41:00,361 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-20
+2026-12-15 15:41:00,361 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-20
+2026-12-15 15:41:00,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-187
+2026-12-15 15:41:00,368 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-187
+2026-12-15 15:41:00,368 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-107
+2026-12-15 15:41:00,368 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-107
+2026-12-15 15:41:00,371 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-152
+2026-12-15 15:41:00,371 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-152
+2026-12-15 15:41:00,371 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-51
+2026-12-15 15:41:00,371 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-51
+2026-12-15 15:41:00,373 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-149
+2026-12-15 15:41:00,374 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-149
+2026-12-15 15:41:00,376 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-151
+2026-12-15 15:41:00,376 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-151
+2026-12-15 15:41:00,377 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-94
+2026-12-15 15:41:00,377 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-94
+2026-12-15 15:41:00,378 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-7
+2026-12-15 15:41:00,378 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-7
+2026-12-15 15:41:00,379 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-150
+2026-12-15 15:41:00,379 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-150
+2026-12-15 15:41:00,382 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-131
+2026-12-15 15:41:00,382 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-131
+2026-12-15 15:41:00,397 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-56
+2026-12-15 15:41:00,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-186
+2026-12-15 15:41:00,398 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-56
+2026-12-15 15:41:00,398 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-140
+2026-12-15 15:41:00,399 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-140
+2026-12-15 15:41:00,399 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-186
+2026-12-15 15:41:00,399 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-106
+2026-12-15 15:41:00,399 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-106
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-15
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-15
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-1
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-1
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-27
+2026-12-15 15:41:00,402 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-27
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-19
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-89
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-19
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-89
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-162
+2026-12-15 15:41:00,413 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-162
+2026-12-15 15:41:00,417 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-81
+2026-12-15 15:41:00,417 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-81
+2026-12-15 15:41:00,422 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-82
+2026-12-15 15:41:00,423 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-82
+2026-12-15 15:41:00,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-124
+2026-12-15 15:41:00,423 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-124
+2026-12-15 15:41:00,423 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-74
+2026-12-15 15:41:00,423 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-74
+2026-12-15 15:41:00,427 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-67
+2026-12-15 15:41:00,427 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-67
+2026-12-15 15:41:00,428 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-170
+2026-12-15 15:41:00,428 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-170
+2026-12-15 15:41:00,430 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-155
+2026-12-15 15:41:00,430 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-155
+2026-12-15 15:41:00,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-142
+2026-12-15 15:41:00,442 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-142
+2026-12-15 15:41:00,442 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-70
+2026-12-15 15:41:00,442 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-70
+2026-12-15 15:41:00,448 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-119
+2026-12-15 15:41:00,448 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-93
+2026-12-15 15:41:00,449 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-93
+2026-12-15 15:41:00,449 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-119
+2026-12-15 15:41:00,449 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-160
+2026-12-15 15:41:00,449 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-160
+2026-12-15 15:41:00,451 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-175
+2026-12-15 15:41:00,451 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-175
+2026-12-15 15:41:00,452 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-197
+2026-12-15 15:41:00,452 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-197
+2026-12-15 15:41:00,459 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-49
+2026-12-15 15:41:00,460 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-49
+2026-12-15 15:41:00,464 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-168
+2026-12-15 15:41:00,464 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-168
+2026-12-15 15:41:00,471 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-156
+2026-12-15 15:41:00,471 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-156
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-198
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-198
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-200
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-200
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-163
+2026-12-15 15:41:00,476 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-163
+2026-12-15 15:41:00,477 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-31
+2026-12-15 15:41:00,477 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-31
+2026-12-15 15:41:00,489 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-184
+2026-12-15 15:41:00,490 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-184
+2026-12-15 15:41:00,492 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-191
+2026-12-15 15:41:00,492 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-84
+2026-12-15 15:41:00,492 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-191
+2026-12-15 15:41:00,492 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-84
+2026-12-15 15:41:00,496 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-9
+2026-12-15 15:41:00,496 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-127
+2026-12-15 15:41:00,496 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-9
+2026-12-15 15:41:00,496 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-127
+2026-12-15 15:41:00,497 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-181
+2026-12-15 15:41:00,497 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-181
+2026-12-15 15:41:00,499 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-53
+2026-12-15 15:41:00,499 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-53
+2026-12-15 15:41:00,499 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-147
+2026-12-15 15:41:00,499 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-147
+2026-12-15 15:41:00,501 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-33
+2026-12-15 15:41:00,501 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-33
+2026-12-15 15:41:00,501 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-104
+2026-12-15 15:41:00,501 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-104
+2026-12-15 15:41:00,514 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-111
+2026-12-15 15:41:00,515 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-111
+2026-12-15 15:41:00,518 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-130
+2026-12-15 15:41:00,518 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-130
+2026-12-15 15:41:00,524 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-117
+2026-12-15 15:41:00,524 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-117
+2026-12-15 15:41:00,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-83
+2026-12-15 15:41:00,525 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-83
+2026-12-15 15:41:00,525 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-28
+2026-12-15 15:41:00,525 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-28
+2026-12-15 15:41:00,526 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-60
+2026-12-15 15:41:00,526 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-60
+2026-12-15 15:41:00,529 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-78
+2026-12-15 15:41:00,529 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-78
+2026-12-15 15:41:00,530 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-10
+2026-12-15 15:41:00,530 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-10
+2026-12-15 15:41:00,531 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-98
+2026-12-15 15:41:00,531 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-98
+2026-12-15 15:41:00,534 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-85
+2026-12-15 15:41:00,535 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-85
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-29
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-29
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-129
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-129
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-165
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-196
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-165
+2026-12-15 15:41:00,543 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-196
+2026-12-15 15:41:00,544 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-102
+2026-12-15 15:41:00,544 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-102
+2026-12-15 15:41:00,545 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-139
+2026-12-15 15:41:00,545 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-139
+2026-12-15 15:41:00,551 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-71
+2026-12-15 15:41:00,551 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-71
+2026-12-15 15:41:00,554 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-44
+2026-12-15 15:41:00,554 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-44
+2026-12-15 15:41:00,560 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-134
+2026-12-15 15:41:00,560 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-134
+2026-12-15 15:41:00,565 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-179
+2026-12-15 15:41:00,565 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-179
+2026-12-15 15:41:00,570 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-145
+2026-12-15 15:41:00,570 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-145
+2026-12-15 15:41:00,572 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-110
+2026-12-15 15:41:00,572 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-110
+2026-12-15 15:41:00,574 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-40
+2026-12-15 15:41:00,574 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-40
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-23
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-199
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-199
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-23
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-80
+2026-12-15 15:41:00,578 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-80
+2026-12-15 15:41:00,581 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-159
+2026-12-15 15:41:00,581 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-159
+2026-12-15 15:41:00,581 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-133
+2026-12-15 15:41:00,581 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-133
+2026-12-15 15:41:00,582 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-14
+2026-12-15 15:41:00,582 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-14
+2026-12-15 15:41:00,588 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-52
+2026-12-15 15:41:00,588 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-52
+2026-12-15 15:41:00,588 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-24
+2026-12-15 15:41:00,588 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-24
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-169
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-169
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-75
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-128
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-75
+2026-12-15 15:41:00,590 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-128
+2026-12-15 15:41:00,592 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-171
+2026-12-15 15:41:00,592 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-171
+2026-12-15 15:41:00,593 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-185
+2026-12-15 15:41:00,593 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-185
+2026-12-15 15:41:00,602 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-41
+2026-12-15 15:41:00,602 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-87
+2026-12-15 15:41:00,602 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-87
+2026-12-15 15:41:00,602 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-41
+2026-12-15 15:41:00,609 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-21
+2026-12-15 15:41:00,609 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-21
+2026-12-15 15:41:00,613 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-176
+2026-12-15 15:41:00,614 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-176
+2026-12-15 15:41:00,619 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-116
+2026-12-15 15:41:00,619 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-116
+2026-12-15 15:41:00,622 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-54
+2026-12-15 15:41:00,622 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-54
+2026-12-15 15:41:00,622 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-42
+2026-12-15 15:41:00,622 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-42
+2026-12-15 15:41:00,623 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-123
+2026-12-15 15:41:00,623 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-123
+2026-12-15 15:41:00,625 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-26
+2026-12-15 15:41:00,625 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-26
+2026-12-15 15:41:00,626 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-183
+2026-12-15 15:41:00,626 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-183
+2026-12-15 15:41:00,629 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-68
+2026-12-15 15:41:00,629 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-36
+2026-12-15 15:41:00,631 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-36
+2026-12-15 15:41:00,631 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-68
+2026-12-15 15:41:00,631 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-95
+2026-12-15 15:41:00,631 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-95
+2026-12-15 15:41:00,632 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-65
+2026-12-15 15:41:00,632 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-65
+2026-12-15 15:41:00,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-120
+2026-12-15 15:41:00,647 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-120
+2026-12-15 15:41:00,649 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-69
+2026-12-15 15:41:00,649 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-69
+2026-12-15 15:41:00,653 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-166
+2026-12-15 15:41:00,653 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-166
+2026-12-15 15:41:00,653 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-137
+2026-12-15 15:41:00,653 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-137
+2026-12-15 15:41:00,655 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-144
+2026-12-15 15:41:00,655 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-144
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-164
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-164
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-180
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-192
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-180
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-192
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-13
+2026-12-15 15:41:00,666 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-13
+2026-12-15 15:41:00,668 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-16
+2026-12-15 15:41:00,668 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-16
+2026-12-15 15:41:00,671 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-17
+2026-12-15 15:41:00,671 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-17
+2026-12-15 15:41:00,671 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-100
+2026-12-15 15:41:00,672 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-100
+2026-12-15 15:41:00,672 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-121
+2026-12-15 15:41:00,672 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-121
+2026-12-15 15:41:00,674 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-39
+2026-12-15 15:41:00,674 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-39
+2026-12-15 15:41:00,676 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-34
+2026-12-15 15:41:00,676 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-34
+2026-12-15 15:41:00,677 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-92
+2026-12-15 15:41:00,677 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-92
+2026-12-15 15:41:00,678 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-125
+2026-12-15 15:41:00,678 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-125
+2026-12-15 15:41:00,688 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-178
+2026-12-15 15:41:00,688 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-178
+2026-12-15 15:41:00,689 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-64
+2026-12-15 15:41:00,689 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-64
+2026-12-15 15:41:00,692 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-114
+2026-12-15 15:41:00,693 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-114
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-190
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-158
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-190
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-86
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-158
+2026-12-15 15:41:00,696 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-86
+2026-12-15 15:41:00,700 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 压测-操作日志查询 1-138
+2026-12-15 15:41:00,700 INFO o.a.j.t.JMeterThread: Thread finished: 压测-操作日志查询 1-138
+2026-12-15 15:41:00,700 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-15 15:41:00,703 INFO o.a.j.r.Summariser: summary +    246 in 00:00:01 =  349.9/s Avg:   610 Min:    66 Max:  1131 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+2026-12-15 15:41:00,703 INFO o.a.j.r.Summariser: summary =  98815 in 00:05:01 =  327.9/s Avg:   577 Min:    20 Max:  2831 Err:     0 (0.00%)
+2026-12-15 15:41:00,703 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-15 15:41:00,703 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-15 15:41:00,723 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-15 15:41:02,641 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-15 15:41:02,641 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-15 15:41:02,643 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-15 15:41:02,643 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-15 15:41:02,654 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-15 15:41:02,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-15 15:41:02,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-15 15:41:02,656 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-15 15:41:02,941 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-15 15:41:02,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-15 15:41:02,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-15 15:41:02,944 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-15 15:41:03,180 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-15 15:41:03,183 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 691705 samples
+2026-12-15 15:41:03,183 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-15 15:41:03,183 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-15 15:41:03,183 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-15 15:41:03,183 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-15 15:41:03,184 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-15 15:41:03,184 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-15 15:41:03,185 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-15 15:41:03,188 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-15 15:41:03,188 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-15 15:41:03,188 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-15 15:41:03,188 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 1482225 samples
+2026-12-15 15:41:03,188 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 296445 samples
+2026-12-15 15:41:03,189 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 98815 samples
+2026-12-15 15:41:03,189 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 98815 samples produced in 2s 447 ms on channel 0
+2026-12-15 15:41:03,189 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-15 15:41:03,265 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-12-15 15:41:03,265 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-15 15:41:03,265 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-15 15:41:03,266 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-15 15:41:03,266 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200\statistics.json
+2026-12-15 15:41:03,305 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-15 15:41:03,308 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200
+2026-12-15 15:41:03,386 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200, creating folder structure
+2026-12-15 15:41:03,388 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'E:\develop\Jmeter\apache-jmeter-5.6.3\bin\report-template' to 'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200', got message: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200, found non empty folder with following content [E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\日志管理\report-log-200\statistics.json], will be ignored
+2026-12-15 15:41:03,778 INFO o.a.j.JMeter: Dashboard generated

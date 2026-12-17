@@ -29,7 +29,7 @@ def test_user_crud_flow(driver):
     page = UserPage(driver).open_page()
 
     # 新增
-    page.add_user(USERNAME, NICKNAME, "Test@12345", "13900006666")
+    page.add_user(USERNAME, NICKNAME, "Test@12345", "13700006666")
     page.search(USERNAME)
     assert page.has_user(USERNAME)
 

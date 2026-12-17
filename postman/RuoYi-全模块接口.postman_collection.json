@@ -1,0 +1,4492 @@
+{
+  "info": {
+    "_postman_id": "82994975-f782-4d31-8ddd-8ca3309d1e65",
+    "name": "RuoYi 全模块接口",
+    "description": "从若依运行中 OpenAPI /v3/api-docs 生成，按模块分组。先执行「登录认证/登录」会自动把 token 写入集合变量；其余请求使用集合级 Bearer {{token}} 认证。baseUrl 默认 http://127.0.0.1:8080。",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8080",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "登录认证",
+      "item": [
+        {
+          "name": "GET /captchaImage（GET /captchaImage）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/captchaImage",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "captchaImage"
+              ]
+            },
+            "description": "来源：OpenAPI GET /captchaImage\noperationId：getCode",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /getInfo（GET /getInfo）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/getInfo",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "getInfo"
+              ]
+            },
+            "description": "来源：OpenAPI GET /getInfo\noperationId：getInfo_15"
+          },
+          "response": []
+        },
+        {
+          "name": "获取路由（GET /getRouters）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/getRouters",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "getRouters"
+              ]
+            },
+            "description": "来源：OpenAPI GET /getRouters\noperationId：getRouters"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /login（POST /login）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "login"
+              ]
+            },
+            "description": "来源：OpenAPI POST /login\noperationId：login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": [],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"登录成功\", function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "const data = pm.response.json();",
+                  "if (data && data.token) {",
+                  "    pm.collectionVariables.set(\"token\", data.token);",
+                  "}"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "注册（POST /register）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/register",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "register"
+              ]
+            },
+            "description": "来源：OpenAPI POST /register\noperationId：register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"test_user\",\n  \"password\": \"Test@12345\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "用户管理",
+      "item": [
+        {
+          "name": "新增（POST /system/user）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/user\noperationId：add",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"deptId\": 103,\n  \"userName\": \"test_user\",\n  \"nickName\": \"测试用户\",\n  \"email\": \"test@example.com\",\n  \"phonenumber\": \"13800000000\",\n  \"sex\": \"0\",\n  \"avatar\": \"\",\n  \"password\": \"Test@12345\",\n  \"status\": \"0\",\n  \"loginIp\": \"示例字符串\",\n  \"loginDate\": \"2026-12-14 00:00:00\",\n  \"pwdUpdateDate\": \"2026-12-14 00:00:00\",\n  \"roleIds\": [\n    2\n  ],\n  \"postIds\": [],\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "修改（PUT /system/user）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user\noperationId：edit",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"userId\": 2,\n  \"deptId\": 103,\n  \"userName\": \"test_user\",\n  \"nickName\": \"测试用户\",\n  \"email\": \"test@example.com\",\n  \"phonenumber\": \"13800000000\",\n  \"sex\": \"0\",\n  \"avatar\": \"\",\n  \"password\": \"Test@12345\",\n  \"status\": \"0\",\n  \"loginIp\": \"示例字符串\",\n  \"loginDate\": \"2026-12-14 00:00:00\",\n  \"pwdUpdateDate\": \"2026-12-14 00:00:00\",\n  \"roleIds\": [\n    2\n  ],\n  \"postIds\": [],\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/user/（GET /system/user/）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/\noperationId：getInfo_2"
+          },
+          "response": []
+        },
+        {
+          "name": "分配角色（PUT /system/user/authRole）",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/authRole?userId=2&roleIds=2",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "authRole"
+              ],
+              "query": [
+                {
+                  "key": "userId",
+                  "value": "2",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "roleIds",
+                  "value": "2",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user/authRole\noperationId：insertAuthRole"
+          },
+          "response": []
+        },
+        {
+          "name": "分配角色（GET /system/user/authRole/{userId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/authRole/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "authRole",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/authRole/{userId}\noperationId：authRole"
+          },
+          "response": []
+        },
+        {
+          "name": "修改状态（PUT /system/user/changeStatus）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/changeStatus",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "changeStatus"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user/changeStatus\noperationId：changeStatus",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"userId\": 2,\n  \"deptId\": 103,\n  \"userName\": \"test_user\",\n  \"nickName\": \"测试用户\",\n  \"email\": \"test@example.com\",\n  \"phonenumber\": \"13800000000\",\n  \"sex\": \"0\",\n  \"avatar\": \"\",\n  \"password\": \"Test@12345\",\n  \"status\": \"0\",\n  \"loginIp\": \"示例字符串\",\n  \"loginDate\": \"2026-12-14 00:00:00\",\n  \"pwdUpdateDate\": \"2026-12-14 00:00:00\",\n  \"roleIds\": [\n    2\n  ],\n  \"postIds\": [],\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "查询部门树（GET /system/user/deptTree）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/deptTree",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "deptTree"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/deptTree\noperationId：deptTree"
+          },
+          "response": []
+        },
+        {
+          "name": "导出（POST /system/user/export）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "export"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/user/export\noperationId：export"
+          },
+          "response": []
+        },
+        {
+          "name": "导入数据（POST /system/user/importData）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/importData?updateSupport=false",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "importData"
+              ],
+              "query": [
+                {
+                  "key": "updateSupport",
+                  "value": "false",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/user/importData\noperationId：importData\n文件上传：在 form-data 中选择本地文件。",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "下载导入模板（POST /system/user/importTemplate）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/importTemplate",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "importTemplate"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/user/importTemplate\noperationId：importTemplate"
+          },
+          "response": []
+        },
+        {
+          "name": "查询列表（GET /system/user/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/list?pageNum=1&pageSize=10&userName=&nickName=&phonenumber=&status=&deptId=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "userName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "nickName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "phonenumber",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "deptId",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/list\noperationId：list\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "重置密码（PUT /system/user/resetPwd）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/resetPwd",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "resetPwd"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user/resetPwd\noperationId：resetPwd",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"userId\": 2,\n  \"deptId\": 103,\n  \"userName\": \"test_user\",\n  \"nickName\": \"测试用户\",\n  \"email\": \"test@example.com\",\n  \"phonenumber\": \"13800000000\",\n  \"sex\": \"0\",\n  \"avatar\": \"\",\n  \"password\": \"Test@12345\",\n  \"status\": \"0\",\n  \"loginIp\": \"示例字符串\",\n  \"loginDate\": \"2026-12-14 00:00:00\",\n  \"pwdUpdateDate\": \"2026-12-14 00:00:00\",\n  \"roleIds\": [\n    2\n  ],\n  \"postIds\": [],\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/user/{userIds}（DELETE /system/user/{userIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/:userIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                ":userIds"
+              ],
+              "variable": [
+                {
+                  "key": "userIds",
+                  "value": "[2, 3]",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/user/{userIds}\noperationId：remove_3"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/user/{userId}（GET /system/user/{userId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/{userId}\noperationId：getInfo_1"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "角色管理",
+      "item": [
+        {
+          "name": "POST /system/role（POST /system/role）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/role",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/role\noperationId：add_1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"roleName\": \"测试角色\",\n  \"roleKey\": \"test_role\",\n  \"roleSort\": 10,\n  \"dataScope\": \"1\",\n  \"menuCheckStrictly\": false,\n  \"deptCheckStrictly\": false,\n  \"status\": \"0\",\n  \"flag\": false,\n  \"menuIds\": [\n    1\n  ],\n  \"deptIds\": [\n    103\n  ],\n  \"permissions\": [\n    \"示例字符串\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/role（PUT /system/role）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/role",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role\noperationId：edit_1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"roleId\": 2,\n  \"roleName\": \"测试角色\",\n  \"roleKey\": \"test_role\",\n  \"roleSort\": 10,\n  \"dataScope\": \"1\",\n  \"menuCheckStrictly\": false,\n  \"deptCheckStrictly\": false,\n  \"status\": \"0\",\n  \"flag\": false,\n  \"menuIds\": [\n    1\n  ],\n  \"deptIds\": [\n    103\n  ],\n  \"permissions\": [\n    \"示例字符串\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "查询已分配用户（GET /system/role/authUser/allocatedList）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/authUser/allocatedList",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "authUser",
+                "allocatedList"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/authUser/allocatedList\noperationId：allocatedList"
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/role/authUser/cancel（PUT /system/role/authUser/cancel）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/authUser/cancel",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "authUser",
+                "cancel"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role/authUser/cancel\noperationId：cancelAuthUser",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": 2,\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/role/authUser/cancelAll（PUT /system/role/authUser/cancelAll）",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/authUser/cancelAll?roleId=2&userIds=2,3",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "authUser",
+                "cancelAll"
+              ],
+              "query": [
+                {
+                  "key": "roleId",
+                  "value": "2",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "userIds",
+                  "value": "2,3",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role/authUser/cancelAll\noperationId：cancelAuthUserAll"
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/role/authUser/selectAll（PUT /system/role/authUser/selectAll）",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/authUser/selectAll?roleId=2&userIds=2,3",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "authUser",
+                "selectAll"
+              ],
+              "query": [
+                {
+                  "key": "roleId",
+                  "value": "2",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "userIds",
+                  "value": "2,3",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role/authUser/selectAll\noperationId：selectAuthUserAll"
+          },
+          "response": []
+        },
+        {
+          "name": "查询未分配用户（GET /system/role/authUser/unallocatedList）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/authUser/unallocatedList",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "authUser",
+                "unallocatedList"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/authUser/unallocatedList\noperationId：unallocatedList"
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/role/changeStatus（PUT /system/role/changeStatus）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/changeStatus",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "changeStatus"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role/changeStatus\noperationId：changeStatus_1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"roleId\": 2,\n  \"roleName\": \"测试角色\",\n  \"roleKey\": \"test_role\",\n  \"roleSort\": 10,\n  \"dataScope\": \"1\",\n  \"menuCheckStrictly\": false,\n  \"deptCheckStrictly\": false,\n  \"status\": \"0\",\n  \"flag\": false,\n  \"menuIds\": [\n    1\n  ],\n  \"deptIds\": [\n    103\n  ],\n  \"permissions\": [\n    \"示例字符串\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "修改数据权限（PUT /system/role/dataScope）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/dataScope",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "dataScope"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/role/dataScope\noperationId：dataScope",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"roleId\": 2,\n  \"roleName\": \"测试角色\",\n  \"roleKey\": \"test_role\",\n  \"roleSort\": 10,\n  \"dataScope\": \"1\",\n  \"menuCheckStrictly\": false,\n  \"deptCheckStrictly\": false,\n  \"status\": \"0\",\n  \"flag\": false,\n  \"menuIds\": [\n    1\n  ],\n  \"deptIds\": [\n    103\n  ],\n  \"permissions\": [\n    \"示例字符串\"\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/role/deptTree/{roleId}（GET /system/role/deptTree/{roleId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/deptTree/:roleId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "deptTree",
+                ":roleId"
+              ],
+              "variable": [
+                {
+                  "key": "roleId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/deptTree/{roleId}\noperationId：deptTree_1"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /system/role/export（POST /system/role/export）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "export"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/role/export\noperationId：export_1"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/role/list（GET /system/role/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/list?pageNum=1&pageSize=10&roleName=&roleKey=&status=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "roleName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "roleKey",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/list\noperationId：list_1\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "查询选项（GET /system/role/optionselect）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/optionselect",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                "optionselect"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/optionselect\noperationId：optionselect"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/role/{roleIds}（DELETE /system/role/{roleIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/:roleIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                ":roleIds"
+              ],
+              "variable": [
+                {
+                  "key": "roleIds",
+                  "value": "[2]",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/role/{roleIds}\noperationId：remove_4"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/role/{roleId}（GET /system/role/{roleId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/role/:roleId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "role",
+                ":roleId"
+              ],
+              "variable": [
+                {
+                  "key": "roleId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/role/{roleId}\noperationId：getInfo_3"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "菜单管理",
+      "item": [
+        {
+          "name": "POST /system/menu（POST /system/menu）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/menu\noperationId：add_4",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"menuName\": \"测试菜单\",\n  \"parentId\": 100,\n  \"orderNum\": 1,\n  \"path\": \"test\",\n  \"component\": \"\",\n  \"query\": \"\",\n  \"routeName\": \"示例字符串\",\n  \"isFrame\": \"1\",\n  \"isCache\": \"0\",\n  \"menuType\": \"C\",\n  \"visible\": \"0\",\n  \"status\": \"0\",\n  \"perms\": \"system:test:list\",\n  \"icon\": \"#\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/menu（PUT /system/menu）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/menu\noperationId：edit_4",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"menuId\": 1,\n  \"menuName\": \"测试菜单\",\n  \"parentId\": 100,\n  \"orderNum\": 1,\n  \"path\": \"test\",\n  \"component\": \"\",\n  \"query\": \"\",\n  \"routeName\": \"示例字符串\",\n  \"isFrame\": \"1\",\n  \"isCache\": \"0\",\n  \"menuType\": \"C\",\n  \"visible\": \"0\",\n  \"status\": \"0\",\n  \"perms\": \"system:test:list\",\n  \"icon\": \"#\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/menu/list（GET /system/menu/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/list?pageNum=1&pageSize=10&menuName=&status=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "menuName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/menu/list\noperationId：list_4\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "查询角色菜单树（GET /system/menu/roleMenuTreeselect/{roleId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/roleMenuTreeselect/:roleId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                "roleMenuTreeselect",
+                ":roleId"
+              ],
+              "variable": [
+                {
+                  "key": "roleId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/menu/roleMenuTreeselect/{roleId}\noperationId：roleMenuTreeselect"
+          },
+          "response": []
+        },
+        {
+          "name": "查询树结构（GET /system/menu/treeselect）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/treeselect",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                "treeselect"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/menu/treeselect\noperationId：treeselect"
+          },
+          "response": []
+        },
+        {
+          "name": "保存排序（PUT /system/menu/updateSort）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/updateSort",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                "updateSort"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/menu/updateSort\noperationId：updateSort",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"menuIds\": \"1,2\",\n  \"orderNums\": \"1,2\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/menu/{menuId}（GET /system/menu/{menuId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/:menuId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                ":menuId"
+              ],
+              "variable": [
+                {
+                  "key": "menuId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/menu/{menuId}\noperationId：getInfo_6"
+          },
+          "response": []
+        },
+        {
+          "name": "删除（DELETE /system/menu/{menuId}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/menu/:menuId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "menu",
+                ":menuId"
+              ],
+              "variable": [
+                {
+                  "key": "menuId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/menu/{menuId}\noperationId：remove"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "部门管理",
+      "item": [
+        {
+          "name": "POST /system/dept（POST /system/dept）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/dept\noperationId：add_7",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"parentId\": 100,\n  \"deptName\": \"示例字符串\",\n  \"orderNum\": 1,\n  \"leader\": \"示例字符串\",\n  \"phone\": \"示例字符串\",\n  \"email\": \"test@example.com\",\n  \"status\": \"0\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/dept（PUT /system/dept）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/dept\noperationId：edit_7",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"deptId\": 103,\n  \"parentId\": 100,\n  \"deptName\": \"示例字符串\",\n  \"orderNum\": 1,\n  \"leader\": \"示例字符串\",\n  \"phone\": \"示例字符串\",\n  \"email\": \"test@example.com\",\n  \"status\": \"0\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/dept/list（GET /system/dept/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept/list?pageNum=1&pageSize=10&deptName=&status=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "deptName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/dept/list\noperationId：list_7\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/dept/list/exclude/{deptId}（GET /system/dept/list/exclude/{deptId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept/list/exclude/:deptId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept",
+                "list",
+                "exclude",
+                ":deptId"
+              ],
+              "variable": [
+                {
+                  "key": "deptId",
+                  "value": "103",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/dept/list/exclude/{deptId}\noperationId：excludeChild"
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/dept/updateSort（PUT /system/dept/updateSort）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept/updateSort",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept",
+                "updateSort"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/dept/updateSort\noperationId：updateSort_1",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"deptIds\": \"1,2\",\n  \"orderNums\": \"1,2\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/dept/{deptId}（GET /system/dept/{deptId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept/:deptId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept",
+                ":deptId"
+              ],
+              "variable": [
+                {
+                  "key": "deptId",
+                  "value": "103",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/dept/{deptId}\noperationId：getInfo_9"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/dept/{deptId}（DELETE /system/dept/{deptId}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/dept/:deptId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "dept",
+                ":deptId"
+              ],
+              "variable": [
+                {
+                  "key": "deptId",
+                  "value": "103",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/dept/{deptId}\noperationId：remove_1"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "岗位管理",
+      "item": [
+        {
+          "name": "POST /system/post（POST /system/post）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/post",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/post\noperationId：add_2",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"postCode\": \"test_post\",\n  \"postName\": \"测试岗位\",\n  \"postSort\": 1,\n  \"status\": \"0\",\n  \"flag\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/post（PUT /system/post）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/post",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/post\noperationId：edit_2",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"postId\": 1,\n  \"postCode\": \"test_post\",\n  \"postName\": \"测试岗位\",\n  \"postSort\": 1,\n  \"status\": \"0\",\n  \"flag\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /system/post/export（POST /system/post/export）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/post/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post",
+                "export"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/post/export\noperationId：export_2"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/post/list（GET /system/post/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/post/list?pageNum=1&pageSize=10&postCode=&postName=&status=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "postCode",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "postName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/post/list\noperationId：list_2\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/post/optionselect（GET /system/post/optionselect）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/post/optionselect",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post",
+                "optionselect"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/post/optionselect\noperationId：optionselect_1"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/post/{postIds}（DELETE /system/post/{postIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/post/:postIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post",
+                ":postIds"
+              ],
+              "variable": [
+                {
+                  "key": "postIds",
+                  "value": "[]",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/post/{postIds}\noperationId：remove_5"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/post/{postId}（GET /system/post/{postId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/post/:postId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "post",
+                ":postId"
+              ],
+              "variable": [
+                {
+                  "key": "postId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/post/{postId}\noperationId：getInfo_4"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "字典管理",
+      "item": [
+        {
+          "name": "字典类型",
+          "item": [
+            {
+              "name": "POST /system/dict/type（POST /system/dict/type）",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /system/dict/type\noperationId：add_5",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"dictName\": \"测试字典\",\n  \"dictType\": \"test_dict\",\n  \"status\": \"0\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PUT /system/dict/type（PUT /system/dict/type）",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type"
+                  ]
+                },
+                "description": "来源：OpenAPI PUT /system/dict/type\noperationId：edit_5",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"dictId\": 1,\n  \"dictName\": \"测试字典\",\n  \"dictType\": \"test_dict\",\n  \"status\": \"0\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "POST /system/dict/type/export（POST /system/dict/type/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /system/dict/type/export\noperationId：export_3"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/type/list（GET /system/dict/type/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/list?pageNum=1&pageSize=10&dictName=&dictType=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "dictName",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "dictType",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/type/list\noperationId：list_5\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/type/optionselect（GET /system/dict/type/optionselect）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/optionselect",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    "optionselect"
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/type/optionselect\noperationId：optionselect_2"
+              },
+              "response": []
+            },
+            {
+              "name": "刷新缓存（DELETE /system/dict/type/refreshCache）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/refreshCache",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    "refreshCache"
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /system/dict/type/refreshCache\noperationId：refreshCache"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /system/dict/type/{dictIds}（DELETE /system/dict/type/{dictIds}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/:dictIds",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    ":dictIds"
+                  ],
+                  "variable": [
+                    {
+                      "key": "dictIds",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /system/dict/type/{dictIds}\noperationId：remove_7"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/type/{dictId}（GET /system/dict/type/{dictId}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/type/:dictId",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "type",
+                    ":dictId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "dictId",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/type/{dictId}\noperationId：getInfo_7"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "字典数据",
+          "item": [
+            {
+              "name": "POST /system/dict/data（POST /system/dict/data）",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /system/dict/data\noperationId：add_6",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"dictSort\": 1,\n  \"dictLabel\": \"测试标签\",\n  \"dictValue\": \"1\",\n  \"dictType\": \"test_dict\",\n  \"cssClass\": \"示例字符串\",\n  \"listClass\": \"default\",\n  \"isDefault\": \"Y\",\n  \"status\": \"0\",\n  \"default\": false\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PUT /system/dict/data（PUT /system/dict/data）",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data"
+                  ]
+                },
+                "description": "来源：OpenAPI PUT /system/dict/data\noperationId：edit_6",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"dictCode\": 1,\n  \"dictSort\": 1,\n  \"dictLabel\": \"测试标签\",\n  \"dictValue\": \"1\",\n  \"dictType\": \"test_dict\",\n  \"cssClass\": \"示例字符串\",\n  \"listClass\": \"default\",\n  \"isDefault\": \"Y\",\n  \"status\": \"0\",\n  \"default\": false\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "POST /system/dict/data/export（POST /system/dict/data/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /system/dict/data/export\noperationId：export_4"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/data/list（GET /system/dict/data/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data/list?pageNum=1&pageSize=10&dictType=&dictLabel=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "dictType",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "dictLabel",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/data/list\noperationId：list_6\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/data/type/{dictType}（GET /system/dict/data/type/{dictType}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data/type/:dictType",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data",
+                    "type",
+                    ":dictType"
+                  ],
+                  "variable": [
+                    {
+                      "key": "dictType",
+                      "value": "test_dict",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/data/type/{dictType}\noperationId：dictType"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /system/dict/data/{dictCodes}（DELETE /system/dict/data/{dictCodes}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data/:dictCodes",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data",
+                    ":dictCodes"
+                  ],
+                  "variable": [
+                    {
+                      "key": "dictCodes",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /system/dict/data/{dictCodes}\noperationId：remove_8"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /system/dict/data/{dictCode}（GET /system/dict/data/{dictCode}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/system/dict/data/:dictCode",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "system",
+                    "dict",
+                    "data",
+                    ":dictCode"
+                  ],
+                  "variable": [
+                    {
+                      "key": "dictCode",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /system/dict/data/{dictCode}\noperationId：getInfo_8"
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "参数设置",
+      "item": [
+        {
+          "name": "POST /system/config（POST /system/config）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/config",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/config\noperationId：add_8",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"configName\": \"测试参数\",\n  \"configKey\": \"test.config.key\",\n  \"configValue\": \"test\",\n  \"configType\": \"N\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/config（PUT /system/config）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/config",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/config\noperationId：edit_8",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"configId\": 1,\n  \"configName\": \"测试参数\",\n  \"configKey\": \"test.config.key\",\n  \"configValue\": \"test\",\n  \"configType\": \"N\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/config/configKey/{configKey}（GET /system/config/configKey/{configKey}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/configKey/:configKey",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                "configKey",
+                ":configKey"
+              ],
+              "variable": [
+                {
+                  "key": "configKey",
+                  "value": "test.config.key",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/config/configKey/{configKey}\noperationId：getConfigKey"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /system/config/export（POST /system/config/export）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/export",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                "export"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/config/export\noperationId：export_5"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/config/list（GET /system/config/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/list?pageNum=1&pageSize=10&configName=&configKey=&configType=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "configName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "configKey",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "configType",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/config/list\noperationId：list_8\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/config/refreshCache（DELETE /system/config/refreshCache）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/refreshCache",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                "refreshCache"
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/config/refreshCache\noperationId：refreshCache_1"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/config/{configIds}（DELETE /system/config/{configIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/:configIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                ":configIds"
+              ],
+              "variable": [
+                {
+                  "key": "configIds",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/config/{configIds}\noperationId：remove_9"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/config/{configId}（GET /system/config/{configId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/config/:configId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "config",
+                ":configId"
+              ],
+              "variable": [
+                {
+                  "key": "configId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/config/{configId}\noperationId：getInfo_10"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "通知公告",
+      "item": [
+        {
+          "name": "POST /system/notice（POST /system/notice）",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/notice\noperationId：add_3",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"noticeTitle\": \"测试公告\",\n  \"noticeType\": \"1\",\n  \"noticeContent\": \"测试公告内容\",\n  \"status\": \"0\",\n  \"isRead\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/notice（PUT /system/notice）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/notice\noperationId：edit_3",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"noticeId\": 1,\n  \"noticeTitle\": \"测试公告\",\n  \"noticeType\": \"1\",\n  \"noticeContent\": \"测试公告内容\",\n  \"status\": \"0\",\n  \"isRead\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/notice/list（GET /system/notice/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/list?pageNum=1&pageSize=10&noticeTitle=&noticeType=&status=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "noticeTitle",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "noticeType",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "status",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/notice/list\noperationId：list_3\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "查询置顶公告（GET /system/notice/listTop）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/listTop",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                "listTop"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/notice/listTop\noperationId：listTop"
+          },
+          "response": []
+        },
+        {
+          "name": "标记已读（POST /system/notice/markRead）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/markRead?noticeId=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                "markRead"
+              ],
+              "query": [
+                {
+                  "key": "noticeId",
+                  "value": "1",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/notice/markRead\noperationId：markRead"
+          },
+          "response": []
+        },
+        {
+          "name": "全部标记已读（POST /system/notice/markReadAll）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/markReadAll?ids=示例字符串",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                "markReadAll"
+              ],
+              "query": [
+                {
+                  "key": "ids",
+                  "value": "示例字符串",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/notice/markReadAll\noperationId：markReadAll"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/notice/readUsers/list（GET /system/notice/readUsers/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/readUsers/list?noticeId=1&searchValue=示例字符串&pageNum=1&pageSize=10",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                "readUsers",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "noticeId",
+                  "value": "1",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "searchValue",
+                  "value": "示例字符串",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/notice/readUsers/list\noperationId：readUsersList\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /system/notice/{noticeIds}（DELETE /system/notice/{noticeIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/:noticeIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                ":noticeIds"
+              ],
+              "variable": [
+                {
+                  "key": "noticeIds",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /system/notice/{noticeIds}\noperationId：remove_6"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /system/notice/{noticeId}（GET /system/notice/{noticeId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/notice/:noticeId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "notice",
+                ":noticeId"
+              ],
+              "variable": [
+                {
+                  "key": "noticeId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/notice/{noticeId}\noperationId：getInfo_5"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "日志管理",
+      "item": [
+        {
+          "name": "操作日志",
+          "item": [
+            {
+              "name": "清空（DELETE /monitor/operlog/clean）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/operlog/clean",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "operlog",
+                    "clean"
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/operlog/clean\noperationId：clean"
+              },
+              "response": []
+            },
+            {
+              "name": "POST /monitor/operlog/export（POST /monitor/operlog/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/operlog/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "operlog",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /monitor/operlog/export\noperationId：export_6"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/operlog/list（GET /monitor/operlog/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/operlog/list?pageNum=1&pageSize=10&title=&operName=&businessType=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "operlog",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "title",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "operName",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "businessType",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/operlog/list\noperationId：list_9\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /monitor/operlog/{operIds}（DELETE /monitor/operlog/{operIds}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/operlog/:operIds",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "operlog",
+                    ":operIds"
+                  ],
+                  "variable": [
+                    {
+                      "key": "operIds",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/operlog/{operIds}\noperationId：remove_10"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "登录日志",
+          "item": [
+            {
+              "name": "DELETE /monitor/logininfor/clean（DELETE /monitor/logininfor/clean）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/logininfor/clean",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "logininfor",
+                    "clean"
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/logininfor/clean\noperationId：clean_1"
+              },
+              "response": []
+            },
+            {
+              "name": "POST /monitor/logininfor/export（POST /monitor/logininfor/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/logininfor/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "logininfor",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /monitor/logininfor/export\noperationId：export_7"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/logininfor/list（GET /monitor/logininfor/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/logininfor/list?pageNum=1&pageSize=10&userName=&ipaddr=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "logininfor",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "userName",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "ipaddr",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/logininfor/list\noperationId：list_11\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "解锁用户（GET /monitor/logininfor/unlock/{userName}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/logininfor/unlock/:userName",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "logininfor",
+                    "unlock",
+                    ":userName"
+                  ],
+                  "variable": [
+                    {
+                      "key": "userName",
+                      "value": "test_user",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/logininfor/unlock/{userName}\noperationId：unlock"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /monitor/logininfor/{infoIds}（DELETE /monitor/logininfor/{infoIds}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/logininfor/:infoIds",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "logininfor",
+                    ":infoIds"
+                  ],
+                  "variable": [
+                    {
+                      "key": "infoIds",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/logininfor/{infoIds}\noperationId：remove_11"
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "系统监控",
+      "item": [
+        {
+          "name": "定时任务",
+          "item": [
+            {
+              "name": "POST /monitor/job（POST /monitor/job）",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /monitor/job\noperationId：add_9",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"jobName\": \"测试任务\",\n  \"jobGroup\": \"DEFAULT\",\n  \"invokeTarget\": \"ryTask.ryNoParams\",\n  \"cronExpression\": \"0/10 * * * * ?\",\n  \"misfirePolicy\": \"3\",\n  \"concurrent\": \"1\",\n  \"status\": \"0\",\n  \"nextValidTime\": \"2026-12-14 00:00:00\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PUT /monitor/job（PUT /monitor/job）",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job"
+                  ]
+                },
+                "description": "来源：OpenAPI PUT /monitor/job\noperationId：edit_9",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"jobId\": 1,\n  \"jobName\": \"测试任务\",\n  \"jobGroup\": \"DEFAULT\",\n  \"invokeTarget\": \"ryTask.ryNoParams\",\n  \"cronExpression\": \"0/10 * * * * ?\",\n  \"misfirePolicy\": \"3\",\n  \"concurrent\": \"1\",\n  \"status\": \"0\",\n  \"nextValidTime\": \"2026-12-14 00:00:00\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "PUT /monitor/job/changeStatus（PUT /monitor/job/changeStatus）",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/changeStatus",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    "changeStatus"
+                  ]
+                },
+                "description": "来源：OpenAPI PUT /monitor/job/changeStatus\noperationId：changeStatus_2",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"jobId\": 1,\n  \"jobName\": \"测试任务\",\n  \"jobGroup\": \"DEFAULT\",\n  \"invokeTarget\": \"ryTask.ryNoParams\",\n  \"cronExpression\": \"0/10 * * * * ?\",\n  \"misfirePolicy\": \"3\",\n  \"concurrent\": \"1\",\n  \"status\": \"0\",\n  \"nextValidTime\": \"2026-12-14 00:00:00\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "POST /monitor/job/export（POST /monitor/job/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /monitor/job/export\noperationId：export_9"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/job/list（GET /monitor/job/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/list?pageNum=1&pageSize=10&jobName=&jobGroup=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "jobName",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "jobGroup",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/job/list\noperationId：list_13\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "立即执行一次（PUT /monitor/job/run）",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/run",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    "run"
+                  ]
+                },
+                "description": "来源：OpenAPI PUT /monitor/job/run\noperationId：run",
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"remark\": \"Postman示例\",\n  \"jobId\": 1,\n  \"jobName\": \"测试任务\",\n  \"jobGroup\": \"DEFAULT\",\n  \"invokeTarget\": \"ryTask.ryNoParams\",\n  \"cronExpression\": \"0/10 * * * * ?\",\n  \"misfirePolicy\": \"3\",\n  \"concurrent\": \"1\",\n  \"status\": \"0\",\n  \"nextValidTime\": \"2026-12-14 00:00:00\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /monitor/job/{jobIds}（DELETE /monitor/job/{jobIds}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/:jobIds",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    ":jobIds"
+                  ],
+                  "variable": [
+                    {
+                      "key": "jobIds",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/job/{jobIds}\noperationId：remove_13"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/job/{jobId}（GET /monitor/job/{jobId}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/job/:jobId",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "job",
+                    ":jobId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "jobId",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/job/{jobId}\noperationId：getInfo_13"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "调度日志",
+          "item": [
+            {
+              "name": "DELETE /monitor/jobLog/clean（DELETE /monitor/jobLog/clean）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/jobLog/clean",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "jobLog",
+                    "clean"
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/jobLog/clean\noperationId：clean_2"
+              },
+              "response": []
+            },
+            {
+              "name": "POST /monitor/jobLog/export（POST /monitor/jobLog/export）",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/jobLog/export",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "jobLog",
+                    "export"
+                  ]
+                },
+                "description": "来源：OpenAPI POST /monitor/jobLog/export\noperationId：export_8"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/jobLog/list（GET /monitor/jobLog/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/jobLog/list?pageNum=1&pageSize=10&jobName=&jobGroup=&status=",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "jobLog",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    },
+                    {
+                      "key": "jobName",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "jobGroup",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    },
+                    {
+                      "key": "status",
+                      "value": "",
+                      "description": "可选筛选条件",
+                      "disabled": true
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/jobLog/list\noperationId：list_12\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /monitor/jobLog/{jobLogIds}（DELETE /monitor/jobLog/{jobLogIds}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/jobLog/:jobLogIds",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "jobLog",
+                    ":jobLogIds"
+                  ],
+                  "variable": [
+                    {
+                      "key": "jobLogIds",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/jobLog/{jobLogIds}\noperationId：remove_12"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/jobLog/{jobLogId}（GET /monitor/jobLog/{jobLogId}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/jobLog/:jobLogId",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "jobLog",
+                    ":jobLogId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "jobLogId",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/jobLog/{jobLogId}\noperationId：getInfo_12"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "服务监控",
+          "item": [
+            {
+              "name": "GET /monitor/server（GET /monitor/server）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/server",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "server"
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/server\noperationId：getInfo_11"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "在线用户",
+          "item": [
+            {
+              "name": "GET /monitor/online/list（GET /monitor/online/list）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/online/list?ipaddr=示例字符串&userName=test_user&pageNum=1&pageSize=10",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "online",
+                    "list"
+                  ],
+                  "query": [
+                    {
+                      "key": "ipaddr",
+                      "value": "示例字符串",
+                      "description": "查询参数"
+                    },
+                    {
+                      "key": "userName",
+                      "value": "test_user",
+                      "description": "查询参数"
+                    },
+                    {
+                      "key": "pageNum",
+                      "value": "1",
+                      "description": "页码"
+                    },
+                    {
+                      "key": "pageSize",
+                      "value": "10",
+                      "description": "每页条数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/online/list\noperationId：list_10\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+              },
+              "response": []
+            },
+            {
+              "name": "DELETE /monitor/online/{tokenId}（DELETE /monitor/online/{tokenId}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/online/:tokenId",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "online",
+                    ":tokenId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "tokenId",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/online/{tokenId}\noperationId：forceLogout"
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "缓存监控",
+          "item": [
+            {
+              "name": "GET /monitor/cache（GET /monitor/cache）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache"
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/cache\noperationId：getInfo_14"
+              },
+              "response": []
+            },
+            {
+              "name": "清除所有缓存（DELETE /monitor/cache/clearCacheAll）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/clearCacheAll",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "clearCacheAll"
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/cache/clearCacheAll\noperationId：clearCacheAll"
+              },
+              "response": []
+            },
+            {
+              "name": "清除缓存键（DELETE /monitor/cache/clearCacheKey/{cacheKey}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/clearCacheKey/:cacheKey",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "clearCacheKey",
+                    ":cacheKey"
+                  ],
+                  "variable": [
+                    {
+                      "key": "cacheKey",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/cache/clearCacheKey/{cacheKey}\noperationId：clearCacheKey"
+              },
+              "response": []
+            },
+            {
+              "name": "清除缓存名称（DELETE /monitor/cache/clearCacheName/{cacheName}）",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/clearCacheName/:cacheName",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "clearCacheName",
+                    ":cacheName"
+                  ],
+                  "variable": [
+                    {
+                      "key": "cacheName",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI DELETE /monitor/cache/clearCacheName/{cacheName}\noperationId：clearCacheName"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/cache/getKeys/{cacheName}（GET /monitor/cache/getKeys/{cacheName}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/getKeys/:cacheName",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "getKeys",
+                    ":cacheName"
+                  ],
+                  "variable": [
+                    {
+                      "key": "cacheName",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/cache/getKeys/{cacheName}\noperationId：getCacheKeys"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/cache/getNames（GET /monitor/cache/getNames）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/getNames",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "getNames"
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/cache/getNames\noperationId：cache"
+              },
+              "response": []
+            },
+            {
+              "name": "GET /monitor/cache/getValue/{cacheName}/{cacheKey}（GET /monitor/cache/getValue/{cacheName}/{cacheKey}）",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/monitor/cache/getValue/:cacheName/:cacheKey",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "monitor",
+                    "cache",
+                    "getValue",
+                    ":cacheName",
+                    ":cacheKey"
+                  ],
+                  "variable": [
+                    {
+                      "key": "cacheName",
+                      "value": "1",
+                      "description": "路径参数"
+                    },
+                    {
+                      "key": "cacheKey",
+                      "value": "1",
+                      "description": "路径参数"
+                    }
+                  ]
+                },
+                "description": "来源：OpenAPI GET /monitor/cache/getValue/{cacheName}/{cacheKey}\noperationId：getCacheValue"
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "个人中心",
+      "item": [
+        {
+          "name": "个人信息（GET /system/user/profile）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "profile"
+              ]
+            },
+            "description": "来源：OpenAPI GET /system/user/profile\noperationId：profile"
+          },
+          "response": []
+        },
+        {
+          "name": "PUT /system/user/profile（PUT /system/user/profile）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/profile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "profile"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user/profile\noperationId：updateProfile",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"userId\": 2,\n  \"deptId\": 103,\n  \"userName\": \"test_user\",\n  \"nickName\": \"测试用户\",\n  \"email\": \"test@example.com\",\n  \"phonenumber\": \"13800000000\",\n  \"sex\": \"0\",\n  \"avatar\": \"\",\n  \"password\": \"Test@12345\",\n  \"status\": \"0\",\n  \"loginIp\": \"示例字符串\",\n  \"loginDate\": \"2026-12-14 00:00:00\",\n  \"pwdUpdateDate\": \"2026-12-14 00:00:00\",\n  \"roleIds\": [\n    2\n  ],\n  \"postIds\": [],\n  \"roleId\": 2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "上传头像（POST /system/user/profile/avatar）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/profile/avatar",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "profile",
+                "avatar"
+              ]
+            },
+            "description": "来源：OpenAPI POST /system/user/profile/avatar\noperationId：avatar",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "avatarfile",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "修改密码（PUT /system/user/profile/updatePwd）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/system/user/profile/updatePwd",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "system",
+                "user",
+                "profile",
+                "updatePwd"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /system/user/profile/updatePwd\noperationId：updatePwd",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"oldPassword\": \"admin123\",\n  \"newPassword\": \"Test@12345\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "代码生成",
+      "item": [
+        {
+          "name": "PUT /tool/gen（PUT /tool/gen）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /tool/gen\noperationId：editSave",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remark\": \"Postman示例\",\n  \"tableId\": 1,\n  \"tableName\": \"sys_user\",\n  \"tableComment\": \"用户信息表\",\n  \"subTableName\": \"示例字符串\",\n  \"subTableFkName\": \"示例字符串\",\n  \"className\": \"SysUser\",\n  \"tplCategory\": \"示例字符串\",\n  \"tplWebType\": \"element-plus\",\n  \"packageName\": \"com.ruoyi.system\",\n  \"moduleName\": \"system\",\n  \"businessName\": \"user\",\n  \"functionName\": \"用户\",\n  \"functionAuthor\": \"ruoyi\",\n  \"formColNum\": 1,\n  \"genType\": \"0\",\n  \"genPath\": \"/\",\n  \"pkColumn\": {\n    \"remark\": \"Postman示例\",\n    \"columnId\": 1,\n    \"tableId\": 1,\n    \"columnName\": \"示例字符串\",\n    \"columnComment\": \"示例字符串\",\n    \"columnType\": \"示例字符串\",\n    \"javaType\": \"示例字符串\",\n    \"javaField\": \"示例字符串\",\n    \"isPk\": \"示例字符串\",\n    \"isIncrement\": \"示例字符串\",\n    \"isRequired\": \"示例字符串\",\n    \"isInsert\": \"示例字符串\",\n    \"isEdit\": \"示例字符串\",\n    \"isList\": \"示例字符串\",\n    \"isQuery\": \"示例字符串\",\n    \"queryType\": \"示例字符串\",\n    \"htmlType\": \"示例字符串\",\n    \"dictType\": \"test_dict\",\n    \"sort\": 1,\n    \"required\": false,\n    \"list\": false,\n    \"pk\": false,\n    \"edit\": false,\n    \"usableColumn\": false,\n    \"insert\": false,\n    \"superColumn\": false,\n    \"query\": false,\n    \"capJavaField\": \"示例字符串\",\n    \"increment\": false\n  },\n  \"subTable\": {\n    \"remark\": \"Postman示例\",\n    \"tableId\": 1,\n    \"tableName\": \"sys_user\",\n    \"tableComment\": \"用户信息表\",\n    \"subTableName\": \"示例字符串\",\n    \"subTableFkName\": \"示例字符串\",\n    \"className\": \"SysUser\",\n    \"tplCategory\": \"示例字符串\",\n    \"tplWebType\": \"element-plus\",\n    \"packageName\": \"com.ruoyi.system\",\n    \"moduleName\": \"system\",\n    \"businessName\": \"user\",\n    \"functionName\": \"用户\",\n    \"functionAuthor\": \"ruoyi\",\n    \"formColNum\": 1,\n    \"genType\": \"0\",\n    \"genPath\": \"/\",\n    \"pkColumn\": {\n      \"remark\": \"Postman示例\",\n      \"columnId\": 1,\n      \"tableId\": 1,\n      \"columnName\": \"示例字符串\",\n      \"columnComment\": \"示例字符串\",\n      \"columnType\": \"示例字符串\",\n      \"javaType\": \"示例字符串\",\n      \"javaField\": \"示例字符串\",\n      \"isPk\": \"示例字符串\",\n      \"isIncrement\": \"示例字符串\",\n      \"isRequired\": \"示例字符串\",\n      \"isInsert\": \"示例字符串\",\n      \"isEdit\": \"示例字符串\",\n      \"isList\": \"示例字符串\",\n      \"isQuery\": \"示例字符串\",\n      \"queryType\": \"示例字符串\",\n      \"htmlType\": \"示例字符串\",\n      \"dictType\": \"test_dict\",\n      \"sort\": 1,\n      \"required\": false,\n      \"list\": false,\n      \"pk\": false,\n      \"edit\": false,\n      \"usableColumn\": false,\n      \"insert\": false,\n      \"superColumn\": false,\n      \"query\": false,\n      \"capJavaField\": \"示例字符串\",\n      \"increment\": false\n    },\n    \"subTable\": {\n      \"remark\": \"Postman示例\",\n      \"tableId\": 1,\n      \"tableName\": \"sys_user\",\n      \"tableComment\": \"用户信息表\",\n      \"subTableName\": \"示例字符串\",\n      \"subTableFkName\": \"示例字符串\",\n      \"className\": \"SysUser\",\n      \"tplCategory\": \"示例字符串\",\n      \"tplWebType\": \"element-plus\",\n      \"packageName\": \"com.ruoyi.system\",\n      \"moduleName\": \"system\",\n      \"businessName\": \"user\",\n      \"functionName\": \"用户\",\n      \"functionAuthor\": \"ruoyi\",\n      \"formColNum\": 1,\n      \"genType\": \"0\",\n      \"genPath\": \"/\",\n      \"pkColumn\": {\n        \"remark\": \"Postman示例\",\n        \"columnId\": 1,\n        \"tableId\": 1,\n        \"columnName\": \"示例字符串\",\n        \"columnComment\": \"示例字符串\",\n        \"columnType\": \"示例字符串\",\n        \"javaType\": \"示例字符串\",\n        \"javaField\": \"示例字符串\",\n        \"isPk\": \"示例字符串\",\n        \"isIncrement\": \"示例字符串\",\n        \"isRequired\": \"示例字符串\",\n        \"isInsert\": \"示例字符串\",\n        \"isEdit\": \"示例字符串\",\n        \"isList\": \"示例字符串\",\n        \"isQuery\": \"示例字符串\",\n        \"queryType\": \"示例字符串\",\n        \"htmlType\": \"示例字符串\",\n        \"dictType\": \"test_dict\",\n        \"sort\": 1,\n        \"required\": false,\n        \"list\": false,\n        \"pk\": false,\n        \"edit\": false,\n        \"usableColumn\": false,\n        \"insert\": false,\n        \"superColumn\": false,\n        \"query\": false,\n        \"capJavaField\": \"示例字符串\",\n        \"increment\": false\n      },\n      \"subTable\": {\n        \"remark\": \"Postman示例\",\n        \"tableId\": 1,\n        \"tableName\": \"sys_user\",\n        \"tableComment\": \"用户信息表\",\n        \"subTableName\": \"示例字符串\",\n        \"subTableFkName\": \"示例字符串\",\n        \"className\": \"SysUser\",\n        \"tplCategory\": \"示例字符串\",\n        \"tplWebType\": \"element-plus\",\n        \"packageName\": \"com.ruoyi.system\",\n        \"moduleName\": \"system\",\n        \"businessName\": \"user\",\n        \"functionName\": \"用户\",\n        \"functionAuthor\": \"ruoyi\",\n        \"formColNum\": 1,\n        \"genType\": \"0\",\n        \"genPath\": \"/\",\n        \"pkColumn\": {\n          \"remark\": \"Postman示例\",\n          \"columnId\": 1,\n          \"tableId\": 1,\n          \"columnName\": \"示例字符串\",\n          \"columnComment\": \"示例字符串\",\n          \"columnType\": \"示例字符串\",\n          \"javaType\": \"示例字符串\",\n          \"javaField\": \"示例字符串\",\n          \"isPk\": \"示例字符串\",\n          \"isIncrement\": \"示例字符串\",\n          \"isRequired\": \"示例字符串\",\n          \"isInsert\": \"示例字符串\",\n          \"isEdit\": \"示例字符串\",\n          \"isList\": \"示例字符串\",\n          \"isQuery\": \"示例字符串\",\n          \"queryType\": \"示例字符串\",\n          \"htmlType\": \"示例字符串\",\n          \"dictType\": \"test_dict\",\n          \"sort\": 1,\n          \"required\": false,\n          \"list\": false,\n          \"pk\": false,\n          \"edit\": false,\n          \"usableColumn\": false,\n          \"insert\": false,\n          \"superColumn\": false,\n          \"query\": false,\n          \"capJavaField\": \"示例字符串\",\n          \"increment\": false\n        },\n        \"subTable\": {\n          \"remark\": \"Postman示例\",\n          \"tableId\": 1,\n          \"tableName\": \"sys_user\",\n          \"tableComment\": \"用户信息表\",\n          \"subTableName\": \"示例字符串\",\n          \"subTableFkName\": \"示例字符串\",\n          \"className\": \"SysUser\",\n          \"tplCategory\": \"示例字符串\",\n          \"tplWebType\": \"element-plus\",\n          \"packageName\": \"com.ruoyi.system\",\n          \"moduleName\": \"system\",\n          \"businessName\": \"user\",\n          \"functionName\": \"用户\",\n          \"functionAuthor\": \"ruoyi\",\n          \"formColNum\": 1,\n          \"genType\": \"0\",\n          \"genPath\": \"/\",\n          \"pkColumn\": {\n            \"remark\": null,\n            \"columnId\": null,\n            \"tableId\": null,\n            \"columnName\": null,\n            \"columnComment\": null,\n            \"columnType\": null,\n            \"javaType\": null,\n            \"javaField\": null,\n            \"isPk\": null,\n            \"isIncrement\": null,\n            \"isRequired\": null,\n            \"isInsert\": null,\n            \"isEdit\": null,\n            \"isList\": null,\n            \"isQuery\": null,\n            \"queryType\": null,\n            \"htmlType\": null,\n            \"dictType\": null,\n            \"sort\": null,\n            \"required\": null,\n            \"list\": null,\n            \"pk\": null,\n            \"edit\": null,\n            \"usableColumn\": null,\n            \"insert\": null,\n            \"superColumn\": null,\n            \"query\": null,\n            \"capJavaField\": null,\n            \"increment\": null\n          },\n          \"subTable\": {\n            \"remark\": null,\n            \"tableId\": null,\n            \"tableName\": null,\n            \"tableComment\": null,\n            \"subTableName\": null,\n            \"subTableFkName\": null,\n            \"className\": null,\n            \"tplCategory\": null,\n            \"tplWebType\": null,\n            \"packageName\": null,\n            \"moduleName\": null,\n            \"businessName\": null,\n            \"functionName\": null,\n            \"functionAuthor\": null,\n            \"formColNum\": null,\n            \"genType\": null,\n            \"genPath\": null,\n            \"pkColumn\": null,\n            \"subTable\": null,\n            \"columns\": null,\n            \"options\": null,\n            \"treeCode\": null,\n            \"treeParentCode\": null,\n            \"treeName\": null,\n            \"parentMenuId\": null,\n            \"parentMenuName\": null,\n            \"view\": null,\n            \"crud\": null,\n            \"tree\": null,\n            \"sub\": null\n          },\n          \"columns\": [\n            null\n          ],\n          \"options\": \"示例字符串\",\n          \"treeCode\": \"示例字符串\",\n          \"treeParentCode\": \"示例字符串\",\n          \"treeName\": \"示例字符串\",\n          \"parentMenuId\": 1,\n          \"parentMenuName\": \"示例字符串\",\n          \"view\": false,\n          \"crud\": false,\n          \"tree\": false,\n          \"sub\": false\n        },\n        \"columns\": [\n          {\n            \"remark\": null,\n            \"columnId\": null,\n            \"tableId\": null,\n            \"columnName\": null,\n            \"columnComment\": null,\n            \"columnType\": null,\n            \"javaType\": null,\n            \"javaField\": null,\n            \"isPk\": null,\n            \"isIncrement\": null,\n            \"isRequired\": null,\n            \"isInsert\": null,\n            \"isEdit\": null,\n            \"isList\": null,\n            \"isQuery\": null,\n            \"queryType\": null,\n            \"htmlType\": null,\n            \"dictType\": null,\n            \"sort\": null,\n            \"required\": null,\n            \"list\": null,\n            \"pk\": null,\n            \"edit\": null,\n            \"usableColumn\": null,\n            \"insert\": null,\n            \"superColumn\": null,\n            \"query\": null,\n            \"capJavaField\": null,\n            \"increment\": null\n          }\n        ],\n        \"options\": \"示例字符串\",\n        \"treeCode\": \"示例字符串\",\n        \"treeParentCode\": \"示例字符串\",\n        \"treeName\": \"示例字符串\",\n        \"parentMenuId\": 1,\n        \"parentMenuName\": \"示例字符串\",\n        \"view\": false,\n        \"crud\": false,\n        \"tree\": false,\n        \"sub\": false\n      },\n      \"columns\": [\n        {\n          \"remark\": \"Postman示例\",\n          \"columnId\": 1,\n          \"tableId\": 1,\n          \"columnName\": \"示例字符串\",\n          \"columnComment\": \"示例字符串\",\n          \"columnType\": \"示例字符串\",\n          \"javaType\": \"示例字符串\",\n          \"javaField\": \"示例字符串\",\n          \"isPk\": \"示例字符串\",\n          \"isIncrement\": \"示例字符串\",\n          \"isRequired\": \"示例字符串\",\n          \"isInsert\": \"示例字符串\",\n          \"isEdit\": \"示例字符串\",\n          \"isList\": \"示例字符串\",\n          \"isQuery\": \"示例字符串\",\n          \"queryType\": \"示例字符串\",\n          \"htmlType\": \"示例字符串\",\n          \"dictType\": \"test_dict\",\n          \"sort\": 1,\n          \"required\": false,\n          \"list\": false,\n          \"pk\": false,\n          \"edit\": false,\n          \"usableColumn\": false,\n          \"insert\": false,\n          \"superColumn\": false,\n          \"query\": false,\n          \"capJavaField\": \"示例字符串\",\n          \"increment\": false\n        }\n      ],\n      \"options\": \"示例字符串\",\n      \"treeCode\": \"示例字符串\",\n      \"treeParentCode\": \"示例字符串\",\n      \"treeName\": \"示例字符串\",\n      \"parentMenuId\": 1,\n      \"parentMenuName\": \"示例字符串\",\n      \"view\": false,\n      \"crud\": false,\n      \"tree\": false,\n      \"sub\": false\n    },\n    \"columns\": [\n      {\n        \"remark\": \"Postman示例\",\n        \"columnId\": 1,\n        \"tableId\": 1,\n        \"columnName\": \"示例字符串\",\n        \"columnComment\": \"示例字符串\",\n        \"columnType\": \"示例字符串\",\n        \"javaType\": \"示例字符串\",\n        \"javaField\": \"示例字符串\",\n        \"isPk\": \"示例字符串\",\n        \"isIncrement\": \"示例字符串\",\n        \"isRequired\": \"示例字符串\",\n        \"isInsert\": \"示例字符串\",\n        \"isEdit\": \"示例字符串\",\n        \"isList\": \"示例字符串\",\n        \"isQuery\": \"示例字符串\",\n        \"queryType\": \"示例字符串\",\n        \"htmlType\": \"示例字符串\",\n        \"dictType\": \"test_dict\",\n        \"sort\": 1,\n        \"required\": false,\n        \"list\": false,\n        \"pk\": false,\n        \"edit\": false,\n        \"usableColumn\": false,\n        \"insert\": false,\n        \"superColumn\": false,\n        \"query\": false,\n        \"capJavaField\": \"示例字符串\",\n        \"increment\": false\n      }\n    ],\n    \"options\": \"示例字符串\",\n    \"treeCode\": \"示例字符串\",\n    \"treeParentCode\": \"示例字符串\",\n    \"treeName\": \"示例字符串\",\n    \"parentMenuId\": 1,\n    \"parentMenuName\": \"示例字符串\",\n    \"view\": false,\n    \"crud\": false,\n    \"tree\": false,\n    \"sub\": false\n  },\n  \"columns\": [\n    {\n      \"remark\": \"Postman示例\",\n      \"columnId\": 1,\n      \"tableId\": 1,\n      \"columnName\": \"示例字符串\",\n      \"columnComment\": \"示例字符串\",\n      \"columnType\": \"示例字符串\",\n      \"javaType\": \"示例字符串\",\n      \"javaField\": \"示例字符串\",\n      \"isPk\": \"示例字符串\",\n      \"isIncrement\": \"示例字符串\",\n      \"isRequired\": \"示例字符串\",\n      \"isInsert\": \"示例字符串\",\n      \"isEdit\": \"示例字符串\",\n      \"isList\": \"示例字符串\",\n      \"isQuery\": \"示例字符串\",\n      \"queryType\": \"示例字符串\",\n      \"htmlType\": \"示例字符串\",\n      \"dictType\": \"test_dict\",\n      \"sort\": 1,\n      \"required\": false,\n      \"list\": false,\n      \"pk\": false,\n      \"edit\": false,\n      \"usableColumn\": false,\n      \"insert\": false,\n      \"superColumn\": false,\n      \"query\": false,\n      \"capJavaField\": \"示例字符串\",\n      \"increment\": false\n    }\n  ],\n  \"options\": \"示例字符串\",\n  \"treeCode\": \"示例字符串\",\n  \"treeParentCode\": \"示例字符串\",\n  \"treeName\": \"示例字符串\",\n  \"parentMenuId\": 1,\n  \"parentMenuName\": \"示例字符串\",\n  \"view\": false,\n  \"crud\": false,\n  \"tree\": false,\n  \"sub\": false\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "批量生成代码（GET /tool/gen/batchGenCode）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/batchGenCode?tables=示例字符串",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "batchGenCode"
+              ],
+              "query": [
+                {
+                  "key": "tables",
+                  "value": "示例字符串",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/batchGenCode\noperationId：batchGenCode"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /tool/gen/column/{tableId}（GET /tool/gen/column/{tableId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/column/:tableId?tableId=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "column",
+                ":tableId"
+              ],
+              "query": [
+                {
+                  "key": "tableId",
+                  "value": "1",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/column/{tableId}\noperationId：columnList"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /tool/gen/db/list（GET /tool/gen/db/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/db/list",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "db",
+                "list"
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/db/list\noperationId：dataList"
+          },
+          "response": []
+        },
+        {
+          "name": "下载文件（GET /tool/gen/download/{tableName}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/download/:tableName",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "download",
+                ":tableName"
+              ],
+              "variable": [
+                {
+                  "key": "tableName",
+                  "value": "sys_user",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/download/{tableName}\noperationId：download"
+          },
+          "response": []
+        },
+        {
+          "name": "生成代码（GET /tool/gen/genCode/{tableName}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/genCode/:tableName",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "genCode",
+                ":tableName"
+              ],
+              "variable": [
+                {
+                  "key": "tableName",
+                  "value": "sys_user",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/genCode/{tableName}\noperationId：genCode"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /tool/gen/importTable（POST /tool/gen/importTable）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/importTable?tables=示例字符串&tplWebType=element-plus",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "importTable"
+              ],
+              "query": [
+                {
+                  "key": "tables",
+                  "value": "示例字符串",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "tplWebType",
+                  "value": "element-plus",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI POST /tool/gen/importTable\noperationId：importTableSave"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /tool/gen/list（GET /tool/gen/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/list?pageNum=1&pageSize=10&tableName=&tableComment=",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "pageNum",
+                  "value": "1",
+                  "description": "页码"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "10",
+                  "description": "每页条数"
+                },
+                {
+                  "key": "tableName",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                },
+                {
+                  "key": "tableComment",
+                  "value": "",
+                  "description": "可选筛选条件",
+                  "disabled": true
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/list\noperationId：genList\n列表默认带 pageNum/pageSize，其它筛选条件已列出但默认禁用。"
+          },
+          "response": []
+        },
+        {
+          "name": "预览代码（GET /tool/gen/preview/{tableId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/preview/:tableId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "preview",
+                ":tableId"
+              ],
+              "variable": [
+                {
+                  "key": "tableId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/preview/{tableId}\noperationId：preview"
+          },
+          "response": []
+        },
+        {
+          "name": "同步数据库（GET /tool/gen/synchDb/{tableName}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/synchDb/:tableName",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                "synchDb",
+                ":tableName"
+              ],
+              "variable": [
+                {
+                  "key": "tableName",
+                  "value": "sys_user",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/synchDb/{tableName}\noperationId：synchDb"
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE /tool/gen/{tableIds}（DELETE /tool/gen/{tableIds}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/:tableIds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                ":tableIds"
+              ],
+              "variable": [
+                {
+                  "key": "tableIds",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /tool/gen/{tableIds}\noperationId：remove_2"
+          },
+          "response": []
+        },
+        {
+          "name": "获取详情（GET /tool/gen/{tableId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/tool/gen/:tableId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "tool",
+                "gen",
+                ":tableId"
+              ],
+              "variable": [
+                {
+                  "key": "tableId",
+                  "value": "1",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /tool/gen/{tableId}\noperationId：getInfo"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "公共接口",
+      "item": [
+        {
+          "name": "GET /common/download（GET /common/download）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/common/download?fileName=test.txt&delete=false",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "common",
+                "download"
+              ],
+              "query": [
+                {
+                  "key": "fileName",
+                  "value": "test.txt",
+                  "description": "查询参数"
+                },
+                {
+                  "key": "delete",
+                  "value": "false",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /common/download\noperationId：fileDownload"
+          },
+          "response": []
+        },
+        {
+          "name": "GET /common/download/resource（GET /common/download/resource）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/common/download/resource?resource=示例字符串",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "common",
+                "download",
+                "resource"
+              ],
+              "query": [
+                {
+                  "key": "resource",
+                  "value": "示例字符串",
+                  "description": "查询参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /common/download/resource\noperationId：resourceDownload"
+          },
+          "response": []
+        },
+        {
+          "name": "POST /common/upload（POST /common/upload）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/common/upload",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "common",
+                "upload"
+              ]
+            },
+            "description": "来源：OpenAPI POST /common/upload\noperationId：uploadFile\n文件上传：在 form-data 中选择本地文件。",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST /common/uploads（POST /common/uploads）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/common/uploads",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "common",
+                "uploads"
+              ]
+            },
+            "description": "来源：OpenAPI POST /common/uploads\noperationId：uploadFiles\n文件上传：在 form-data 中选择本地文件。",
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "files",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "测试接口（非业务）",
+      "item": [
+        {
+          "name": "获取用户列表（GET /test/user/list）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/test/user/list",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test",
+                "user",
+                "list"
+              ]
+            },
+            "description": "来源：OpenAPI GET /test/user/list\noperationId：userList"
+          },
+          "response": []
+        },
+        {
+          "name": "新增（POST /test/user/save）",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/test/user/save",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test",
+                "user",
+                "save"
+              ]
+            },
+            "description": "来源：OpenAPI POST /test/user/save\noperationId：save"
+          },
+          "response": []
+        },
+        {
+          "name": "修改（PUT /test/user/update）",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/test/user/update",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test",
+                "user",
+                "update"
+              ]
+            },
+            "description": "来源：OpenAPI PUT /test/user/update\noperationId：update",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"userId\": 2,\n  \"username\": \"admin\",\n  \"password\": \"Test@12345\",\n  \"mobile\": \"示例字符串\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "获取用户详细（GET /test/user/{userId}）",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/test/user/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test",
+                "user",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI GET /test/user/{userId}\noperationId：getUser"
+          },
+          "response": []
+        },
+        {
+          "name": "删除用户信息（DELETE /test/user/{userId}）",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/test/user/:userId",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "test",
+                "user",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "2",
+                  "description": "路径参数"
+                }
+              ]
+            },
+            "description": "来源：OpenAPI DELETE /test/user/{userId}\noperationId：delete"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

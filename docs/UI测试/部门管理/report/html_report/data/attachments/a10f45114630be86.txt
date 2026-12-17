@@ -1,0 +1,6 @@
+INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
+INFO     root:test_runner.py:36 用例ID: ui_dept_015 模块: 部门管理 场景: 删除保护 标题: 顶级部门不显示删除按钮
+INFO     root:keywords_utils.py:15 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第3步: 断言顶级部门无删除按钮 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) - 索引(None)
+INFO     root:assert_keywords.py:83 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) 不存在

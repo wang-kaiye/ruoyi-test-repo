@@ -1,0 +1,10 @@
+INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
+INFO     root:test_runner.py:36 用例ID: ui_login_001 模块: 登录 场景: 登录成功 标题: admin 登录成功
+INFO     root:keywords_utils.py:15 第1步: 打开登录页 - 数据(http://127.0.0.1:80/login) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第2步: 输入账号 - 数据(admin) - 元素(xpath, //input[@placeholder='账号']) - 索引(None)
+INFO     root:keywords_utils.py:15 第3步: 输入密码 - 数据(admin123) - 元素(xpath, //input[@placeholder='密码']) - 索引(None)
+INFO     root:keywords_utils.py:15 第4步: 点击登录 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'登')]]) - 索引(None)
+INFO     root:keywords_utils.py:15 第5步: 断言进入首页 - 数据(/index) - 元素(None, None) - 索引(None)
+INFO     root:assert_keywords.py:27 当前URL: http://127.0.0.1/index 包含 预期URL: /index
+INFO     root:keywords_utils.py:15 第6步: 断言首页菜单 - 数据(None) - 元素(xpath, //span[.='首页']) - 索引(None)
+INFO     root:assert_keywords.py:70 元素(xpath, //span[.='首页']) 存在

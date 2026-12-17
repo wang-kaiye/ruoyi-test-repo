@@ -1,0 +1,5 @@
+INFO     root:test_runner.py:40 0.用例ID: 20 模块: 角色管理-数据权限 场景: 全部数据 标题: 设置全部数据权限
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/role/dataScope', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMTM1MmNjYTktNDBkZi00OWNkLThiN2MtNDkxYzkyY2MzZWQ0In0.dWQuW2b8C7Bl-8MF03oQrvNmSisMlJ34LZ77iauJBUoDGP0QOFulEpK9s6nv-fsneJR9Y-D-pcnMbGte7UQ_GA'}, 'params': None, 'data': None, 'json': {'roleId': '178', 'dataScope': '1', 'deptIds': []}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+INFO     root:asserts.py:24 3.JDBC响应断言: 实际结果(1) == 预期结果(1)

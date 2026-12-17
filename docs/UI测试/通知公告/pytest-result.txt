@@ -1,0 +1,131 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:25:44 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:25:44 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_001 模块: 通知公告 场景: 进入页面 标题: 进入通知公告页面
+2026-12-15 14:25:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:46 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:46 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:25:47 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入公告标题']) 存在
+2026-12-15 14:25:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:25:47 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //button[.//span[.='新增']]) 存在
+PASSED                                                                   [ 10%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:25:50 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:25:50 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_002 模块: 通知公告 场景: 查询 标题: 按公告标题 维护 查询
+2026-12-15 14:25:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:52 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(维护) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:25:52 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:25:52 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'维护通知')]) - 索引(None)
+2026-12-15 14:25:52 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'维护通知')]) 存在
+PASSED                                                                   [ 20%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:25:56 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:25:56 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_003 模块: 通知公告 场景: 查询空结果 标题: 查询不存在公告显示暂无数据
+2026-12-15 14:25:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:25:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(zzz_no_notice) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:25:58 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:25:58 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:25:58 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [ 30%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:01 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:01 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_004 模块: 通知公告 场景: 新增弹窗 标题: 打开新增公告弹窗
+2026-12-15 14:26:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:26:04 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:04 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入公告标题']) 存在
+PASSED                                                                   [ 40%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:07 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:07 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_005 模块: 通知公告 场景: 新增校验 标题: 新增公告标题为空提示
+2026-12-15 14:26:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:26:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:26:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'公告标题不能为空')]) - 索引(None)
+2026-12-15 14:26:10 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'公告标题不能为空')]) 存在
+PASSED                                                                   [ 50%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:13 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:13 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_006 模块: 通知公告 场景: 新增 标题: 新增公告 at_ui_notice_01
+2026-12-15 14:26:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:26:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入 - 数据(at_ui_notice_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//div[contains(@class,'el-form-item')][.//label[contains(.,'公告类型')]]//div[contains(@class,'el-select')]) - 索引(None)
+2026-12-15 14:26:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 执行JS - 数据(var els=[...document.querySelectorAll('li.el-select-dropdown__item')];var el=els.find(e=>e.offsetParent!==null&&e.textContent.trim()==='通知');if(el){el.click();}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 等待 - 数据(1) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:26:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第9步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
+2026-12-15 14:26:17 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
+PASSED                                                                   [ 60%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:21 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:21 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_007 模块: 通知公告 场景: 查询新增公告 标题: 查询公告 at_ui_notice_01
+2026-12-15 14:26:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_notice_01) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:26:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_notice_01')]) - 索引(None)
+2026-12-15 14:26:23 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_notice_01')]) 存在
+PASSED                                                                   [ 70%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:27 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:27 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_008 模块: 通知公告 场景: 修改 标题: 修改公告标题为 at_ui_notice_01改
+2026-12-15 14:26:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_notice_01) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:26:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_notice_01')]//button[.//span[contains(.,'修改')]]) - 索引(None)
+2026-12-15 14:26:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 输入 - 数据(at_ui_notice_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:26:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-15 14:26:30 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+PASSED                                                                   [ 80%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:33 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:33 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_009 模块: 通知公告 场景: 删除 标题: 删除公告 at_ui_notice_01改
+2026-12-15 14:26:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_notice_01改) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:26:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_notice_01改')]//button[.//span[contains(.,'删除')]]) - 索引(None)
+2026-12-15 14:26:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-15 14:26:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
+2026-12-15 14:26:37 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
+PASSED                                                                   [ 90%]
+testcases/test_runner.py::TestRunner::test_case[case9] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:40 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:40 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_notice_010 模块: 通知公告 场景: 删除后查询 标题: 删除后查询显示暂无数据
+2026-12-15 14:26:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/notice) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_notice_01改) - 元素(xpath, //input[@placeholder='请输入公告标题']) - 索引(None)
+2026-12-15 14:26:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:26:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:26:42 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [100%]
+
+======================== 10 passed in 62.61s (0:01:02) ========================

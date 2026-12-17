@@ -1,0 +1,1173 @@
+2026-12-16 17:20:59,184 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-16 17:20:59,196 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-12-16 17:20:59,197 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-12-16 17:20:59,197 INFO o.a.j.JMeter: Setting JMeter property: httpclient=.reset_state_on_thread_group_iteration=false
+2026-12-16 17:20:59,204 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-16 17:20:59,204 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: java.version=1.8.0_211
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: os.name=Windows 10
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: os.version=10.0
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: file.encoding=GBK
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-16 17:20:59,205 INFO o.a.j.JMeter: Available Processors =16
+2026-12-16 17:20:59,211 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-16 17:20:59,212 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-16 17:20:59,212 INFO o.a.j.JMeter: JMeterHome=E:\develop\Jmeter\apache-jmeter-5.6.3
+2026-12-16 17:20:59,212 INFO o.a.j.JMeter: user.dir  =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 17:20:59,212 INFO o.a.j.JMeter: PWD       =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 17:21:04,161 INFO o.a.j.JMeter: IP: 192.168.10.1 Name: LAPTOP-IVK0J8K6 FullName: LAPTOP-IVK0J8K6
+2026-12-16 17:21:04,175 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps'
+2026-12-16 17:21:04,177 INFO o.a.j.s.FileServer: Default base='E:\develop\Jmeter\apache-jmeter-5.6.3\bin'
+2026-12-16 17:21:04,179 INFO o.a.j.s.FileServer: Set new base='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx'
+2026-12-16 17:21:04,298 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-16 17:21:04,314 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-16 17:21:04,319 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-16 17:21:04,325 INFO o.a.j.s.SaveService: Loading file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx\高频率-500QPS.jmx
+2026-12-16 17:21:04,378 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 17:21:04,379 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 17:21:04,379 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 17:21:04,379 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 17:21:04,379 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-16 17:21:04,379 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-16 17:21:04,678 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-16 17:21:04,681 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-16 17:21:04,681 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\result-throughput-500qps.jtl
+2026-12-16 17:21:04,682 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: E:\develop\Jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-16 17:21:04,682 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-16 17:21:04,687 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-16 17:21:04,689 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-16 17:21:04,690 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,694 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,695 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,695 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 17:21:04,695 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 17:21:04,696 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-16 17:21:04,696 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 17:21:04,696 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 17:21:04,696 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-16 17:21:04,696 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 17:21:04,705 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-16 17:21:04,706 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 17:21:04,706 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 17:21:04,710 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-16 17:21:04,710 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-16 17:21:04,910 INFO o.a.j.r.ClassFinder: Will scan jar E:\develop\Jmeter\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-3.1.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-16 17:21:04,928 INFO o.a.j.r.ClassFinder: Will scan jar E:\develop\Jmeter\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-16 17:21:05,209 INFO o.a.j.JMeter: Running test (1797412865209)
+2026-12-16 17:21:05,210 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-16 17:21:05,210 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : 登录获取token 
+2026-12-16 17:21:05,210 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group 登录获取token.
+2026-12-16 17:21:05,210 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 17:21:05,210 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-16 17:21:05,213 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 17:21:05,213 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-16 17:21:05,216 INFO o.a.j.t.JMeterThread: Thread started: 登录获取token 1-1
+2026-12-16 17:21:05,232 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-IVK0J8K6
+2026-12-16 17:21:05,238 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-16 17:21:05,239 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-16 17:21:05,239 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-16 17:21:05,239 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-16 17:21:05,239 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-16 17:21:06,018 INFO o.a.j.t.JMeterThread: Thread is done: 登录获取token 1-1
+2026-12-16 17:21:06,020 INFO o.a.j.t.JMeterThread: Thread finished: 登录获取token 1-1
+2026-12-16 17:21:06,020 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-16 17:21:06,083 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 高频率-用户列表-500QPS
+2026-12-16 17:21:06,083 INFO o.a.j.e.StandardJMeterEngine: Starting 500 threads for group 高频率-用户列表-500QPS.
+2026-12-16 17:21:06,083 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 17:21:06,083 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=500 ramp-up=5 delayedStart=false
+2026-12-16 17:21:06,085 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-1
+2026-12-16 17:21:06,096 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-2
+2026-12-16 17:21:06,105 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-3
+2026-12-16 17:21:06,114 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-4
+2026-12-16 17:21:06,124 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-5
+2026-12-16 17:21:06,135 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-6
+2026-12-16 17:21:06,143 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-7
+2026-12-16 17:21:06,154 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-8
+2026-12-16 17:21:06,168 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-9
+2026-12-16 17:21:06,177 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-10
+2026-12-16 17:21:06,187 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-11
+2026-12-16 17:21:06,195 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-12
+2026-12-16 17:21:06,206 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-13
+2026-12-16 17:21:06,216 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-14
+2026-12-16 17:21:06,223 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-15
+2026-12-16 17:21:06,234 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-16
+2026-12-16 17:21:06,245 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-17
+2026-12-16 17:21:06,247 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 17:21:06,247 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-16 17:21:06,264 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-19
+2026-12-16 17:21:06,266 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-18
+2026-12-16 17:21:06,275 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-20
+2026-12-16 17:21:06,283 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-21
+2026-12-16 17:21:06,293 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-22
+2026-12-16 17:21:06,304 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-23
+2026-12-16 17:21:06,316 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-24
+2026-12-16 17:21:06,325 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-25
+2026-12-16 17:21:06,337 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-26
+2026-12-16 17:21:06,344 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-27
+2026-12-16 17:21:06,354 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-28
+2026-12-16 17:21:06,363 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-29
+2026-12-16 17:21:06,374 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-30
+2026-12-16 17:21:06,384 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-31
+2026-12-16 17:21:06,393 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-32
+2026-12-16 17:21:06,403 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-33
+2026-12-16 17:21:06,414 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-34
+2026-12-16 17:21:06,424 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-35
+2026-12-16 17:21:06,433 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-36
+2026-12-16 17:21:06,444 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-37
+2026-12-16 17:21:06,454 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-38
+2026-12-16 17:21:06,464 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-39
+2026-12-16 17:21:06,475 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-40
+2026-12-16 17:21:06,485 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-41
+2026-12-16 17:21:06,494 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-42
+2026-12-16 17:21:06,506 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-43
+2026-12-16 17:21:06,515 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-44
+2026-12-16 17:21:06,524 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-45
+2026-12-16 17:21:06,534 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-46
+2026-12-16 17:21:06,544 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-47
+2026-12-16 17:21:06,555 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-48
+2026-12-16 17:21:06,563 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-49
+2026-12-16 17:21:06,574 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-50
+2026-12-16 17:21:06,584 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-51
+2026-12-16 17:21:06,595 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-52
+2026-12-16 17:21:06,604 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-53
+2026-12-16 17:21:06,613 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-54
+2026-12-16 17:21:06,624 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-55
+2026-12-16 17:21:06,635 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-56
+2026-12-16 17:21:06,644 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-57
+2026-12-16 17:21:06,654 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-58
+2026-12-16 17:21:06,665 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-59
+2026-12-16 17:21:06,675 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-60
+2026-12-16 17:21:06,683 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-61
+2026-12-16 17:21:06,695 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-62
+2026-12-16 17:21:06,704 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-63
+2026-12-16 17:21:06,713 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-64
+2026-12-16 17:21:06,725 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-65
+2026-12-16 17:21:06,735 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-66
+2026-12-16 17:21:06,744 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-67
+2026-12-16 17:21:06,753 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-68
+2026-12-16 17:21:06,764 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-69
+2026-12-16 17:21:06,774 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-70
+2026-12-16 17:21:06,784 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-71
+2026-12-16 17:21:06,794 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-72
+2026-12-16 17:21:06,803 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-73
+2026-12-16 17:21:06,815 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-74
+2026-12-16 17:21:06,825 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-75
+2026-12-16 17:21:06,834 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-76
+2026-12-16 17:21:06,845 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-77
+2026-12-16 17:21:06,854 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-78
+2026-12-16 17:21:06,865 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-79
+2026-12-16 17:21:06,875 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-80
+2026-12-16 17:21:06,884 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-81
+2026-12-16 17:21:06,893 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-82
+2026-12-16 17:21:06,904 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-83
+2026-12-16 17:21:06,914 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-84
+2026-12-16 17:21:06,923 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-85
+2026-12-16 17:21:06,933 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-86
+2026-12-16 17:21:06,945 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-87
+2026-12-16 17:21:06,954 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-88
+2026-12-16 17:21:06,964 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-89
+2026-12-16 17:21:06,974 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-90
+2026-12-16 17:21:06,983 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-91
+2026-12-16 17:21:06,994 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-92
+2026-12-16 17:21:07,004 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-93
+2026-12-16 17:21:07,014 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-94
+2026-12-16 17:21:07,023 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-95
+2026-12-16 17:21:07,035 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-96
+2026-12-16 17:21:07,044 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-97
+2026-12-16 17:21:07,054 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-98
+2026-12-16 17:21:07,063 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-99
+2026-12-16 17:21:07,074 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-100
+2026-12-16 17:21:07,085 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-101
+2026-12-16 17:21:07,094 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-102
+2026-12-16 17:21:07,104 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-103
+2026-12-16 17:21:07,114 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-104
+2026-12-16 17:21:07,124 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-105
+2026-12-16 17:21:07,134 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-106
+2026-12-16 17:21:07,144 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-107
+2026-12-16 17:21:07,153 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-108
+2026-12-16 17:21:07,164 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-109
+2026-12-16 17:21:07,174 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-110
+2026-12-16 17:21:07,185 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-111
+2026-12-16 17:21:07,193 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-112
+2026-12-16 17:21:07,203 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-113
+2026-12-16 17:21:07,214 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-114
+2026-12-16 17:21:07,225 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-115
+2026-12-16 17:21:07,233 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-116
+2026-12-16 17:21:07,244 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-117
+2026-12-16 17:21:07,253 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-118
+2026-12-16 17:21:07,264 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-119
+2026-12-16 17:21:07,274 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-120
+2026-12-16 17:21:07,283 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-121
+2026-12-16 17:21:07,293 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-122
+2026-12-16 17:21:07,305 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-123
+2026-12-16 17:21:07,315 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-124
+2026-12-16 17:21:07,325 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-125
+2026-12-16 17:21:07,334 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-126
+2026-12-16 17:21:07,343 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-127
+2026-12-16 17:21:07,355 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-128
+2026-12-16 17:21:07,364 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-129
+2026-12-16 17:21:07,373 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-130
+2026-12-16 17:21:07,383 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-131
+2026-12-16 17:21:07,393 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-132
+2026-12-16 17:21:07,404 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-133
+2026-12-16 17:21:07,414 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-134
+2026-12-16 17:21:07,423 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-135
+2026-12-16 17:21:07,433 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-136
+2026-12-16 17:21:07,444 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-137
+2026-12-16 17:21:07,454 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-138
+2026-12-16 17:21:07,463 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-139
+2026-12-16 17:21:07,473 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-140
+2026-12-16 17:21:07,484 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-141
+2026-12-16 17:21:07,496 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-142
+2026-12-16 17:21:07,505 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-143
+2026-12-16 17:21:07,514 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-144
+2026-12-16 17:21:07,524 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-145
+2026-12-16 17:21:07,534 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-146
+2026-12-16 17:21:07,543 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-147
+2026-12-16 17:21:07,553 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-148
+2026-12-16 17:21:07,564 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-149
+2026-12-16 17:21:07,575 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-150
+2026-12-16 17:21:07,585 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-151
+2026-12-16 17:21:07,594 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-152
+2026-12-16 17:21:07,604 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-153
+2026-12-16 17:21:07,614 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-154
+2026-12-16 17:21:07,624 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-155
+2026-12-16 17:21:07,634 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-156
+2026-12-16 17:21:07,644 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-157
+2026-12-16 17:21:07,655 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-158
+2026-12-16 17:21:07,666 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-159
+2026-12-16 17:21:07,673 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-160
+2026-12-16 17:21:07,684 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-161
+2026-12-16 17:21:07,693 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-162
+2026-12-16 17:21:07,705 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-163
+2026-12-16 17:21:07,714 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-164
+2026-12-16 17:21:07,724 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-165
+2026-12-16 17:21:07,733 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-166
+2026-12-16 17:21:07,744 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-167
+2026-12-16 17:21:07,754 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-168
+2026-12-16 17:21:07,764 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-169
+2026-12-16 17:21:07,774 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-170
+2026-12-16 17:21:07,783 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-171
+2026-12-16 17:21:07,795 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-172
+2026-12-16 17:21:07,806 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-173
+2026-12-16 17:21:07,814 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-174
+2026-12-16 17:21:07,824 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-175
+2026-12-16 17:21:07,833 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-176
+2026-12-16 17:21:07,844 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-177
+2026-12-16 17:21:07,854 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-178
+2026-12-16 17:21:07,863 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-179
+2026-12-16 17:21:07,875 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-180
+2026-12-16 17:21:07,885 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-181
+2026-12-16 17:21:07,894 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-182
+2026-12-16 17:21:07,904 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-183
+2026-12-16 17:21:07,915 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-184
+2026-12-16 17:21:07,925 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-185
+2026-12-16 17:21:07,933 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-186
+2026-12-16 17:21:07,943 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-187
+2026-12-16 17:21:07,953 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-188
+2026-12-16 17:21:07,964 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-189
+2026-12-16 17:21:07,975 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-190
+2026-12-16 17:21:07,983 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-191
+2026-12-16 17:21:07,995 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-192
+2026-12-16 17:21:08,004 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-193
+2026-12-16 17:21:08,014 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-194
+2026-12-16 17:21:08,025 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-195
+2026-12-16 17:21:08,034 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-196
+2026-12-16 17:21:08,045 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-197
+2026-12-16 17:21:08,055 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-198
+2026-12-16 17:21:08,065 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-199
+2026-12-16 17:21:08,075 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-200
+2026-12-16 17:21:08,084 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-201
+2026-12-16 17:21:08,096 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-202
+2026-12-16 17:21:08,106 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-203
+2026-12-16 17:21:08,116 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-204
+2026-12-16 17:21:08,127 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-205
+2026-12-16 17:21:08,136 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-206
+2026-12-16 17:21:08,145 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-207
+2026-12-16 17:21:08,157 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-208
+2026-12-16 17:21:08,167 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-209
+2026-12-16 17:21:08,177 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-210
+2026-12-16 17:21:08,187 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-211
+2026-12-16 17:21:08,195 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-212
+2026-12-16 17:21:08,207 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-213
+2026-12-16 17:21:08,216 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-214
+2026-12-16 17:21:08,225 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-215
+2026-12-16 17:21:08,234 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-216
+2026-12-16 17:21:08,245 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-217
+2026-12-16 17:21:08,254 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-218
+2026-12-16 17:21:08,264 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-219
+2026-12-16 17:21:08,273 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-220
+2026-12-16 17:21:08,285 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-221
+2026-12-16 17:21:08,294 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-222
+2026-12-16 17:21:08,305 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-223
+2026-12-16 17:21:08,314 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-224
+2026-12-16 17:21:08,324 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-225
+2026-12-16 17:21:08,334 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-226
+2026-12-16 17:21:08,346 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-227
+2026-12-16 17:21:08,354 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-228
+2026-12-16 17:21:08,365 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-229
+2026-12-16 17:21:08,374 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-230
+2026-12-16 17:21:08,387 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-231
+2026-12-16 17:21:08,397 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-232
+2026-12-16 17:21:08,406 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-233
+2026-12-16 17:21:08,417 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-234
+2026-12-16 17:21:08,427 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-235
+2026-12-16 17:21:08,436 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-236
+2026-12-16 17:21:08,445 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-237
+2026-12-16 17:21:08,454 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-238
+2026-12-16 17:21:08,464 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-239
+2026-12-16 17:21:08,474 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-240
+2026-12-16 17:21:08,485 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-241
+2026-12-16 17:21:08,494 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-242
+2026-12-16 17:21:08,504 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-243
+2026-12-16 17:21:08,515 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-244
+2026-12-16 17:21:08,524 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-245
+2026-12-16 17:21:08,534 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-246
+2026-12-16 17:21:08,544 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-247
+2026-12-16 17:21:08,558 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-248
+2026-12-16 17:21:08,567 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-249
+2026-12-16 17:21:08,575 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-250
+2026-12-16 17:21:08,596 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-252
+2026-12-16 17:21:08,596 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-251
+2026-12-16 17:21:08,617 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-253
+2026-12-16 17:21:08,619 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-254
+2026-12-16 17:21:08,628 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-255
+2026-12-16 17:21:08,638 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-256
+2026-12-16 17:21:08,656 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-258
+2026-12-16 17:21:08,664 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-257
+2026-12-16 17:21:08,668 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-259
+2026-12-16 17:21:08,685 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-260
+2026-12-16 17:21:08,693 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-262
+2026-12-16 17:21:08,703 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-263
+2026-12-16 17:21:08,723 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-261
+2026-12-16 17:21:08,732 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-264
+2026-12-16 17:21:08,741 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-265
+2026-12-16 17:21:08,747 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-266
+2026-12-16 17:21:08,765 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-268
+2026-12-16 17:21:08,783 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-267
+2026-12-16 17:21:08,787 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-270
+2026-12-16 17:21:08,797 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-271
+2026-12-16 17:21:08,811 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-272
+2026-12-16 17:21:08,821 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-273
+2026-12-16 17:21:08,828 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-274
+2026-12-16 17:21:08,839 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-275
+2026-12-16 17:21:08,839 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-276
+2026-12-16 17:21:08,864 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-277
+2026-12-16 17:21:08,866 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-269
+2026-12-16 17:21:08,869 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-278
+2026-12-16 17:21:08,879 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-279
+2026-12-16 17:21:08,899 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-281
+2026-12-16 17:21:08,910 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-282
+2026-12-16 17:21:08,961 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-287
+2026-12-16 17:21:08,969 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-283
+2026-12-16 17:21:08,971 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-280
+2026-12-16 17:21:08,983 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-288
+2026-12-16 17:21:08,994 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-284
+2026-12-16 17:21:08,999 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-286
+2026-12-16 17:21:09,000 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-290
+2026-12-16 17:21:09,004 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-285
+2026-12-16 17:21:09,012 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-291
+2026-12-16 17:21:09,022 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-292
+2026-12-16 17:21:09,024 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-295
+2026-12-16 17:21:09,032 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-293
+2026-12-16 17:21:09,035 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-296
+2026-12-16 17:21:09,061 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-289
+2026-12-16 17:21:09,096 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-299
+2026-12-16 17:21:09,105 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-300
+2026-12-16 17:21:09,105 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-303
+2026-12-16 17:21:09,109 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-294
+2026-12-16 17:21:09,121 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-302
+2026-12-16 17:21:09,137 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-297
+2026-12-16 17:21:09,142 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-304
+2026-12-16 17:21:09,147 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-298
+2026-12-16 17:21:09,153 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-305
+2026-12-16 17:21:09,171 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-306
+2026-12-16 17:21:09,183 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-301
+2026-12-16 17:21:09,184 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-307
+2026-12-16 17:21:09,203 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-310
+2026-12-16 17:21:09,211 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-308
+2026-12-16 17:21:09,221 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-312
+2026-12-16 17:21:09,222 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-309
+2026-12-16 17:21:09,231 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-313
+2026-12-16 17:21:09,258 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-314
+2026-12-16 17:21:09,266 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-315
+2026-12-16 17:21:09,272 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-311
+2026-12-16 17:21:09,291 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-316
+2026-12-16 17:21:09,292 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-319
+2026-12-16 17:21:09,312 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-321
+2026-12-16 17:21:09,330 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-317
+2026-12-16 17:21:09,341 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-318
+2026-12-16 17:21:09,344 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-322
+2026-12-16 17:21:09,356 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-323
+2026-12-16 17:21:09,362 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-320
+2026-12-16 17:21:09,362 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-326
+2026-12-16 17:21:09,370 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-324
+2026-12-16 17:21:09,371 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-327
+2026-12-16 17:21:09,380 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-328
+2026-12-16 17:21:09,380 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-325
+2026-12-16 17:21:09,426 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-330
+2026-12-16 17:21:09,442 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-334
+2026-12-16 17:21:09,449 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-332
+2026-12-16 17:21:09,450 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-329
+2026-12-16 17:21:09,452 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-335
+2026-12-16 17:21:09,459 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-333
+2026-12-16 17:21:09,463 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-336
+2026-12-16 17:21:09,468 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-331
+2026-12-16 17:21:09,504 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-343
+2026-12-16 17:21:09,504 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-338
+2026-12-16 17:21:09,524 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-345
+2026-12-16 17:21:09,528 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-340
+2026-12-16 17:21:09,535 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-337
+2026-12-16 17:21:09,537 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-346
+2026-12-16 17:21:09,538 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-341
+2026-12-16 17:21:09,544 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-342
+2026-12-16 17:21:09,548 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-339
+2026-12-16 17:21:09,563 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-344
+2026-12-16 17:21:09,594 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-347
+2026-12-16 17:21:09,607 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-348
+2026-12-16 17:21:09,620 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-349
+2026-12-16 17:21:09,625 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-350
+2026-12-16 17:21:09,640 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-351
+2026-12-16 17:21:09,661 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-353
+2026-12-16 17:21:09,680 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-352
+2026-12-16 17:21:09,687 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-355
+2026-12-16 17:21:09,691 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-354
+2026-12-16 17:21:09,691 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-356
+2026-12-16 17:21:09,707 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-357
+2026-12-16 17:21:09,708 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-358
+2026-12-16 17:21:09,719 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-359
+2026-12-16 17:21:09,730 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-360
+2026-12-16 17:21:09,740 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-361
+2026-12-16 17:21:09,770 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-362
+2026-12-16 17:21:09,777 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-364
+2026-12-16 17:21:09,780 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-363
+2026-12-16 17:21:09,790 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-366
+2026-12-16 17:21:09,803 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-367
+2026-12-16 17:21:09,804 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-365
+2026-12-16 17:21:09,816 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-374
+2026-12-16 17:21:09,834 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-368
+2026-12-16 17:21:09,844 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-369
+2026-12-16 17:21:09,849 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-370
+2026-12-16 17:21:09,863 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-378
+2026-12-16 17:21:09,867 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-371
+2026-12-16 17:21:09,874 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-372
+2026-12-16 17:21:09,883 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-375
+2026-12-16 17:21:09,884 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-373
+2026-12-16 17:21:09,895 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-382
+2026-12-16 17:21:09,913 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-376
+2026-12-16 17:21:09,922 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-377
+2026-12-16 17:21:09,923 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-379
+2026-12-16 17:21:09,952 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-380
+2026-12-16 17:21:09,962 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-381
+2026-12-16 17:21:09,987 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-383
+2026-12-16 17:21:09,989 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-384
+2026-12-16 17:21:09,999 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-385
+2026-12-16 17:21:10,003 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-386
+2026-12-16 17:21:10,007 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-393
+2026-12-16 17:21:10,012 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-387
+2026-12-16 17:21:10,014 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-394
+2026-12-16 17:21:10,022 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-388
+2026-12-16 17:21:10,032 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-389
+2026-12-16 17:21:10,037 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-396
+2026-12-16 17:21:10,042 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-390
+2026-12-16 17:21:10,052 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-391
+2026-12-16 17:21:10,061 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-392
+2026-12-16 17:21:10,091 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-395
+2026-12-16 17:21:10,105 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-403
+2026-12-16 17:21:10,109 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-397
+2026-12-16 17:21:10,126 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-398
+2026-12-16 17:21:10,128 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-399
+2026-12-16 17:21:10,137 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-400
+2026-12-16 17:21:10,148 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-401
+2026-12-16 17:21:10,154 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-408
+2026-12-16 17:21:10,157 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-402
+2026-12-16 17:21:10,177 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-404
+2026-12-16 17:21:10,194 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-405
+2026-12-16 17:21:10,196 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-406
+2026-12-16 17:21:10,204 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-413
+2026-12-16 17:21:10,206 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-407
+2026-12-16 17:21:10,224 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-409
+2026-12-16 17:21:10,235 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-410
+2026-12-16 17:21:10,245 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-411
+2026-12-16 17:21:10,255 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-412
+2026-12-16 17:21:10,273 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-420
+2026-12-16 17:21:10,280 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-414
+2026-12-16 17:21:10,285 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-421
+2026-12-16 17:21:10,292 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-415
+2026-12-16 17:21:10,294 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-416
+2026-12-16 17:21:10,295 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-422
+2026-12-16 17:21:10,311 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-417
+2026-12-16 17:21:10,314 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-418
+2026-12-16 17:21:10,325 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-419
+2026-12-16 17:21:10,364 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-423
+2026-12-16 17:21:10,368 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-428
+2026-12-16 17:21:10,380 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-424
+2026-12-16 17:21:10,390 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-425
+2026-12-16 17:21:10,393 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-426
+2026-12-16 17:21:10,403 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-427
+2026-12-16 17:21:10,419 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-430
+2026-12-16 17:21:10,429 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-431
+2026-12-16 17:21:10,430 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-429
+2026-12-16 17:21:10,437 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-432
+2026-12-16 17:21:10,447 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-433
+2026-12-16 17:21:10,456 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-434
+2026-12-16 17:21:10,466 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-435
+2026-12-16 17:21:10,473 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-436
+2026-12-16 17:21:10,482 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-437
+2026-12-16 17:21:10,492 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-438
+2026-12-16 17:21:10,502 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-439
+2026-12-16 17:21:10,520 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-440
+2026-12-16 17:21:10,528 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-441
+2026-12-16 17:21:10,531 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-442
+2026-12-16 17:21:10,540 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-443
+2026-12-16 17:21:10,550 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-444
+2026-12-16 17:21:10,560 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-445
+2026-12-16 17:21:10,565 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-449
+2026-12-16 17:21:10,572 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-446
+2026-12-16 17:21:10,580 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-447
+2026-12-16 17:21:10,590 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-448
+2026-12-16 17:21:10,605 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-453
+2026-12-16 17:21:10,608 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-450
+2026-12-16 17:21:10,614 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-454
+2026-12-16 17:21:10,618 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-451
+2026-12-16 17:21:10,627 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-452
+2026-12-16 17:21:10,655 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-458
+2026-12-16 17:21:10,656 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-455
+2026-12-16 17:21:10,666 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-456
+2026-12-16 17:21:10,684 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-457
+2026-12-16 17:21:10,702 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-459
+2026-12-16 17:21:10,702 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-460
+2026-12-16 17:21:10,719 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-461
+2026-12-16 17:21:10,730 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-462
+2026-12-16 17:21:10,738 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-463
+2026-12-16 17:21:10,743 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-464
+2026-12-16 17:21:10,757 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-465
+2026-12-16 17:21:10,765 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-466
+2026-12-16 17:21:10,770 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-467
+2026-12-16 17:21:10,779 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-468
+2026-12-16 17:21:10,797 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-469
+2026-12-16 17:21:10,798 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-470
+2026-12-16 17:21:10,816 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-471
+2026-12-16 17:21:10,825 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-472
+2026-12-16 17:21:10,834 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-473
+2026-12-16 17:21:10,836 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-476
+2026-12-16 17:21:10,845 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-474
+2026-12-16 17:21:10,854 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-475
+2026-12-16 17:21:10,867 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-477
+2026-12-16 17:21:10,885 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-478
+2026-12-16 17:21:10,894 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-479
+2026-12-16 17:21:10,903 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-480
+2026-12-16 17:21:10,913 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-481
+2026-12-16 17:21:10,923 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-483
+2026-12-16 17:21:10,924 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-482
+2026-12-16 17:21:10,934 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-486
+2026-12-16 17:21:10,944 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-487
+2026-12-16 17:21:10,944 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-484
+2026-12-16 17:21:10,945 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-485
+2026-12-16 17:21:10,955 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-488
+2026-12-16 17:21:10,993 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-490
+2026-12-16 17:21:10,993 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-489
+2026-12-16 17:21:11,012 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-492
+2026-12-16 17:21:11,013 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-491
+2026-12-16 17:21:11,014 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-494
+2026-12-16 17:21:11,022 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-493
+2026-12-16 17:21:11,042 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-495
+2026-12-16 17:21:11,045 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-497
+2026-12-16 17:21:11,052 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-496
+2026-12-16 17:21:11,070 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-498
+2026-12-16 17:21:11,090 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-499
+2026-12-16 17:21:11,091 INFO o.a.j.t.JMeterThread: Thread started: 高频率-用户列表-500QPS 1-500
+2026-12-16 17:21:30,029 INFO o.a.j.r.Summariser: summary +  12378 in 00:00:25 =  499.1/s Avg:    11 Min:     6 Max:   206 Err:     0 (0.00%) Active: 500 Started: 500 Finished: 0
+2026-12-16 17:22:00,011 INFO o.a.j.r.Summariser: summary +  15000 in 00:00:30 =  500.0/s Avg:     9 Min:     6 Max:    72 Err:     0 (0.00%) Active: 500 Started: 500 Finished: 0
+2026-12-16 17:22:00,011 INFO o.a.j.r.Summariser: summary =  27378 in 00:00:55 =  499.6/s Avg:    10 Min:     6 Max:   206 Err:     0 (0.00%)
+2026-12-16 17:22:30,000 INFO o.a.j.r.Summariser: summary +  14998 in 00:00:30 =  500.1/s Avg:    15 Min:     6 Max:   497 Err:     0 (0.00%) Active: 500 Started: 500 Finished: 0
+2026-12-16 17:22:30,000 INFO o.a.j.r.Summariser: summary =  42376 in 00:01:25 =  499.8/s Avg:    12 Min:     6 Max:   497 Err:     0 (0.00%)
+2026-12-16 17:23:00,010 INFO o.a.j.r.Summariser: summary +  15002 in 00:00:30 =  499.9/s Avg:    10 Min:     6 Max:    94 Err:     0 (0.00%) Active: 500 Started: 500 Finished: 0
+2026-12-16 17:23:00,010 INFO o.a.j.r.Summariser: summary =  57378 in 00:01:55 =  499.8/s Avg:    11 Min:     6 Max:   497 Err:     0 (0.00%)
+2026-12-16 17:23:05,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-68
+2026-12-16 17:23:05,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-47
+2026-12-16 17:23:05,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-118
+2026-12-16 17:23:05,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-98
+2026-12-16 17:23:05,146 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-39
+2026-12-16 17:23:05,168 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-82
+2026-12-16 17:23:05,173 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-171
+2026-12-16 17:23:05,175 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-27
+2026-12-16 17:23:05,175 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-142
+2026-12-16 17:23:05,175 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-22
+2026-12-16 17:23:05,176 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-205
+2026-12-16 17:23:05,179 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-99
+2026-12-16 17:23:05,184 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-119
+2026-12-16 17:23:05,185 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-57
+2026-12-16 17:23:05,192 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-143
+2026-12-16 17:23:05,192 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-206
+2026-12-16 17:23:05,194 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-172
+2026-12-16 17:23:05,194 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-69
+2026-12-16 17:23:05,208 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-207
+2026-12-16 17:23:05,208 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-83
+2026-12-16 17:23:05,213 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-144
+2026-12-16 17:23:05,218 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-249
+2026-12-16 17:23:05,222 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-173
+2026-12-16 17:23:05,222 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-120
+2026-12-16 17:23:05,222 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-100
+2026-12-16 17:23:05,226 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-33
+2026-12-16 17:23:05,229 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-250
+2026-12-16 17:23:05,229 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-48
+2026-12-16 17:23:05,229 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-208
+2026-12-16 17:23:05,240 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-174
+2026-12-16 17:23:05,244 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-209
+2026-12-16 17:23:05,244 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-145
+2026-12-16 17:23:05,261 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-121
+2026-12-16 17:23:05,261 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-58
+2026-12-16 17:23:05,262 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-40
+2026-12-16 17:23:05,268 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-299
+2026-12-16 17:23:05,268 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-354
+2026-12-16 17:23:05,268 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-356
+2026-12-16 17:23:05,273 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-2
+2026-12-16 17:23:05,276 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-251
+2026-12-16 17:23:05,282 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-252
+2026-12-16 17:23:05,291 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-300
+2026-12-16 17:23:05,291 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-175
+2026-12-16 17:23:05,291 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-84
+2026-12-16 17:23:05,292 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-210
+2026-12-16 17:23:05,292 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-101
+2026-12-16 17:23:05,293 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-303
+2026-12-16 17:23:05,294 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-70
+2026-12-16 17:23:05,295 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-146
+2026-12-16 17:23:05,300 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-357
+2026-12-16 17:23:05,300 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-4
+2026-12-16 17:23:05,302 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-358
+2026-12-16 17:23:05,302 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-122
+2026-12-16 17:23:05,302 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-294
+2026-12-16 17:23:05,302 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-23
+2026-12-16 17:23:05,309 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-176
+2026-12-16 17:23:05,313 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-211
+2026-12-16 17:23:05,313 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-359
+2026-12-16 17:23:05,314 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-302
+2026-12-16 17:23:05,322 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-147
+2026-12-16 17:23:05,322 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-253
+2026-12-16 17:23:05,327 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-360
+2026-12-16 17:23:05,327 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-212
+2026-12-16 17:23:05,333 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-254
+2026-12-16 17:23:05,335 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-85
+2026-12-16 17:23:05,341 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-102
+2026-12-16 17:23:05,343 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-49
+2026-12-16 17:23:05,343 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-361
+2026-12-16 17:23:05,343 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-177
+2026-12-16 17:23:05,346 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-297
+2026-12-16 17:23:05,349 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-255
+2026-12-16 17:23:05,355 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-304
+2026-12-16 17:23:05,359 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-213
+2026-12-16 17:23:05,359 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-123
+2026-12-16 17:23:05,360 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-71
+2026-12-16 17:23:05,361 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-148
+2026-12-16 17:23:05,363 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-298
+2026-12-16 17:23:05,364 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-59
+2026-12-16 17:23:05,367 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-256
+2026-12-16 17:23:05,369 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-305
+2026-12-16 17:23:05,369 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-178
+2026-12-16 17:23:05,371 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-15
+2026-12-16 17:23:05,373 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-103
+2026-12-16 17:23:05,377 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-214
+2026-12-16 17:23:05,378 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-34
+2026-12-16 17:23:05,387 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-362
+2026-12-16 17:23:05,389 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-86
+2026-12-16 17:23:05,389 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-11
+2026-12-16 17:23:05,389 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-12
+2026-12-16 17:23:05,391 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-179
+2026-12-16 17:23:05,393 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-149
+2026-12-16 17:23:05,398 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-41
+2026-12-16 17:23:05,398 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-124
+2026-12-16 17:23:05,399 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-364
+2026-12-16 17:23:05,403 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-363
+2026-12-16 17:23:05,403 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-306
+2026-12-16 17:23:05,403 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-258
+2026-12-16 17:23:05,405 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-215
+2026-12-16 17:23:05,414 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-366
+2026-12-16 17:23:05,426 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-307
+2026-12-16 17:23:05,425 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-301
+2026-12-16 17:23:05,426 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-257
+2026-12-16 17:23:05,430 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-259
+2026-12-16 17:23:05,431 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-180
+2026-12-16 17:23:05,431 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-216
+2026-12-16 17:23:05,437 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-365
+2026-12-16 17:23:05,437 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-367
+2026-12-16 17:23:05,438 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-150
+2026-12-16 17:23:05,438 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-72
+2026-12-16 17:23:05,442 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-104
+2026-12-16 17:23:05,442 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-125
+2026-12-16 17:23:05,447 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-1
+2026-12-16 17:23:05,449 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-60
+2026-12-16 17:23:05,451 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-217
+2026-12-16 17:23:05,453 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-374
+2026-12-16 17:23:05,459 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-310
+2026-12-16 17:23:05,460 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-50
+2026-12-16 17:23:05,461 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-28
+2026-12-16 17:23:05,462 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-19
+2026-12-16 17:23:05,464 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-87
+2026-12-16 17:23:05,464 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-181
+2026-12-16 17:23:05,465 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-260
+2026-12-16 17:23:05,474 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-308
+2026-12-16 17:23:05,476 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-151
+2026-12-16 17:23:05,476 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-368
+2026-12-16 17:23:05,480 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-218
+2026-12-16 17:23:05,481 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-262
+2026-12-16 17:23:05,485 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-126
+2026-12-16 17:23:05,493 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-369
+2026-12-16 17:23:05,494 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-312
+2026-12-16 17:23:05,495 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-182
+2026-12-16 17:23:05,497 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-309
+2026-12-16 17:23:05,499 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-105
+2026-12-16 17:23:05,499 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-370
+2026-12-16 17:23:05,501 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-73
+2026-12-16 17:23:05,502 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-263
+2026-12-16 17:23:05,502 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-219
+2026-12-16 17:23:05,505 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-152
+2026-12-16 17:23:05,509 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-313
+2026-12-16 17:23:05,520 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-453
+2026-12-16 17:23:05,521 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-378
+2026-12-16 17:23:05,521 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-450
+2026-12-16 17:23:05,522 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-220
+2026-12-16 17:23:05,522 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-183
+2026-12-16 17:23:05,524 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-127
+2026-12-16 17:23:05,530 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-371
+2026-12-16 17:23:05,535 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-451
+2026-12-16 17:23:05,536 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-88
+2026-12-16 17:23:05,537 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-18
+2026-12-16 17:23:05,542 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-372
+2026-12-16 17:23:05,544 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-452
+2026-12-16 17:23:05,547 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-153
+2026-12-16 17:23:05,547 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-61
+2026-12-16 17:23:05,547 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-261
+2026-12-16 17:23:05,551 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-5
+2026-12-16 17:23:05,551 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-42
+2026-12-16 17:23:05,551 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-106
+2026-12-16 17:23:05,556 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-16
+2026-12-16 17:23:05,556 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-29
+2026-12-16 17:23:05,556 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-375
+2026-12-16 17:23:05,556 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-373
+2026-12-16 17:23:05,558 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-13
+2026-12-16 17:23:05,558 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-314
+2026-12-16 17:23:05,559 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-14
+2026-12-16 17:23:05,560 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-221
+2026-12-16 17:23:05,564 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-184
+2026-12-16 17:23:05,570 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-382
+2026-12-16 17:23:05,570 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-264
+2026-12-16 17:23:05,570 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-315
+2026-12-16 17:23:05,578 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-35
+2026-12-16 17:23:05,579 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-51
+2026-12-16 17:23:05,580 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-265
+2026-12-16 17:23:05,580 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-222
+2026-12-16 17:23:05,582 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-311
+2026-12-16 17:23:05,582 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-128
+2026-12-16 17:23:05,583 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-185
+2026-12-16 17:23:05,586 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-154
+2026-12-16 17:23:05,593 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-266
+2026-12-16 17:23:05,593 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-376
+2026-12-16 17:23:05,601 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-107
+2026-12-16 17:23:05,604 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-223
+2026-12-16 17:23:05,604 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-74
+2026-12-16 17:23:05,604 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-89
+2026-12-16 17:23:05,604 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-3
+2026-12-16 17:23:05,606 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-186
+2026-12-16 17:23:05,610 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-379
+2026-12-16 17:23:05,610 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-377
+2026-12-16 17:23:05,610 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-316
+2026-12-16 17:23:05,610 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-155
+2026-12-16 17:23:05,612 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-129
+2026-12-16 17:23:05,613 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-319
+2026-12-16 17:23:05,620 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-62
+2026-12-16 17:23:05,621 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-268
+2026-12-16 17:23:05,626 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-224
+2026-12-16 17:23:05,628 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-187
+2026-12-16 17:23:05,630 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-108
+2026-12-16 17:23:05,634 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-130
+2026-12-16 17:23:05,639 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-156
+2026-12-16 17:23:05,642 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-90
+2026-12-16 17:23:05,642 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-321
+2026-12-16 17:23:05,642 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-225
+2026-12-16 17:23:05,647 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-380
+2026-12-16 17:23:05,649 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-75
+2026-12-16 17:23:05,650 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-188
+2026-12-16 17:23:05,656 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-267
+2026-12-16 17:23:05,663 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-270
+2026-12-16 17:23:05,666 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-381
+2026-12-16 17:23:05,666 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-226
+2026-12-16 17:23:05,670 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-317
+2026-12-16 17:23:05,670 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-462
+2026-12-16 17:23:05,677 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-463
+2026-12-16 17:23:05,677 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-157
+2026-12-16 17:23:05,685 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-131
+2026-12-16 17:23:05,690 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-464
+2026-12-16 17:23:05,690 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-109
+2026-12-16 17:23:05,691 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-189
+2026-12-16 17:23:05,691 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-24
+2026-12-16 17:23:05,693 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-271
+2026-12-16 17:23:05,697 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-318
+2026-12-16 17:23:05,697 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-36
+2026-12-16 17:23:05,704 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-322
+2026-12-16 17:23:05,704 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-227
+2026-12-16 17:23:05,705 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-91
+2026-12-16 17:23:05,705 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-465
+2026-12-16 17:23:05,705 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-384
+2026-12-16 17:23:05,705 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-383
+2026-12-16 17:23:05,708 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-8
+2026-12-16 17:23:05,708 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-52
+2026-12-16 17:23:05,712 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-466
+2026-12-16 17:23:05,712 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-20
+2026-12-16 17:23:05,717 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-467
+2026-12-16 17:23:05,717 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-43
+2026-12-16 17:23:05,717 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-63
+2026-12-16 17:23:05,723 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-385
+2026-12-16 17:23:05,725 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-468
+2026-12-16 17:23:05,726 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-386
+2026-12-16 17:23:05,726 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-272
+2026-12-16 17:23:05,733 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-9
+2026-12-16 17:23:05,733 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-158
+2026-12-16 17:23:05,735 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-393
+2026-12-16 17:23:05,735 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-228
+2026-12-16 17:23:05,737 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-323
+2026-12-16 17:23:05,741 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-190
+2026-12-16 17:23:05,741 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-387
+2026-12-16 17:23:05,745 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-320
+2026-12-16 17:23:05,748 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-326
+2026-12-16 17:23:05,748 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-394
+2026-12-16 17:23:05,750 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-469
+2026-12-16 17:23:05,750 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-132
+2026-12-16 17:23:05,756 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-470
+2026-12-16 17:23:05,757 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-388
+2026-12-16 17:23:05,760 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-273
+2026-12-16 17:23:05,761 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-30
+2026-12-16 17:23:05,765 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-76
+2026-12-16 17:23:05,765 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-324
+2026-12-16 17:23:05,767 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-327
+2026-12-16 17:23:05,767 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-229
+2026-12-16 17:23:05,767 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-110
+2026-12-16 17:23:05,772 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-191
+2026-12-16 17:23:05,774 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-274
+2026-12-16 17:23:05,778 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-471
+2026-12-16 17:23:05,778 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-389
+2026-12-16 17:23:05,785 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-325
+2026-12-16 17:23:05,785 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-396
+2026-12-16 17:23:05,786 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-6
+2026-12-16 17:23:05,786 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-92
+2026-12-16 17:23:05,786 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-328
+2026-12-16 17:23:05,789 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-133
+2026-12-16 17:23:05,789 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-472
+2026-12-16 17:23:05,790 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-159
+2026-12-16 17:23:05,794 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-390
+2026-12-16 17:23:05,794 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-230
+2026-12-16 17:23:05,796 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-275
+2026-12-16 17:23:05,797 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-53
+2026-12-16 17:23:05,798 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-276
+2026-12-16 17:23:05,801 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-160
+2026-12-16 17:23:05,802 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-192
+2026-12-16 17:23:05,806 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-44
+2026-12-16 17:23:05,806 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-391
+2026-12-16 17:23:05,806 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-111
+2026-12-16 17:23:05,809 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-231
+2026-12-16 17:23:05,811 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-64
+2026-12-16 17:23:05,816 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-392
+2026-12-16 17:23:05,816 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-193
+2026-12-16 17:23:05,821 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-475
+2026-12-16 17:23:05,821 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-77
+2026-12-16 17:23:05,834 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-477
+2026-12-16 17:23:05,834 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-134
+2026-12-16 17:23:05,834 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-161
+2026-12-16 17:23:05,834 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-93
+2026-12-16 17:23:05,835 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-232
+2026-12-16 17:23:05,835 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-277
+2026-12-16 17:23:05,838 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-112
+2026-12-16 17:23:05,838 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-269
+2026-12-16 17:23:05,840 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-194
+2026-12-16 17:23:05,843 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-330
+2026-12-16 17:23:05,843 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-278
+2026-12-16 17:23:05,850 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-395
+2026-12-16 17:23:05,850 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-233
+2026-12-16 17:23:05,855 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-478
+2026-12-16 17:23:05,855 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-162
+2026-12-16 17:23:05,858 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-279
+2026-12-16 17:23:05,858 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-135
+2026-12-16 17:23:05,859 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-37
+2026-12-16 17:23:05,861 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-479
+2026-12-16 17:23:05,867 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-54
+2026-12-16 17:23:05,871 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-403
+2026-12-16 17:23:05,874 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-195
+2026-12-16 17:23:05,875 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-480
+2026-12-16 17:23:05,875 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-334
+2026-12-16 17:23:05,875 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-78
+2026-12-16 17:23:05,875 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-397
+2026-12-16 17:23:05,875 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-234
+2026-12-16 17:23:05,888 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-481
+2026-12-16 17:23:05,889 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-332
+2026-12-16 17:23:05,890 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-329
+2026-12-16 17:23:05,898 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-483
+2026-12-16 17:23:05,898 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-335
+2026-12-16 17:23:05,898 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-94
+2026-12-16 17:23:05,899 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-113
+2026-12-16 17:23:05,899 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-482
+2026-12-16 17:23:05,899 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-163
+2026-12-16 17:23:05,903 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-398
+2026-12-16 17:23:05,914 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-399
+2026-12-16 17:23:05,920 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-333
+2026-12-16 17:23:05,921 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-486
+2026-12-16 17:23:05,922 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-281
+2026-12-16 17:23:05,922 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-235
+2026-12-16 17:23:05,926 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-196
+2026-12-16 17:23:05,927 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-25
+2026-12-16 17:23:05,927 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-21
+2026-12-16 17:23:05,928 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-336
+2026-12-16 17:23:05,928 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-31
+2026-12-16 17:23:05,928 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-136
+2026-12-16 17:23:05,928 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-65
+2026-12-16 17:23:05,930 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-45
+2026-12-16 17:23:05,931 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-400
+2026-12-16 17:23:05,932 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-487
+2026-12-16 17:23:05,932 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-484
+2026-12-16 17:23:05,935 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-331
+2026-12-16 17:23:05,937 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-236
+2026-12-16 17:23:05,937 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-282
+2026-12-16 17:23:05,941 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-164
+2026-12-16 17:23:05,942 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-401
+2026-12-16 17:23:05,946 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-197
+2026-12-16 17:23:05,950 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-114
+2026-12-16 17:23:05,951 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-402
+2026-12-16 17:23:05,951 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-95
+2026-12-16 17:23:05,951 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-237
+2026-12-16 17:23:05,952 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-408
+2026-12-16 17:23:05,952 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-10
+2026-12-16 17:23:05,952 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-137
+2026-12-16 17:23:05,952 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-17
+2026-12-16 17:23:05,959 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-198
+2026-12-16 17:23:05,959 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-165
+2026-12-16 17:23:05,959 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-79
+2026-12-16 17:23:05,970 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-238
+2026-12-16 17:23:05,972 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-7
+2026-12-16 17:23:05,974 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-66
+2026-12-16 17:23:05,977 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-55
+2026-12-16 17:23:05,979 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-343
+2026-12-16 17:23:05,979 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-404
+2026-12-16 17:23:05,979 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-199
+2026-12-16 17:23:05,980 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-138
+2026-12-16 17:23:05,980 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-338
+2026-12-16 17:23:05,983 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-239
+2026-12-16 17:23:05,995 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-115
+2026-12-16 17:23:05,995 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-166
+2026-12-16 17:23:06,006 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-405
+2026-12-16 17:23:06,008 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-492
+2026-12-16 17:23:06,009 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-491
+2026-12-16 17:23:06,010 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-406
+2026-12-16 17:23:06,010 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-494
+2026-12-16 17:23:06,015 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-46
+2026-12-16 17:23:06,015 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-38
+2026-12-16 17:23:06,016 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-240
+2026-12-16 17:23:06,017 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-200
+2026-12-16 17:23:06,017 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-96
+2026-12-16 17:23:06,020 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-493
+2026-12-16 17:23:06,020 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-413
+2026-12-16 17:23:06,020 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-345
+2026-12-16 17:23:06,022 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-407
+2026-12-16 17:23:06,030 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-287
+2026-12-16 17:23:06,030 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-340
+2026-12-16 17:23:06,030 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-139
+2026-12-16 17:23:06,040 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-80
+2026-12-16 17:23:06,040 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-167
+2026-12-16 17:23:06,043 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-495
+2026-12-16 17:23:06,048 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-497
+2026-12-16 17:23:06,048 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-201
+2026-12-16 17:23:06,049 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-409
+2026-12-16 17:23:06,049 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-337
+2026-12-16 17:23:06,051 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-241
+2026-12-16 17:23:06,053 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-346
+2026-12-16 17:23:06,053 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-116
+2026-12-16 17:23:06,053 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-283
+2026-12-16 17:23:06,055 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-280
+2026-12-16 17:23:06,055 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-341
+2026-12-16 17:23:06,055 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-496
+2026-12-16 17:23:06,062 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-342
+2026-12-16 17:23:06,062 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-67
+2026-12-16 17:23:06,062 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-410
+2026-12-16 17:23:06,067 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-242
+2026-12-16 17:23:06,067 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-339
+2026-12-16 17:23:06,070 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-140
+2026-12-16 17:23:06,074 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-168
+2026-12-16 17:23:06,076 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-498
+2026-12-16 17:23:06,076 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-32
+2026-12-16 17:23:06,076 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-411
+2026-12-16 17:23:06,076 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-288
+2026-12-16 17:23:06,076 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-97
+2026-12-16 17:23:06,081 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-26
+2026-12-16 17:23:06,081 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-202
+2026-12-16 17:23:06,090 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-412
+2026-12-16 17:23:06,090 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-344
+2026-12-16 17:23:06,090 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-243
+2026-12-16 17:23:06,099 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-499
+2026-12-16 17:23:06,099 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-500
+2026-12-16 17:23:06,100 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-117
+2026-12-16 17:23:06,100 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-81
+2026-12-16 17:23:06,101 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-284
+2026-12-16 17:23:06,103 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-56
+2026-12-16 17:23:06,105 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-169
+2026-12-16 17:23:06,107 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-286
+2026-12-16 17:23:06,108 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-290
+2026-12-16 17:23:06,110 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-141
+2026-12-16 17:23:06,115 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-420
+2026-12-16 17:23:06,115 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-203
+2026-12-16 17:23:06,116 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-285
+2026-12-16 17:23:06,118 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-244
+2026-12-16 17:23:06,121 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-414
+2026-12-16 17:23:06,131 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-421
+2026-12-16 17:23:06,133 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-291
+2026-12-16 17:23:06,133 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-347
+2026-12-16 17:23:06,138 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-204
+2026-12-16 17:23:06,138 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-170
+2026-12-16 17:23:06,138 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-170
+2026-12-16 17:23:06,140 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-415
+2026-12-16 17:23:06,143 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-416
+2026-12-16 17:23:06,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-422
+2026-12-16 17:23:06,144 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-245
+2026-12-16 17:23:06,147 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-348
+2026-12-16 17:23:06,149 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-292
+2026-12-16 17:23:06,153 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-295
+2026-12-16 17:23:06,156 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-350
+2026-12-16 17:23:06,156 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-296
+2026-12-16 17:23:06,156 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-417
+2026-12-16 17:23:06,158 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-247
+2026-12-16 17:23:06,158 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-418
+2026-12-16 17:23:06,158 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-247
+2026-12-16 17:23:06,158 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-419
+2026-12-16 17:23:06,159 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-246
+2026-12-16 17:23:06,159 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-246
+2026-12-16 17:23:06,160 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-349
+2026-12-16 17:23:06,161 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-293
+2026-12-16 17:23:06,164 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-351
+2026-12-16 17:23:06,166 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-248
+2026-12-16 17:23:06,166 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-248
+2026-12-16 17:23:06,172 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-428
+2026-12-16 17:23:06,172 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-423
+2026-12-16 17:23:06,175 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-353
+2026-12-16 17:23:06,175 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-289
+2026-12-16 17:23:06,175 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-289
+2026-12-16 17:23:06,186 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-424
+2026-12-16 17:23:06,187 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-352
+2026-12-16 17:23:06,187 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-352
+2026-12-16 17:23:06,192 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-429
+2026-12-16 17:23:06,192 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-431
+2026-12-16 17:23:06,192 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-425
+2026-12-16 17:23:06,194 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-355
+2026-12-16 17:23:06,194 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-355
+2026-12-16 17:23:06,194 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-426
+2026-12-16 17:23:06,198 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-427
+2026-12-16 17:23:06,198 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-432
+2026-12-16 17:23:06,202 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-433
+2026-12-16 17:23:06,206 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-434
+2026-12-16 17:23:06,206 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-430
+2026-12-16 17:23:06,209 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-438
+2026-12-16 17:23:06,210 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-435
+2026-12-16 17:23:06,210 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-437
+2026-12-16 17:23:06,213 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-439
+2026-12-16 17:23:06,215 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-436
+2026-12-16 17:23:06,217 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-440
+2026-12-16 17:23:06,220 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-441
+2026-12-16 17:23:06,222 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-443
+2026-12-16 17:23:06,225 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-444
+2026-12-16 17:23:06,226 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-445
+2026-12-16 17:23:06,226 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-449
+2026-12-16 17:23:06,229 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-442
+2026-12-16 17:23:06,229 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-442
+2026-12-16 17:23:06,231 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-446
+2026-12-16 17:23:06,231 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-446
+2026-12-16 17:23:06,233 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-448
+2026-12-16 17:23:06,233 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-448
+2026-12-16 17:23:06,235 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-447
+2026-12-16 17:23:06,235 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-447
+2026-12-16 17:23:06,235 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-456
+2026-12-16 17:23:06,235 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-456
+2026-12-16 17:23:06,237 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-455
+2026-12-16 17:23:06,237 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-455
+2026-12-16 17:23:06,238 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-454
+2026-12-16 17:23:06,238 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-454
+2026-12-16 17:23:06,239 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-457
+2026-12-16 17:23:06,239 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-457
+2026-12-16 17:23:06,239 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-460
+2026-12-16 17:23:06,239 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-460
+2026-12-16 17:23:06,241 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-459
+2026-12-16 17:23:06,241 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-458
+2026-12-16 17:23:06,241 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-459
+2026-12-16 17:23:06,241 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-458
+2026-12-16 17:23:06,246 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-461
+2026-12-16 17:23:06,246 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-461
+2026-12-16 17:23:06,249 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-473
+2026-12-16 17:23:06,249 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-474
+2026-12-16 17:23:06,249 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-485
+2026-12-16 17:23:06,249 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-476
+2026-12-16 17:23:06,250 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-485
+2026-12-16 17:23:06,250 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-473
+2026-12-16 17:23:06,250 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-474
+2026-12-16 17:23:06,250 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-476
+2026-12-16 17:23:06,253 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-488
+2026-12-16 17:23:06,253 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-489
+2026-12-16 17:23:06,253 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-488
+2026-12-16 17:23:06,253 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-489
+2026-12-16 17:23:06,254 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 高频率-用户列表-500QPS 1-490
+2026-12-16 17:23:06,254 INFO o.a.j.t.JMeterThread: Thread finished: 高频率-用户列表-500QPS 1-490
+2026-12-16 17:23:06,255 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-16 17:23:06,265 INFO o.a.j.r.Summariser: summary +   3131 in 00:00:06 =  500.5/s Avg:     8 Min:     6 Max:    17 Err:     0 (0.00%) Active: 0 Started: 500 Finished: 500
+2026-12-16 17:23:06,265 INFO o.a.j.r.Summariser: summary =  60509 in 00:02:01 =  499.8/s Avg:    11 Min:     6 Max:   497 Err:     0 (0.00%)
+2026-12-16 17:23:06,268 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-16 17:23:06,268 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-16 17:23:06,296 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-16 17:23:07,807 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-16 17:23:07,807 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-16 17:23:07,810 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-16 17:23:07,810 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-16 17:23:07,823 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-16 17:23:07,827 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-16 17:23:07,827 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-16 17:23:07,827 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-16 17:23:08,010 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-16 17:23:08,011 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-16 17:23:08,011 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-16 17:23:08,011 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-16 17:23:08,144 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-16 17:23:08,145 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 423563 samples
+2026-12-16 17:23:08,145 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-16 17:23:08,145 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-16 17:23:08,145 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-16 17:23:08,146 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-16 17:23:08,146 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-16 17:23:08,146 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-16 17:23:08,147 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-16 17:23:08,149 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-16 17:23:08,149 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-16 17:23:08,149 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-16 17:23:08,149 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 907635 samples
+2026-12-16 17:23:08,150 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 181527 samples
+2026-12-16 17:23:08,150 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 60509 samples
+2026-12-16 17:23:08,150 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 60509 samples produced in 1s 824 ms on channel 0
+2026-12-16 17:23:08,150 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-16 17:23:08,263 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-12-16 17:23:08,264 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-16 17:23:08,264 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-16 17:23:08,265 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-16 17:23:08,265 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps\statistics.json
+2026-12-16 17:23:08,317 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-16 17:23:08,320 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps
+2026-12-16 17:23:08,427 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps, creating folder structure
+2026-12-16 17:23:08,431 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'E:\develop\Jmeter\apache-jmeter-5.6.3\bin\report-template' to 'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps', got message: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps, found non empty folder with following content [E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高频率\report-throughput-500qps\statistics.json], will be ignored
+2026-12-16 17:23:08,892 INFO o.a.j.JMeter: Dashboard generated

@@ -1,0 +1,159 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:22:49 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:22:49 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_001 模块: 菜单管理 场景: 进入页面 标题: 进入菜单管理页面
+2026-12-15 14:22:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:22:51 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入菜单名称']) 存在
+2026-12-15 14:22:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'新增')]]) - 索引(None)
+2026-12-15 14:22:51 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //button[.//span[contains(.,'新增')]]) 存在
+PASSED                                                                   [  8%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:22:55 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:22:55 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_002 模块: 菜单管理 场景: 树形 标题: 菜单管理默认首行显示根菜单
+2026-12-15 14:22:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-table__body')]//tr[1]//td[contains(.,'系统管理')]) - 索引(None)
+2026-12-15 14:22:57 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-table__body')]//tr[1]//td[contains(.,'系统管理')]) 存在
+2026-12-15 14:22:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
+2026-12-15 14:22:57 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) 存在
+PASSED                                                                   [ 16%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:01 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:01 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_003 模块: 菜单管理 场景: 树形 标题: 展开菜单树显示子菜单
+2026-12-15 14:23:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
+2026-12-15 14:23:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-table__body')]//td[contains(.,'用户管理')]) - 索引(None)
+2026-12-15 14:23:03 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-table__body')]//td[contains(.,'用户管理')]) 存在
+PASSED                                                                   [ 25%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:07 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:07 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_004 模块: 菜单管理 场景: 查询 标题: 按菜单名称 用户管理 查询
+2026-12-15 14:23:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(用户管理) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:23:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'用户管理')]) - 索引(None)
+2026-12-15 14:23:09 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'用户管理')]) 存在
+PASSED                                                                   [ 33%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:13 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:13 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_005 模块: 菜单管理 场景: 查询空结果 标题: 查询不存在菜单显示暂无数据
+2026-12-15 14:23:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(zzz_no_menu) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:23:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:23:16 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [ 41%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:19 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:19 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_006 模块: 菜单管理 场景: 新增弹窗 标题: 菜单类型切换字段联动
+2026-12-15 14:23:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:20 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:23:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入路由地址']) - 索引(None)
+2026-12-15 14:23:21 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入路由地址']) 存在
+2026-12-15 14:23:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素不存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入组件路径']) - 索引(None)
+2026-12-15 14:23:24 assert_keywords.py [函数:assert_element_not_exist] [line:83 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入组件路径']) 不存在
+2026-12-15 14:23:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 点击 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//label[contains(@class,'el-radio')][contains(.,'菜单')]) - 索引(None)
+2026-12-15 14:23:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 等待 - 数据(1) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言元素存在 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入组件路径']) - 索引(None)
+2026-12-15 14:23:25 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入组件路径']) 存在
+PASSED                                                                   [ 50%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:29 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:29 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_007 模块: 菜单管理 场景: 新增校验 标题: 新增菜单名称为空提示
+2026-12-15 14:23:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:23:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:23:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'菜单名称不能为空')]) - 索引(None)
+2026-12-15 14:23:32 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'菜单名称不能为空')]) 存在
+PASSED                                                                   [ 58%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:35 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:35 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_008 模块: 菜单管理 场景: 新增 标题: 新增目录 at_ui_menu_01
+2026-12-15 14:23:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-15 14:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入 - 数据(at_ui_menu_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 输入 - 数据(1) - 元素(xpath, //div[contains(@class,'el-dialog')]//div[contains(@class,'el-form-item')][.//label[contains(.,'显示排序')]]//input) - 索引(None)
+2026-12-15 14:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 输入 - 数据(at_ui_menu_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入路由地址']) - 索引(None)
+2026-12-15 14:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
+2026-12-15 14:23:38 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
+PASSED                                                                   [ 66%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:42 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:42 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_009 模块: 菜单管理 场景: 查询新增菜单 标题: 查询菜单 at_ui_menu_01
+2026-12-15 14:23:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_menu_01) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:23:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_menu_01')]) - 索引(None)
+2026-12-15 14:23:44 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_menu_01')]) 存在
+PASSED                                                                   [ 75%]
+testcases/test_runner.py::TestRunner::test_case[case9] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:47 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:47 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_010 模块: 菜单管理 场景: 修改 标题: 修改菜单名称为 at_ui_menu_01改
+2026-12-15 14:23:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_menu_01) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:23:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_menu_01')]//button[.//span[contains(.,'修改')]]) - 索引(None)
+2026-12-15 14:23:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 输入 - 数据(at_ui_menu_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:23:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-15 14:23:51 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+PASSED                                                                   [ 83%]
+testcases/test_runner.py::TestRunner::test_case[case10] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:23:55 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:23:55 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_011 模块: 菜单管理 场景: 删除 标题: 删除菜单 at_ui_menu_01改
+2026-12-15 14:23:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_menu_01改) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_menu_01改')]//button[.//span[contains(.,'删除')]]) - 索引(None)
+2026-12-15 14:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-15 14:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
+2026-12-15 14:23:58 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
+PASSED                                                                   [ 91%]
+testcases/test_runner.py::TestRunner::test_case[case11] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:24:01 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:24:01 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_menu_012 模块: 菜单管理 场景: 删除后查询 标题: 删除后查询显示暂无数据
+2026-12-15 14:24:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:24:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/menu) - 元素(None, None) - 索引(None)
+2026-12-15 14:24:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(at_ui_menu_01改) - 元素(xpath, //input[@placeholder='请输入菜单名称']) - 索引(None)
+2026-12-15 14:24:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:24:04 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:24:04 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [100%]
+
+======================== 12 passed in 78.72s (0:01:18) ========================

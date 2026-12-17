@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 8 模块: 部门管理-新增 场景: 同级重名 标题: 同上级新增同名部门失败
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMzAxM2JkNzItMDI3OC00ZmQ1LTkxN2QtOGVkNmNlZGI2MDJmIn0.ZA4C-Gd2gwk9NDrB5lDtCUplGpehiUJ_ovkKvnZVSl4uEECR3MxvS1XxscyOt7BznfWVLANonBL5vrjGS5FuyA'}, 'params': None, 'data': None, 'json': {'parentId': 100, 'deptName': 'at_dept_api_parent', 'orderNum': 10, 'leader': '张三', 'phone': '13800000000', 'email': 'at_dept@test.com', 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"新增部门'at_dept_api_parent'失败，部门名称已存在","code":500}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(500) == 预期结果(500)

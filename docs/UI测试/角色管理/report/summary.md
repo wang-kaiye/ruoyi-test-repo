@@ -24,6 +24,7 @@
 
 - pytest 输出：`pytest-result.txt`
 - Allure 原始结果：`report/json_report`
+- Allure HTML 报告：`report/html_report/index.html`（12 total / 12 passed）
 
 ## 说明
 

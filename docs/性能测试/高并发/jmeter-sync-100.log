@@ -1,0 +1,436 @@
+2026-12-16 14:30:33,904 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-16 14:30:33,915 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-12-16 14:30:33,916 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-12-16 14:30:33,922 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-16 14:30:33,922 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-16 14:30:33,922 INFO o.a.j.JMeter: java.version=1.8.0_211
+2026-12-16 14:30:33,922 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-16 14:30:33,922 INFO o.a.j.JMeter: os.name=Windows 10
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: os.version=10.0
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: file.encoding=GBK
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-16 14:30:33,923 INFO o.a.j.JMeter: Available Processors =16
+2026-12-16 14:30:33,926 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-16 14:30:33,927 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-16 14:30:33,927 INFO o.a.j.JMeter: JMeterHome=E:\develop\Jmeter\apache-jmeter-5.6.3
+2026-12-16 14:30:33,927 INFO o.a.j.JMeter: user.dir  =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 14:30:33,928 INFO o.a.j.JMeter: PWD       =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 14:30:38,864 INFO o.a.j.JMeter: IP: 192.168.10.1 Name: LAPTOP-IVK0J8K6 FullName: LAPTOP-IVK0J8K6
+2026-12-16 14:30:38,878 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100'
+2026-12-16 14:30:38,881 INFO o.a.j.s.FileServer: Default base='E:\develop\Jmeter\apache-jmeter-5.6.3\bin'
+2026-12-16 14:30:38,882 INFO o.a.j.s.FileServer: Set new base='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx'
+2026-12-16 14:30:38,992 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-16 14:30:39,008 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-16 14:30:39,013 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-16 14:30:39,018 INFO o.a.j.s.SaveService: Loading file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx\高并发、高频率、阶梯式加压.jmx
+2026-12-16 14:30:39,076 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 14:30:39,077 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 14:30:39,077 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 14:30:39,077 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 14:30:39,077 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-16 14:30:39,077 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-16 14:30:39,385 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-16 14:30:39,389 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-16 14:30:39,389 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\result-sync-100.jtl
+2026-12-16 14:30:39,389 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: E:\develop\Jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-16 14:30:39,390 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-16 14:30:39,394 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-16 14:30:39,397 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-16 14:30:39,398 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-16 14:30:39,400 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,401 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,402 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,402 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,402 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 14:30:39,403 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 14:30:39,403 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-16 14:30:39,403 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 14:30:39,404 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 14:30:39,404 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-16 14:30:39,404 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 14:30:39,411 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-16 14:30:39,412 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 14:30:39,412 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 14:30:39,416 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-16 14:30:39,417 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-16 14:30:39,828 INFO o.a.j.JMeter: Running test (1797402639828)
+2026-12-16 14:30:39,830 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-16 14:30:39,830 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : 登录获取token 
+2026-12-16 14:30:39,830 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group 登录获取token.
+2026-12-16 14:30:39,830 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 14:30:39,830 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-16 14:30:39,834 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 14:30:39,834 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-16 14:30:39,837 INFO o.a.j.t.JMeterThread: Thread started: 登录获取token 1-1
+2026-12-16 14:30:39,855 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-IVK0J8K6
+2026-12-16 14:30:39,862 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-16 14:30:39,863 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-16 14:30:39,863 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-16 14:30:39,863 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-16 14:30:39,864 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-16 14:30:40,682 INFO o.a.j.t.JMeterThread: Thread is done: 登录获取token 1-1
+2026-12-16 14:30:40,682 INFO o.a.j.t.JMeterThread: Thread finished: 登录获取token 1-1
+2026-12-16 14:30:40,682 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-16 14:30:40,734 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 高并发-用户列表-100
+2026-12-16 14:30:40,734 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group 高并发-用户列表-100.
+2026-12-16 14:30:40,734 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 14:30:40,734 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=1 delayedStart=false
+2026-12-16 14:30:40,736 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-1
+2026-12-16 14:30:40,746 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-2
+2026-12-16 14:30:40,756 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-3
+2026-12-16 14:30:40,765 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 14:30:40,765 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-16 14:30:40,766 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-4
+2026-12-16 14:30:40,775 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-5
+2026-12-16 14:30:40,785 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-6
+2026-12-16 14:30:40,795 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-7
+2026-12-16 14:30:40,804 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-8
+2026-12-16 14:30:40,816 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-9
+2026-12-16 14:30:40,825 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-10
+2026-12-16 14:30:40,837 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-11
+2026-12-16 14:30:40,845 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-12
+2026-12-16 14:30:40,855 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-13
+2026-12-16 14:30:40,866 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-14
+2026-12-16 14:30:40,875 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-15
+2026-12-16 14:30:40,884 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-16
+2026-12-16 14:30:40,895 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-17
+2026-12-16 14:30:40,905 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-18
+2026-12-16 14:30:40,916 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-19
+2026-12-16 14:30:40,924 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-20
+2026-12-16 14:30:40,936 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-21
+2026-12-16 14:30:40,945 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-22
+2026-12-16 14:30:40,954 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-23
+2026-12-16 14:30:40,965 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-24
+2026-12-16 14:30:40,975 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-25
+2026-12-16 14:30:40,986 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-26
+2026-12-16 14:30:40,995 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-27
+2026-12-16 14:30:41,005 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-28
+2026-12-16 14:30:41,015 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-29
+2026-12-16 14:30:41,026 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-30
+2026-12-16 14:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-31
+2026-12-16 14:30:41,045 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-32
+2026-12-16 14:30:41,056 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-33
+2026-12-16 14:30:41,065 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-34
+2026-12-16 14:30:41,075 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-35
+2026-12-16 14:30:41,085 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-36
+2026-12-16 14:30:41,094 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-37
+2026-12-16 14:30:41,104 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-38
+2026-12-16 14:30:41,115 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-39
+2026-12-16 14:30:41,125 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-40
+2026-12-16 14:30:41,136 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-41
+2026-12-16 14:30:41,146 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-42
+2026-12-16 14:30:41,154 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-43
+2026-12-16 14:30:41,165 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-44
+2026-12-16 14:30:41,174 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-45
+2026-12-16 14:30:41,186 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-46
+2026-12-16 14:30:41,195 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-47
+2026-12-16 14:30:41,204 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-48
+2026-12-16 14:30:41,215 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-49
+2026-12-16 14:30:41,225 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-50
+2026-12-16 14:30:41,234 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-51
+2026-12-16 14:30:41,244 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-52
+2026-12-16 14:30:41,254 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-53
+2026-12-16 14:30:41,264 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-54
+2026-12-16 14:30:41,275 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-55
+2026-12-16 14:30:41,285 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-56
+2026-12-16 14:30:41,295 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-57
+2026-12-16 14:30:41,304 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-58
+2026-12-16 14:30:41,314 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-59
+2026-12-16 14:30:41,325 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-60
+2026-12-16 14:30:41,335 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-61
+2026-12-16 14:30:41,345 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-62
+2026-12-16 14:30:41,354 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-63
+2026-12-16 14:30:41,364 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-64
+2026-12-16 14:30:41,375 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-65
+2026-12-16 14:30:41,385 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-66
+2026-12-16 14:30:41,396 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-67
+2026-12-16 14:30:41,404 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-68
+2026-12-16 14:30:41,414 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-69
+2026-12-16 14:30:41,426 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-70
+2026-12-16 14:30:41,435 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-71
+2026-12-16 14:30:41,445 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-72
+2026-12-16 14:30:41,456 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-73
+2026-12-16 14:30:41,466 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-74
+2026-12-16 14:30:41,475 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-75
+2026-12-16 14:30:41,485 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-76
+2026-12-16 14:30:41,494 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-77
+2026-12-16 14:30:41,505 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-78
+2026-12-16 14:30:41,515 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-79
+2026-12-16 14:30:41,525 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-80
+2026-12-16 14:30:41,536 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-81
+2026-12-16 14:30:41,546 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-82
+2026-12-16 14:30:41,555 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-83
+2026-12-16 14:30:41,566 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-84
+2026-12-16 14:30:41,576 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-85
+2026-12-16 14:30:41,585 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-86
+2026-12-16 14:30:41,596 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-87
+2026-12-16 14:30:41,606 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-88
+2026-12-16 14:30:41,615 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-89
+2026-12-16 14:30:41,625 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-90
+2026-12-16 14:30:41,635 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-91
+2026-12-16 14:30:41,644 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-92
+2026-12-16 14:30:41,655 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-93
+2026-12-16 14:30:41,664 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-94
+2026-12-16 14:30:41,675 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-95
+2026-12-16 14:30:41,685 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-96
+2026-12-16 14:30:41,694 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-97
+2026-12-16 14:30:41,704 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-98
+2026-12-16 14:30:41,715 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-99
+2026-12-16 14:30:41,726 INFO o.a.j.t.JMeterThread: Thread started: 高并发-用户列表-100 1-100
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-25
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-29
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-24
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-25
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-24
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-66
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-28
+2026-12-16 14:30:43,192 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-66
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-33
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-29
+2026-12-16 14:30:43,192 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-28
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-4
+2026-12-16 14:30:43,191 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-50
+2026-12-16 14:30:43,192 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-50
+2026-12-16 14:30:43,192 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-4
+2026-12-16 14:30:43,192 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-33
+2026-12-16 14:30:43,194 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-9
+2026-12-16 14:30:43,194 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-9
+2026-12-16 14:30:43,196 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-92
+2026-12-16 14:30:43,196 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-20
+2026-12-16 14:30:43,196 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-43
+2026-12-16 14:30:43,196 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-92
+2026-12-16 14:30:43,197 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-57
+2026-12-16 14:30:43,197 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-43
+2026-12-16 14:30:43,196 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-20
+2026-12-16 14:30:43,197 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-57
+2026-12-16 14:30:43,197 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-100
+2026-12-16 14:30:43,201 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-100
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-22
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-54
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-54
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-6
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-45
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-22
+2026-12-16 14:30:43,204 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-6
+2026-12-16 14:30:43,205 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-45
+2026-12-16 14:30:43,209 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-72
+2026-12-16 14:30:43,210 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-60
+2026-12-16 14:30:43,210 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-72
+2026-12-16 14:30:43,210 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-60
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-46
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-56
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-2
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-46
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-56
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-34
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-34
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-2
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-51
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-51
+2026-12-16 14:30:43,214 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-61
+2026-12-16 14:30:43,215 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-61
+2026-12-16 14:30:43,215 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-42
+2026-12-16 14:30:43,215 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-42
+2026-12-16 14:30:43,215 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-39
+2026-12-16 14:30:43,215 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-67
+2026-12-16 14:30:43,216 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-39
+2026-12-16 14:30:43,216 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-67
+2026-12-16 14:30:43,216 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-10
+2026-12-16 14:30:43,216 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-10
+2026-12-16 14:30:43,218 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-32
+2026-12-16 14:30:43,218 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-32
+2026-12-16 14:30:43,225 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-13
+2026-12-16 14:30:43,225 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-13
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-80
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-88
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-80
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-19
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-88
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-19
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-64
+2026-12-16 14:30:43,227 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-64
+2026-12-16 14:30:43,229 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-73
+2026-12-16 14:30:43,229 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-73
+2026-12-16 14:30:43,230 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-8
+2026-12-16 14:30:43,230 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-8
+2026-12-16 14:30:43,235 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-84
+2026-12-16 14:30:43,235 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-84
+2026-12-16 14:30:43,235 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-37
+2026-12-16 14:30:43,235 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-37
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-78
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-81
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-94
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-78
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-98
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-59
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-98
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-59
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-23
+2026-12-16 14:30:43,240 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-81
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-23
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-94
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-97
+2026-12-16 14:30:43,241 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-97
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-21
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-21
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-48
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-99
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-48
+2026-12-16 14:30:43,243 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-99
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-74
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-76
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-65
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-93
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-12
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-65
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-93
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-76
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-74
+2026-12-16 14:30:43,253 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-12
+2026-12-16 14:30:43,254 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-95
+2026-12-16 14:30:43,254 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-95
+2026-12-16 14:30:43,256 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-86
+2026-12-16 14:30:43,256 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-86
+2026-12-16 14:30:43,263 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-90
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-90
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-58
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-30
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-58
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-68
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-30
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-68
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-85
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-85
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-77
+2026-12-16 14:30:43,264 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-77
+2026-12-16 14:30:43,265 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-14
+2026-12-16 14:30:43,265 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-14
+2026-12-16 14:30:43,265 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-11
+2026-12-16 14:30:43,265 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-44
+2026-12-16 14:30:43,266 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-11
+2026-12-16 14:30:43,266 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-44
+2026-12-16 14:30:43,267 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-82
+2026-12-16 14:30:43,267 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-82
+2026-12-16 14:30:43,277 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-27
+2026-12-16 14:30:43,277 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-27
+2026-12-16 14:30:43,278 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-26
+2026-12-16 14:30:43,278 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-26
+2026-12-16 14:30:43,279 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-3
+2026-12-16 14:30:43,279 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-3
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-83
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-89
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-79
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-83
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-89
+2026-12-16 14:30:43,280 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-79
+2026-12-16 14:30:43,281 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-17
+2026-12-16 14:30:43,281 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-17
+2026-12-16 14:30:43,281 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-91
+2026-12-16 14:30:43,281 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-91
+2026-12-16 14:30:43,283 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-7
+2026-12-16 14:30:43,283 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-7
+2026-12-16 14:30:43,289 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-62
+2026-12-16 14:30:43,289 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-62
+2026-12-16 14:30:43,289 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-49
+2026-12-16 14:30:43,289 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-49
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-53
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-31
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-96
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-31
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-96
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-87
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-53
+2026-12-16 14:30:43,291 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-87
+2026-12-16 14:30:43,292 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-52
+2026-12-16 14:30:43,292 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-52
+2026-12-16 14:30:43,293 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-15
+2026-12-16 14:30:43,293 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-41
+2026-12-16 14:30:43,293 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-15
+2026-12-16 14:30:43,293 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-41
+2026-12-16 14:30:43,296 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-16
+2026-12-16 14:30:43,296 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-16
+2026-12-16 14:30:43,297 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-47
+2026-12-16 14:30:43,297 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-47
+2026-12-16 14:30:43,298 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-71
+2026-12-16 14:30:43,298 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-5
+2026-12-16 14:30:43,298 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-71
+2026-12-16 14:30:43,298 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-1
+2026-12-16 14:30:43,299 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-40
+2026-12-16 14:30:43,299 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-40
+2026-12-16 14:30:43,299 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-63
+2026-12-16 14:30:43,299 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-63
+2026-12-16 14:30:43,298 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-38
+2026-12-16 14:30:43,299 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-1
+2026-12-16 14:30:43,300 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-38
+2026-12-16 14:30:43,300 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-5
+2026-12-16 14:30:43,300 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-70
+2026-12-16 14:30:43,300 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-70
+2026-12-16 14:30:43,303 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-75
+2026-12-16 14:30:43,303 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-55
+2026-12-16 14:30:43,303 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-75
+2026-12-16 14:30:43,303 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-55
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-35
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-18
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-69
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-69
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-18
+2026-12-16 14:30:43,307 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-35
+2026-12-16 14:30:43,308 INFO o.a.j.t.JMeterThread: Thread is done: 高并发-用户列表-100 1-36
+2026-12-16 14:30:43,308 INFO o.a.j.t.JMeterThread: Thread finished: 高并发-用户列表-100 1-36
+2026-12-16 14:30:43,309 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-16 14:30:43,312 INFO o.a.j.r.Summariser: summary =   1001 in 00:00:03 =  287.3/s Avg:    98 Min:    37 Max:   248 Err:     0 (0.00%)
+2026-12-16 14:30:43,313 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-16 14:30:43,313 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-16 14:30:43,326 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-16 14:30:44,249 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-16 14:30:44,249 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-16 14:30:44,252 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-16 14:30:44,252 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-16 14:30:44,257 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-16 14:30:44,260 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-16 14:30:44,260 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-16 14:30:44,260 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-16 14:30:44,286 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-16 14:30:44,287 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-16 14:30:44,287 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-16 14:30:44,287 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 7007 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-16 14:30:44,299 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-16 14:30:44,300 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-16 14:30:44,301 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 15015 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 3003 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 1001 samples
+2026-12-16 14:30:44,302 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 1001 samples produced in 951ms on channel 0
+2026-12-16 14:30:44,302 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-16 14:30:44,399 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-12-16 14:30:44,399 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-16 14:30:44,400 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-16 14:30:44,400 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-16 14:30:44,401 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100\statistics.json
+2026-12-16 14:30:44,451 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-16 14:30:44,454 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100
+2026-12-16 14:30:44,539 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100, creating folder structure
+2026-12-16 14:30:44,542 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'E:\develop\Jmeter\apache-jmeter-5.6.3\bin\report-template' to 'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100', got message: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100, found non empty folder with following content [E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\高并发\report-sync-100\statistics.json], will be ignored
+2026-12-16 14:30:44,980 INFO o.a.j.JMeter: Dashboard generated

@@ -1,0 +1,173 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:21 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:21 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_login_001 模块: 登录 场景: 登录成功 标题: admin 登录成功
+2026-12-14 18:23:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 打开登录页 - 数据(http://127.0.0.1:80/login) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 输入账号 - 数据(admin) - 元素(xpath, //input[@placeholder='账号']) - 索引(None)
+2026-12-14 18:23:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入密码 - 数据(admin123) - 元素(xpath, //input[@placeholder='密码']) - 索引(None)
+2026-12-14 18:23:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击登录 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'登')]]) - 索引(None)
+2026-12-14 18:23:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言进入首页 - 数据(/index) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:23 assert_keywords.py [函数:assert_url        ] [line:27 ] INFO -- 当前URL: http://127.0.0.1/index 包含 预期URL: /index
+2026-12-14 18:23:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言首页菜单 - 数据(None) - 元素(xpath, //span[.='首页']) - 索引(None)
+2026-12-14 18:23:23 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //span[.='首页']) 存在
+PASSED                                                                   [  7%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:26 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:26 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_login_002 模块: 登录 场景: 登录失败 标题: 错误密码登录失败
+2026-12-14 18:23:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 打开登录页 - 数据(http://127.0.0.1:80/login) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 输入账号 - 数据(admin) - 元素(xpath, //input[@placeholder='账号']) - 索引(None)
+2026-12-14 18:23:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入错误密码 - 数据(wrong123) - 元素(xpath, //input[@placeholder='密码']) - 索引(None)
+2026-12-14 18:23:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击登录 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'登')]]) - 索引(None)
+2026-12-14 18:23:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言错误提示 - 数据(None) - 元素(xpath, //*[contains(text(),'用户不存在/密码错误')]) - 索引(None)
+2026-12-14 18:23:28 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'用户不存在/密码错误')]) 存在
+PASSED                                                                   [ 15%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:30 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:30 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_001 模块: 用户管理 场景: 进入页面 标题: 进入用户管理页面
+2026-12-14 18:23:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言搜索框 - 数据(None) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:23:33 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入用户名称']) 存在
+PASSED                                                                   [ 23%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:36 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:36 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_002 模块: 用户管理 场景: 查询 标题: 按用户名 admin 查询
+2026-12-14 18:23:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(admin) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:23:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言 admin 行 - 数据(None) - 元素(xpath, //td[contains(.,'admin')]) - 索引(None)
+2026-12-14 18:23:38 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'admin')]) 存在
+PASSED                                                                   [ 30%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:41 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:41 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_003 模块: 用户管理 场景: 查询空结果 标题: 查询不存在用户显示暂无数据
+2026-12-14 18:23:41 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入不存在用户 - 数据(zzz_no_user) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:23:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:23:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-14 18:23:45 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [ 38%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:48 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:48 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_004 模块: 用户管理 场景: 新增弹窗 标题: 打开新增用户弹窗
+2026-12-14 18:23:48 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-14 18:23:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言昵称输入框 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户昵称']) - 索引(None)
+2026-12-14 18:23:51 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户昵称']) 存在
+PASSED                                                                   [ 46%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:23:54 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:23:54 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_005 模块: 用户管理 场景: 新增 标题: 新增用户 at_ui_01
+2026-12-14 18:23:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:23:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-14 18:23:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入昵称 - 数据(UI测试01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户昵称']) - 索引(None)
+2026-12-14 18:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 输入密码 - 数据(Test@12345) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户密码']) - 索引(None)
+2026-12-14 18:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 输入手机号 - 数据(13700007777) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入手机号码']) - 索引(None)
+2026-12-14 18:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-14 18:23:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第9步: 断言新增成功 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
+2026-12-14 18:23:58 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
+PASSED                                                                   [ 53%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:01 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:01 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_006 模块: 用户管理 场景: 查询 标题: 查询新增用户 at_ui_01
+2026-12-14 18:24:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言用户行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_01')]) - 索引(None)
+2026-12-14 18:24:04 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_01')]) 存在
+PASSED                                                                   [ 61%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:06 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:06 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_007 模块: 用户管理 场景: 修改 标题: 修改昵称为 UI测试01改
+2026-12-14 18:24:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_01')]//button[1]) - 索引(None)
+2026-12-14 18:24:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 修改昵称 - 数据(UI测试01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入用户昵称']) - 索引(None)
+2026-12-14 18:24:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-14 18:24:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-14 18:24:10 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+PASSED                                                                   [ 69%]
+testcases/test_runner.py::TestRunner::test_case[case9] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:13 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:13 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_008 模块: 用户管理 场景: 状态 标题: 停用用户 at_ui_01
+2026-12-14 18:24:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击状态开关 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_01')]//div[contains(@class,'el-switch')]) - 索引(None)
+2026-12-14 18:24:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认停用 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-14 18:24:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言停用成功 - 数据(None) - 元素(xpath, //*[contains(text(),'停用成功')]) - 索引(None)
+2026-12-14 18:24:17 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'停用成功')]) 存在
+PASSED                                                                   [ 76%]
+testcases/test_runner.py::TestRunner::test_case[case10] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:20 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:20 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_009 模块: 用户管理 场景: 重置密码 标题: 重置 at_ui_01 密码
+2026-12-14 18:24:20 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击重置密码 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_01')]//button[3]) - 索引(None)
+2026-12-14 18:24:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 输入新密码 - 数据(NewPass@123) - 元素(xpath, //div[contains(@class,'el-message-box')]//input) - 索引(None)
+2026-12-14 18:24:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 确认重置 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-14 18:24:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-14 18:24:24 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+PASSED                                                                   [ 84%]
+testcases/test_runner.py::TestRunner::test_case[case11] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:27 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:27 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_010 模块: 用户管理 场景: 分配角色 标题: 打开分配角色弹窗
+2026-12-14 18:24:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击分配角色 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_01')]//button[4]) - 索引(None)
+2026-12-14 18:24:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言角色弹窗 - 数据(None) - 元素(xpath, //*[contains(text(),'分配角色')]) - 索引(None)
+2026-12-14 18:24:30 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'分配角色')]) 存在
+PASSED                                                                   [ 92%]
+testcases/test_runner.py::TestRunner::test_case[case12] 
+------------------------------- live log setup --------------------------------
+2026-12-14 18:24:32 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-14 18:24:32 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_user_011 模块: 用户管理 场景: 删除 标题: 删除用户 at_ui_01
+2026-12-14 18:24:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:34 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开用户管理 - 数据(http://127.0.0.1:80/system/user) - 元素(None, None) - 索引(None)
+2026-12-14 18:24:34 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入用户名 - 数据(at_ui_01) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-14 18:24:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 18:24:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内删除 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_01')]//button[2]) - 索引(None)
+2026-12-14 18:24:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-14 18:24:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言删除成功 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
+2026-12-14 18:24:36 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
+PASSED                                                                   [100%]
+
+======================== 13 passed in 79.10s (0:01:19) ========================

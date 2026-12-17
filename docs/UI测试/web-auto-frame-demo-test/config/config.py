@@ -6,7 +6,7 @@ BROWSER_TYPE = "chrome"
 DRIVER_TYPE = "local"
 CHROME_DRIVER_PATH = "./driver/chromedriver.exe"
 EDGE_DRIVER_PATH = "./driver/msedgedriver.exe"
-HEADLESS = False
+HEADLESS = os.getenv("UI_HEADLESS", "False").lower() == "true"
 
 # 若依前端地址
 BASE_URL = "http://127.0.0.1:80"
@@ -22,4 +22,3 @@ DB_USER = "root"
 DB_PASSWORD = "123456"
 
 MULTI_PROCESS = False
-

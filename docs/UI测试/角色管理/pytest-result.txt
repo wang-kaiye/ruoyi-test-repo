@@ -1,157 +1,157 @@
 
 testcases/test_runner.py::TestRunner::test_case[case0] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:08 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:08:54 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:08 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_001 模块: 角色管理 场景: 进入页面 标题: 进入角色管理页面
-2026-12-14 14:18:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言搜索框 - 数据(None) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:11 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //input[@placeholder='请输入角色名称']) 存在
+2026-12-14 17:08:54 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_001 模块: 角色管理 场景: 进入页面 标题: 进入角色管理页面
+2026-12-14 17:08:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:08:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:08:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言搜索框 - 数据(None) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:08:56 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入角色名称']) 存在
 PASSED                                                                   [  8%]
 testcases/test_runner.py::TestRunner::test_case[case1] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:14 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:08:59 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:14 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_002 模块: 角色管理 场景: 查询 标题: 按角色名称 超级管理员 查询
-2026-12-14 14:18:14 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(超级管理员) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言超管行 - 数据(None) - 元素(xpath, //td[contains(.,'超级管理员')]) - 索引(None)
-2026-12-14 14:18:16 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //td[contains(.,'超级管理员')]) 存在
+2026-12-14 17:08:59 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_002 模块: 角色管理 场景: 查询 标题: 按角色名称 超级管理员 查询
+2026-12-14 17:08:59 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(超级管理员) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言超管行 - 数据(None) - 元素(xpath, //td[contains(.,'超级管理员')]) - 索引(None)
+2026-12-14 17:09:02 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'超级管理员')]) 存在
 PASSED                                                                   [ 16%]
 testcases/test_runner.py::TestRunner::test_case[case2] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:19 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:05 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:19 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_003 模块: 角色管理 场景: 查询空结果 标题: 查询不存在角色显示暂无数据
-2026-12-14 14:18:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入不存在角色 - 数据(zzz_no_role) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
-2026-12-14 14:18:22 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+2026-12-14 17:09:05 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_003 模块: 角色管理 场景: 查询空结果 标题: 查询不存在角色显示暂无数据
+2026-12-14 17:09:05 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入不存在角色 - 数据(zzz_no_role) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-14 17:09:07 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
 PASSED                                                                   [ 25%]
 testcases/test_runner.py::TestRunner::test_case[case3] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:25 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:10 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:25 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_004 模块: 角色管理 场景: 新增弹窗 标题: 打开新增角色弹窗
-2026-12-14 14:18:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
-2026-12-14 14:18:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言名称输入框 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:27 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) 存在
+2026-12-14 17:09:10 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_004 模块: 角色管理 场景: 新增弹窗 标题: 打开新增角色弹窗
+2026-12-14 17:09:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-14 17:09:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言名称输入框 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:13 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) 存在
 PASSED                                                                   [ 33%]
 testcases/test_runner.py::TestRunner::test_case[case4] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:30 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:16 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:30 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_005 模块: 角色管理 场景: 新增 标题: 新增角色 at_ui_role_01
-2026-12-14 14:18:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
-2026-12-14 14:18:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 输入权限字符 - 数据(at_ui:role01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入权限字符']) - 索引(None)
-2026-12-14 14:18:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 14:18:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言新增成功 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
-2026-12-14 14:18:33 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
+2026-12-14 17:09:16 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_005 模块: 角色管理 场景: 新增 标题: 新增角色 at_ui_role_01
+2026-12-14 17:09:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-14 17:09:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 输入权限字符 - 数据(at_ui:role01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入权限字符']) - 索引(None)
+2026-12-14 17:09:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-14 17:09:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言新增成功 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
+2026-12-14 17:09:19 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
 PASSED                                                                   [ 41%]
 testcases/test_runner.py::TestRunner::test_case[case5] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:36 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:22 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:36 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_006 模块: 角色管理 场景: 查询新增角色 标题: 查询角色 at_ui_role_01
-2026-12-14 14:18:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:39 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:39 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言角色行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_role_01')]) - 索引(None)
-2026-12-14 14:18:39 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_role_01')]) 存在
+2026-12-14 17:09:22 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_006 模块: 角色管理 场景: 查询新增角色 标题: 查询角色 at_ui_role_01
+2026-12-14 17:09:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言角色行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_role_01')]) - 索引(None)
+2026-12-14 17:09:25 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_role_01')]) 存在
 PASSED                                                                   [ 50%]
 testcases/test_runner.py::TestRunner::test_case[case6] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:42 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:28 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:42 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_007 模块: 角色管理 场景: 修改 标题: 修改角色名称为 at_ui_role_01改
-2026-12-14 14:18:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[1]) - 索引(None)
-2026-12-14 14:18:45 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 修改角色名称 - 数据(at_ui_role_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:45 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 14:18:45 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
-2026-12-14 14:18:45 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+2026-12-14 17:09:28 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_007 模块: 角色管理 场景: 修改 标题: 修改角色名称为 at_ui_role_01改
+2026-12-14 17:09:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[1]) - 索引(None)
+2026-12-14 17:09:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 修改角色名称 - 数据(at_ui_role_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-14 17:09:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-14 17:09:31 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
 PASSED                                                                   [ 58%]
 testcases/test_runner.py::TestRunner::test_case[case7] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:48 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:34 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:48 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_008 模块: 角色管理 场景: 数据权限 标题: 打开分配数据权限弹窗
-2026-12-14 14:18:48 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:50 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击数据权限 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[3]) - 索引(None)
-2026-12-14 14:18:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言弹窗 - 数据(None) - 元素(xpath, //*[contains(text(),'分配数据权限')]) - 索引(None)
-2026-12-14 14:18:51 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'分配数据权限')]) 存在
-2026-12-14 14:18:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言权限范围 - 数据(None) - 元素(xpath, //label[contains(.,'权限范围')]) - 索引(None)
-2026-12-14 14:18:51 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //label[contains(.,'权限范围')]) 存在
+2026-12-14 17:09:34 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_008 模块: 角色管理 场景: 数据权限 标题: 打开分配数据权限弹窗
+2026-12-14 17:09:34 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击数据权限 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[3]) - 索引(None)
+2026-12-14 17:09:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言弹窗 - 数据(None) - 元素(xpath, //*[contains(text(),'分配数据权限')]) - 索引(None)
+2026-12-14 17:09:37 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'分配数据权限')]) 存在
+2026-12-14 17:09:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言权限范围 - 数据(None) - 元素(xpath, //label[contains(.,'权限范围')]) - 索引(None)
+2026-12-14 17:09:37 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //label[contains(.,'权限范围')]) 存在
 PASSED                                                                   [ 66%]
 testcases/test_runner.py::TestRunner::test_case[case8] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:18:54 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:40 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:18:54 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_009 模块: 角色管理 场景: 分配用户 标题: 打开分配用户页面
-2026-12-14 14:18:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:18:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:18:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击分配用户 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[4]) - 索引(None)
-2026-12-14 14:18:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言分配用户URL - 数据(/system/role-auth/user/) - 元素(None, None) - 索引(None)
-2026-12-14 14:18:57 assert_keywords.py [函数:assert_url        ] [line:26 ] INFO -- 当前URL: http://127.0.0.1/system/role-auth/user/114 包含 预期URL: /system/role-auth/user/
+2026-12-14 17:09:40 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_009 模块: 角色管理 场景: 分配用户 标题: 打开分配用户页面
+2026-12-14 17:09:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击分配用户 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[4]) - 索引(None)
+2026-12-14 17:09:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言分配用户URL - 数据(/system/role-auth/user/) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:44 assert_keywords.py [函数:assert_url        ] [line:27 ] INFO -- 当前URL: http://127.0.0.1/system/role-auth/user/181 包含 预期URL: /system/role-auth/user/
 PASSED                                                                   [ 75%]
 testcases/test_runner.py::TestRunner::test_case[case9] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:19:00 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:47 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:19:00 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_010 模块: 角色管理 场景: 状态 标题: 停用角色
-2026-12-14 14:19:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:19:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:19:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击状态开关 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//div[contains(@class,'el-switch')]) - 索引(None)
-2026-12-14 14:19:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认停用 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
-2026-12-14 14:19:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言操作成功 - 数据(None) - 元素(xpath, //*[contains(text(),'成功')]) - 索引(None)
-2026-12-14 14:19:03 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'成功')]) 存在
+2026-12-14 17:09:47 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_010 模块: 角色管理 场景: 状态 标题: 停用角色
+2026-12-14 17:09:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:48 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击状态开关 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//div[contains(@class,'el-switch')]) - 索引(None)
+2026-12-14 17:09:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认停用 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-14 17:09:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言操作成功 - 数据(None) - 元素(xpath, //*[contains(text(),'成功')]) - 索引(None)
+2026-12-14 17:09:50 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'成功')]) 存在
 PASSED                                                                   [ 83%]
 testcases/test_runner.py::TestRunner::test_case[case10] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:19:06 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:09:53 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:19:06 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_011 模块: 角色管理 场景: 删除 标题: 删除角色 at_ui_role_01
-2026-12-14 14:19:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:08 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
-2026-12-14 14:19:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 14:19:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内删除 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[2]) - 索引(None)
-2026-12-14 14:19:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
-2026-12-14 14:19:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言删除成功 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
-2026-12-14 14:19:10 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
+2026-12-14 17:09:53 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_011 模块: 角色管理 场景: 删除 标题: 删除角色 at_ui_role_01
+2026-12-14 17:09:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:09:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+2026-12-14 17:09:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-14 17:09:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内删除 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[2]) - 索引(None)
+2026-12-14 17:09:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-14 17:09:56 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言删除成功 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
+2026-12-14 17:09:57 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
 PASSED                                                                   [ 91%]
 testcases/test_runner.py::TestRunner::test_case[case11] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 14:19:13 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-14 17:10:00 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 14:19:13 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_012 模块: 角色管理 场景: 新增校验 标题: 新增角色名称为空提示
-2026-12-14 14:19:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:14 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
-2026-12-14 14:19:14 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
-2026-12-14 14:19:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 14:19:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言名称必填 - 数据(None) - 元素(xpath, //*[contains(text(),'角色名称不能为空')]) - 索引(None)
-2026-12-14 14:19:16 assert_keywords.py [函数:assert_element_exist] [line:69 ] INFO -- 元素(xpath, //*[contains(text(),'角色名称不能为空')]) 存在
+2026-12-14 17:10:00 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_role_012 模块: 角色管理 场景: 新增校验 标题: 新增角色名称为空提示
+2026-12-14 17:10:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-14 17:10:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+2026-12-14 17:10:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(None)
+2026-12-14 17:10:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-14 17:10:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言名称必填 - 数据(None) - 元素(xpath, //*[contains(text(),'角色名称不能为空')]) - 索引(None)
+2026-12-14 17:10:03 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'角色名称不能为空')]) 存在
 PASSED                                                                   [100%]
 
-======================== 12 passed in 71.16s (0:01:11) ========================
+======================== 12 passed in 73.05s (0:01:13) ========================

@@ -1,22 +1,22 @@
 # 菜单管理接口测试
 
-> 状态：待测试。
+> 状态：已按 `docs/接口测试/api-automatic-frame-demo` 框架执行。
 
-## 计划用例
+## 用例与结果
 
-- 菜单树查询；
-- 新增目录/菜单/按钮；
-- 修改菜单；
-- 删除无子菜单/有子菜单；
-- 上级菜单不能选择自己或子菜单；
-- 菜单类型字段联动；
-- 权限标识与角色菜单授权。
+- 用例：`菜单管理接口用例.xlsx`（39 条）
+- 执行结果：`report/summary.md`
+- pytest 输出：`pytest-result.txt`
+- Allure 原始结果：`report/json_report`
+- HTML 报告：`report/html_report/index.html`
 
-## 产物
+## 运行
 
-- 用例：`菜单管理接口用例.xlsx`（待生成）
-- 结果：`report/summary.md`（待生成）
+```powershell
+cd E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\接口测试\api-automatic-frame-demo
+$env:EXCEL_FILE='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\接口测试\菜单管理\菜单管理接口用例.xlsx'
+$env:SHEET_NAME='Sheet1'
+python -m pytest -vs testcases/test_runner.py --alluredir=..\菜单管理\report\json_report --clean-alluredir
+allure generate ..\菜单管理\report\json_report -o ..\菜单管理\report\html_report --clean
+```
 
-## 复用
-
-沿用 `docs/接口测试/api-automatic-frame-demo` 框架。

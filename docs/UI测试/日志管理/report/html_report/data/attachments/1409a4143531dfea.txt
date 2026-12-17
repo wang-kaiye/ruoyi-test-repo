@@ -1,0 +1,8 @@
+INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
+INFO     root:test_runner.py:36 用例ID: ui_log_001 模块: 日志管理 场景: 进入操作日志 标题: 进入操作日志页面
+INFO     root:keywords_utils.py:15 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //th[contains(.,'操作人员')]) - 索引(None)
+INFO     root:assert_keywords.py:70 元素(xpath, //th[contains(.,'操作人员')]) 存在
+INFO     root:keywords_utils.py:15 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //input[@placeholder='请输入系统模块']) - 索引(None)
+INFO     root:assert_keywords.py:70 元素(xpath, //input[@placeholder='请输入系统模块']) 存在

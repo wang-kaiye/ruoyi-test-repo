@@ -1,0 +1,1053 @@
+2026-12-16 15:30:08,982 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-16 15:30:08,993 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-12-16 15:30:08,994 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-12-16 15:30:08,994 INFO o.a.j.JMeter: Setting JMeter property: httpclient=.reset_state_on_thread_group_iteration=false
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: java.version=1.8.0_211
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: os.name=Windows 10
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-16 15:30:09,000 INFO o.a.j.JMeter: os.version=10.0
+2026-12-16 15:30:09,001 INFO o.a.j.JMeter: file.encoding=GBK
+2026-12-16 15:30:09,001 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-16 15:30:09,001 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-16 15:30:09,001 INFO o.a.j.JMeter: Available Processors =16
+2026-12-16 15:30:09,005 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-16 15:30:09,005 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-16 15:30:09,005 INFO o.a.j.JMeter: JMeterHome=E:\develop\Jmeter\apache-jmeter-5.6.3
+2026-12-16 15:30:09,005 INFO o.a.j.JMeter: user.dir  =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 15:30:09,006 INFO o.a.j.JMeter: PWD       =E:\develop\Jmeter\apache-jmeter-5.6.3\bin
+2026-12-16 15:30:13,978 INFO o.a.j.JMeter: IP: 192.168.10.1 Name: LAPTOP-IVK0J8K6 FullName: LAPTOP-IVK0J8K6
+2026-12-16 15:30:13,992 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300'
+2026-12-16 15:30:13,994 INFO o.a.j.s.FileServer: Default base='E:\develop\Jmeter\apache-jmeter-5.6.3\bin'
+2026-12-16 15:30:13,996 INFO o.a.j.s.FileServer: Set new base='E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx'
+2026-12-16 15:30:14,106 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-16 15:30:14,119 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-16 15:30:14,124 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-16 15:30:14,129 INFO o.a.j.s.SaveService: Loading file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\jmx\阶梯式加压.jmx
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-16 15:30:14,184 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-16 15:30:14,488 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-16 15:30:14,491 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-16 15:30:14,492 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\result-step-300.jtl
+2026-12-16 15:30:14,492 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: E:\develop\Jmeter\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-16 15:30:14,493 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-16 15:30:14,497 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-16 15:30:14,499 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-16 15:30:14,500 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-16 15:30:14,503 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,504 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,505 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-16 15:30:14,506 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 15:30:14,506 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-16 15:30:14,506 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 15:30:14,507 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-16 15:30:14,507 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-16 15:30:14,507 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-16 15:30:14,514 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-16 15:30:14,515 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 15:30:14,515 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-16 15:30:14,520 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-16 15:30:14,520 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-16 15:30:14,737 INFO o.a.j.r.ClassFinder: Will scan jar E:\develop\Jmeter\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-casutg-3.1.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-16 15:30:14,762 INFO o.a.j.r.ClassFinder: Will scan jar E:\develop\Jmeter\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-2.0.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-12-16 15:30:14,976 INFO o.a.j.JMeter: Running test (1797406214976)
+2026-12-16 15:30:14,978 INFO o.a.j.e.StandardJMeterEngine: Starting setUp thread groups
+2026-12-16 15:30:14,978 INFO o.a.j.e.StandardJMeterEngine: Starting setUp ThreadGroup: 1 : 登录获取token 
+2026-12-16 15:30:14,978 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group 登录获取token.
+2026-12-16 15:30:14,978 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 15:30:14,978 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-16 15:30:14,980 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-16 15:30:14,980 INFO o.a.j.e.StandardJMeterEngine: Waiting for all setup thread groups to exit
+2026-12-16 15:30:14,983 INFO o.a.j.t.JMeterThread: Thread started: 登录获取token 1-1
+2026-12-16 15:30:14,998 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = LAPTOP-IVK0J8K6
+2026-12-16 15:30:15,003 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-16 15:30:15,006 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-16 15:30:15,006 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-16 15:30:15,006 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-16 15:30:15,006 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-16 15:30:15,708 INFO o.a.j.t.JMeterThread: Thread is done: 登录获取token 1-1
+2026-12-16 15:30:15,708 INFO o.a.j.t.JMeterThread: Thread finished: 登录获取token 1-1
+2026-12-16 15:30:15,709 INFO o.a.j.e.StandardJMeterEngine: All Setup Threads have ended
+2026-12-16 15:30:15,760 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 阶梯式加压-用户列表-300
+2026-12-16 15:30:15,760 INFO o.a.j.e.StandardJMeterEngine: Starting 300 threads for group 阶梯式加压-用户列表-300.
+2026-12-16 15:30:15,760 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-16 15:30:15,762 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-16 15:30:15,762 INFO c.b.j.t.c.ConcurrencyThreadStarter: Start supplying threads
+2026-12-16 15:30:15,764 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-1
+2026-12-16 15:30:15,765 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-2
+2026-12-16 15:30:15,766 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-3
+2026-12-16 15:30:15,766 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-4
+2026-12-16 15:30:15,767 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-5
+2026-12-16 15:30:15,768 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-6
+2026-12-16 15:30:15,768 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-7
+2026-12-16 15:30:15,769 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-8
+2026-12-16 15:30:15,771 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-9
+2026-12-16 15:30:15,772 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-10
+2026-12-16 15:30:15,774 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-11
+2026-12-16 15:30:15,775 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-12
+2026-12-16 15:30:15,775 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-13
+2026-12-16 15:30:15,778 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-14
+2026-12-16 15:30:15,781 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-15
+2026-12-16 15:30:15,782 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-16
+2026-12-16 15:30:15,785 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-17
+2026-12-16 15:30:15,791 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-18
+2026-12-16 15:30:15,792 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-19
+2026-12-16 15:30:15,792 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-20
+2026-12-16 15:30:15,793 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-22
+2026-12-16 15:30:15,794 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-23
+2026-12-16 15:30:15,796 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-21
+2026-12-16 15:30:15,800 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-24
+2026-12-16 15:30:15,802 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-25
+2026-12-16 15:30:15,803 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-31
+2026-12-16 15:30:15,803 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-28
+2026-12-16 15:30:15,805 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-30
+2026-12-16 15:30:15,805 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-29
+2026-12-16 15:30:15,805 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-26
+2026-12-16 15:30:15,802 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-27
+2026-12-16 15:30:15,808 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-34
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-36
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-37
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-32
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-39
+2026-12-16 15:30:15,809 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-33
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-35
+2026-12-16 15:30:15,810 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-38
+2026-12-16 15:30:15,811 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-40
+2026-12-16 15:30:15,812 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-41
+2026-12-16 15:30:15,813 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-46
+2026-12-16 15:30:15,813 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-45
+2026-12-16 15:30:15,813 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-47
+2026-12-16 15:30:15,813 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-44
+2026-12-16 15:30:15,814 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-48
+2026-12-16 15:30:15,814 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-42
+2026-12-16 15:30:15,816 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-50
+2026-12-16 15:30:15,816 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-49
+2026-12-16 15:30:15,815 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-43
+2026-12-16 15:30:30,004 INFO o.a.j.r.Summariser: summary +  10742 in 00:00:15 =  714.9/s Avg:    65 Min:    18 Max:   193 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-16 15:30:41,021 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-51
+2026-12-16 15:30:41,024 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-52
+2026-12-16 15:30:41,025 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-53
+2026-12-16 15:30:41,025 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-54
+2026-12-16 15:30:41,031 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-56
+2026-12-16 15:30:41,031 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-55
+2026-12-16 15:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-57
+2026-12-16 15:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-60
+2026-12-16 15:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-59
+2026-12-16 15:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-66
+2026-12-16 15:30:41,038 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-58
+2026-12-16 15:30:41,038 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-65
+2026-12-16 15:30:41,036 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-61
+2026-12-16 15:30:41,040 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-67
+2026-12-16 15:30:41,041 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-62
+2026-12-16 15:30:41,042 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-63
+2026-12-16 15:30:41,043 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-64
+2026-12-16 15:30:41,047 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-71
+2026-12-16 15:30:41,048 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-68
+2026-12-16 15:30:41,048 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-75
+2026-12-16 15:30:41,048 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-76
+2026-12-16 15:30:41,048 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-72
+2026-12-16 15:30:41,050 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-70
+2026-12-16 15:30:41,051 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-69
+2026-12-16 15:30:41,053 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-77
+2026-12-16 15:30:41,054 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-78
+2026-12-16 15:30:41,056 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-79
+2026-12-16 15:30:41,057 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-80
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-82
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-73
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-81
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-74
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-83
+2026-12-16 15:30:41,058 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-84
+2026-12-16 15:30:41,061 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-93
+2026-12-16 15:30:41,061 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-86
+2026-12-16 15:30:41,061 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-85
+2026-12-16 15:30:41,063 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-94
+2026-12-16 15:30:41,063 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-90
+2026-12-16 15:30:41,063 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-89
+2026-12-16 15:30:41,069 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-97
+2026-12-16 15:30:41,069 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-98
+2026-12-16 15:30:41,069 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-88
+2026-12-16 15:30:41,069 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-87
+2026-12-16 15:30:41,069 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-91
+2026-12-16 15:30:41,072 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-92
+2026-12-16 15:30:41,073 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-100
+2026-12-16 15:30:41,075 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-99
+2026-12-16 15:30:41,079 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-96
+2026-12-16 15:30:41,079 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-95
+2026-12-16 15:31:00,004 INFO o.a.j.r.Summariser: summary +  23535 in 00:00:30 =  784.5/s Avg:   103 Min:    23 Max:   422 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-16 15:31:00,004 INFO o.a.j.r.Summariser: summary =  34277 in 00:00:45 =  761.3/s Avg:    91 Min:    18 Max:   422 Err:     0 (0.00%)
+2026-12-16 15:31:06,232 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-101
+2026-12-16 15:31:06,235 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-105
+2026-12-16 15:31:06,239 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-102
+2026-12-16 15:31:06,240 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-123
+2026-12-16 15:31:06,241 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-103
+2026-12-16 15:31:06,242 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-111
+2026-12-16 15:31:06,242 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-127
+2026-12-16 15:31:06,242 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-106
+2026-12-16 15:31:06,243 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-110
+2026-12-16 15:31:06,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-114
+2026-12-16 15:31:06,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-113
+2026-12-16 15:31:06,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-117
+2026-12-16 15:31:06,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-129
+2026-12-16 15:31:06,245 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-108
+2026-12-16 15:31:06,245 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-107
+2026-12-16 15:31:06,247 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-115
+2026-12-16 15:31:06,248 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-116
+2026-12-16 15:31:06,244 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-118
+2026-12-16 15:31:06,248 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-104
+2026-12-16 15:31:06,249 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-120
+2026-12-16 15:31:06,249 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-149
+2026-12-16 15:31:06,259 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-143
+2026-12-16 15:31:06,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-150
+2026-12-16 15:31:06,260 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-138
+2026-12-16 15:31:06,260 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-145
+2026-12-16 15:31:06,259 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-141
+2026-12-16 15:31:06,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-140
+2026-12-16 15:31:06,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-148
+2026-12-16 15:31:06,261 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-139
+2026-12-16 15:31:06,261 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-133
+2026-12-16 15:31:06,261 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-132
+2026-12-16 15:31:06,261 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-121
+2026-12-16 15:31:06,262 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-131
+2026-12-16 15:31:06,262 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-130
+2026-12-16 15:31:06,259 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-135
+2026-12-16 15:31:06,255 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-147
+2026-12-16 15:31:06,263 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-112
+2026-12-16 15:31:06,261 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-134
+2026-12-16 15:31:06,263 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-128
+2026-12-16 15:31:06,263 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-126
+2026-12-16 15:31:06,260 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-146
+2026-12-16 15:31:06,263 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-119
+2026-12-16 15:31:06,260 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-137
+2026-12-16 15:31:06,264 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-124
+2026-12-16 15:31:06,264 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-125
+2026-12-16 15:31:06,263 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-109
+2026-12-16 15:31:06,264 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-142
+2026-12-16 15:31:06,264 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-144
+2026-12-16 15:31:06,264 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-122
+2026-12-16 15:31:06,266 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-136
+2026-12-16 15:31:30,004 INFO o.a.j.r.Summariser: summary +  24214 in 00:00:30 =  807.1/s Avg:   172 Min:    20 Max:   664 Err:     0 (0.00%) Active: 150 Started: 150 Finished: 0
+2026-12-16 15:31:30,005 INFO o.a.j.r.Summariser: summary =  58491 in 00:01:15 =  779.6/s Avg:   125 Min:    18 Max:   664 Err:     0 (0.00%)
+2026-12-16 15:31:31,433 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-151
+2026-12-16 15:31:31,437 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-152
+2026-12-16 15:31:31,439 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-154
+2026-12-16 15:31:31,439 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-155
+2026-12-16 15:31:31,440 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-153
+2026-12-16 15:31:31,443 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-157
+2026-12-16 15:31:31,442 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-156
+2026-12-16 15:31:31,444 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-158
+2026-12-16 15:31:31,445 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-159
+2026-12-16 15:31:31,447 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-160
+2026-12-16 15:31:31,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-161
+2026-12-16 15:31:31,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-163
+2026-12-16 15:31:31,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-162
+2026-12-16 15:31:31,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-164
+2026-12-16 15:31:31,448 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-165
+2026-12-16 15:31:31,449 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-166
+2026-12-16 15:31:31,449 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-172
+2026-12-16 15:31:31,450 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-173
+2026-12-16 15:31:31,450 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-171
+2026-12-16 15:31:31,451 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-170
+2026-12-16 15:31:31,452 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-180
+2026-12-16 15:31:31,452 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-174
+2026-12-16 15:31:31,450 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-169
+2026-12-16 15:31:31,452 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-177
+2026-12-16 15:31:31,454 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-182
+2026-12-16 15:31:31,455 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-181
+2026-12-16 15:31:31,455 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-179
+2026-12-16 15:31:31,456 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-178
+2026-12-16 15:31:31,457 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-196
+2026-12-16 15:31:31,458 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-198
+2026-12-16 15:31:31,459 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-168
+2026-12-16 15:31:31,459 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-176
+2026-12-16 15:31:31,459 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-183
+2026-12-16 15:31:31,459 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-184
+2026-12-16 15:31:31,459 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-185
+2026-12-16 15:31:31,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-186
+2026-12-16 15:31:31,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-189
+2026-12-16 15:31:31,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-190
+2026-12-16 15:31:31,462 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-187
+2026-12-16 15:31:31,461 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-193
+2026-12-16 15:31:31,462 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-194
+2026-12-16 15:31:31,462 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-188
+2026-12-16 15:31:31,463 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-195
+2026-12-16 15:31:31,465 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-167
+2026-12-16 15:31:31,466 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-191
+2026-12-16 15:31:31,467 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-197
+2026-12-16 15:31:31,467 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-192
+2026-12-16 15:31:31,469 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-175
+2026-12-16 15:31:31,470 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-200
+2026-12-16 15:31:31,470 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-199
+2026-12-16 15:31:56,638 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-201
+2026-12-16 15:31:56,638 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-203
+2026-12-16 15:31:56,640 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-205
+2026-12-16 15:31:56,640 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-207
+2026-12-16 15:31:56,640 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-204
+2026-12-16 15:31:56,642 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-208
+2026-12-16 15:31:56,642 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-212
+2026-12-16 15:31:56,644 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-215
+2026-12-16 15:31:56,645 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-210
+2026-12-16 15:31:56,645 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-211
+2026-12-16 15:31:56,645 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-220
+2026-12-16 15:31:56,645 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-216
+2026-12-16 15:31:56,646 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-213
+2026-12-16 15:31:56,647 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-214
+2026-12-16 15:31:56,647 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-202
+2026-12-16 15:31:56,649 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-209
+2026-12-16 15:31:56,651 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-231
+2026-12-16 15:31:56,655 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-239
+2026-12-16 15:31:56,656 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-219
+2026-12-16 15:31:56,661 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-206
+2026-12-16 15:31:56,662 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-221
+2026-12-16 15:31:56,664 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-222
+2026-12-16 15:31:56,667 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-223
+2026-12-16 15:31:56,668 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-224
+2026-12-16 15:31:56,669 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-225
+2026-12-16 15:31:56,670 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-226
+2026-12-16 15:31:56,671 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-227
+2026-12-16 15:31:56,672 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-228
+2026-12-16 15:31:56,673 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-217
+2026-12-16 15:31:56,673 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-232
+2026-12-16 15:31:56,673 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-230
+2026-12-16 15:31:56,674 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-229
+2026-12-16 15:31:56,674 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-233
+2026-12-16 15:31:56,674 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-235
+2026-12-16 15:31:56,674 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-234
+2026-12-16 15:31:56,675 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-236
+2026-12-16 15:31:56,677 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-238
+2026-12-16 15:31:56,677 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-237
+2026-12-16 15:31:56,677 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-218
+2026-12-16 15:31:56,679 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-240
+2026-12-16 15:31:56,679 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-241
+2026-12-16 15:31:56,679 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-242
+2026-12-16 15:31:56,679 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-243
+2026-12-16 15:31:56,680 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-244
+2026-12-16 15:31:56,681 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-245
+2026-12-16 15:31:56,681 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-246
+2026-12-16 15:31:56,682 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-247
+2026-12-16 15:31:56,684 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-250
+2026-12-16 15:31:56,684 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-249
+2026-12-16 15:31:56,684 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-248
+2026-12-16 15:32:00,001 INFO o.a.j.r.Summariser: summary +  23477 in 00:00:30 =  782.6/s Avg:   257 Min:    23 Max:  1227 Err:     0 (0.00%) Active: 250 Started: 250 Finished: 0
+2026-12-16 15:32:00,002 INFO o.a.j.r.Summariser: summary =  81968 in 00:01:45 =  780.5/s Avg:   163 Min:    18 Max:  1227 Err:     0 (0.00%)
+2026-12-16 15:32:20,836 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-251
+2026-12-16 15:32:20,838 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-252
+2026-12-16 15:32:20,842 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-254
+2026-12-16 15:32:20,842 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-255
+2026-12-16 15:32:20,841 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-253
+2026-12-16 15:32:20,846 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-256
+2026-12-16 15:32:20,849 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-257
+2026-12-16 15:32:20,849 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-259
+2026-12-16 15:32:20,849 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-265
+2026-12-16 15:32:20,850 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-261
+2026-12-16 15:32:20,853 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-262
+2026-12-16 15:32:20,857 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-269
+2026-12-16 15:32:20,858 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-258
+2026-12-16 15:32:20,858 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-289
+2026-12-16 15:32:20,859 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-260
+2026-12-16 15:32:20,859 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-266
+2026-12-16 15:32:20,861 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-267
+2026-12-16 15:32:20,861 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-268
+2026-12-16 15:32:20,861 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-273
+2026-12-16 15:32:20,862 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-274
+2026-12-16 15:32:20,862 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-275
+2026-12-16 15:32:20,863 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-270
+2026-12-16 15:32:20,863 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-277
+2026-12-16 15:32:20,864 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-278
+2026-12-16 15:32:20,865 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-263
+2026-12-16 15:32:20,867 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-271
+2026-12-16 15:32:20,868 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-272
+2026-12-16 15:32:20,868 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-279
+2026-12-16 15:32:20,868 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-280
+2026-12-16 15:32:20,869 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-281
+2026-12-16 15:32:20,870 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-285
+2026-12-16 15:32:20,870 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-282
+2026-12-16 15:32:20,870 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-276
+2026-12-16 15:32:20,872 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-283
+2026-12-16 15:32:20,873 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-284
+2026-12-16 15:32:20,873 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-286
+2026-12-16 15:32:20,875 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-290
+2026-12-16 15:32:20,877 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-264
+2026-12-16 15:32:20,880 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-287
+2026-12-16 15:32:20,884 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-288
+2026-12-16 15:32:20,884 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-293
+2026-12-16 15:32:20,886 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-291
+2026-12-16 15:32:20,886 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-292
+2026-12-16 15:32:20,886 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-294
+2026-12-16 15:32:20,887 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-295
+2026-12-16 15:32:20,887 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-296
+2026-12-16 15:32:20,888 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-297
+2026-12-16 15:32:20,888 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-298
+2026-12-16 15:32:20,888 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-299
+2026-12-16 15:32:20,888 INFO o.a.j.t.JMeterThread: Thread started: 阶梯式加压-用户列表-300-ThreadStarter 1-300
+2026-12-16 15:32:30,001 INFO o.a.j.r.Summariser: summary +  23070 in 00:00:30 =  769.0/s Avg:   344 Min:    23 Max:  2025 Err:     0 (0.00%) Active: 300 Started: 300 Finished: 0
+2026-12-16 15:32:30,001 INFO o.a.j.r.Summariser: summary = 105038 in 00:02:15 =  777.9/s Avg:   202 Min:    18 Max:  2025 Err:     0 (0.00%)
+2026-12-16 15:33:00,001 INFO o.a.j.r.Summariser: summary +  25131 in 00:00:30 =  837.7/s Avg:   357 Min:    21 Max:  1168 Err:     0 (0.00%) Active: 300 Started: 300 Finished: 0
+2026-12-16 15:33:00,001 INFO o.a.j.r.Summariser: summary = 130169 in 00:02:45 =  788.8/s Avg:   232 Min:    18 Max:  2025 Err:     0 (0.00%)
+2026-12-16 15:33:30,003 INFO o.a.j.r.Summariser: summary +  26249 in 00:00:30 =  874.9/s Avg:   343 Min:    19 Max:  1280 Err:     0 (0.00%) Active: 300 Started: 300 Finished: 0
+2026-12-16 15:33:30,004 INFO o.a.j.r.Summariser: summary = 156418 in 00:03:15 =  802.0/s Avg:   251 Min:    18 Max:  2025 Err:     0 (0.00%)
+2026-12-16 15:33:46,383 INFO c.b.j.t.c.ConcurrencyThreadStarter: Done supplying threads
+2026-12-16 15:33:46,386 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-118
+2026-12-16 15:33:46,386 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-118
+2026-12-16 15:33:46,388 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-195
+2026-12-16 15:33:46,388 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-75
+2026-12-16 15:33:46,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-195
+2026-12-16 15:33:46,388 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-75
+2026-12-16 15:33:46,389 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-221
+2026-12-16 15:33:46,389 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-221
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-203
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-203
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-204
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-129
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-204
+2026-12-16 15:33:46,391 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-129
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-166
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-86
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-166
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-150
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-150
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-68
+2026-12-16 15:33:46,394 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-86
+2026-12-16 15:33:46,396 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-155
+2026-12-16 15:33:46,396 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-155
+2026-12-16 15:33:46,395 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-275
+2026-12-16 15:33:46,395 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-68
+2026-12-16 15:33:46,397 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-275
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-41
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-217
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-296
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-41
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-33
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-217
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-296
+2026-12-16 15:33:46,402 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-33
+2026-12-16 15:33:46,416 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-255
+2026-12-16 15:33:46,416 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-235
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-255
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-235
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-99
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-99
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-209
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-209
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-232
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-232
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-234
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-234
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-125
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-125
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-18
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-18
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-224
+2026-12-16 15:33:46,417 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-105
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-105
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-281
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-224
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-26
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-198
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-281
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-26
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-152
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-152
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-198
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-231
+2026-12-16 15:33:46,418 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-231
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-36
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-110
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-36
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-110
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-162
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-162
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-32
+2026-12-16 15:33:46,424 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-32
+2026-12-16 15:33:46,426 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-73
+2026-12-16 15:33:46,426 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-226
+2026-12-16 15:33:46,426 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-73
+2026-12-16 15:33:46,426 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-226
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-14
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-14
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-163
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-9
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-163
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-9
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-262
+2026-12-16 15:33:46,427 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-262
+2026-12-16 15:33:46,429 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-98
+2026-12-16 15:33:46,429 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-147
+2026-12-16 15:33:46,429 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-98
+2026-12-16 15:33:46,429 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-147
+2026-12-16 15:33:46,431 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-252
+2026-12-16 15:33:46,431 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-252
+2026-12-16 15:33:46,432 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-140
+2026-12-16 15:33:46,432 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-140
+2026-12-16 15:33:46,436 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-164
+2026-12-16 15:33:46,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-164
+2026-12-16 15:33:46,436 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-284
+2026-12-16 15:33:46,436 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-284
+2026-12-16 15:33:46,437 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-277
+2026-12-16 15:33:46,437 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-277
+2026-12-16 15:33:46,438 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-29
+2026-12-16 15:33:46,438 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-29
+2026-12-16 15:33:46,441 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-199
+2026-12-16 15:33:46,441 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-199
+2026-12-16 15:33:46,442 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-165
+2026-12-16 15:33:46,442 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-165
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-169
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-169
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-53
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-21
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-21
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-53
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-297
+2026-12-16 15:33:46,447 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-297
+2026-12-16 15:33:46,449 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-35
+2026-12-16 15:33:46,449 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-35
+2026-12-16 15:33:46,449 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-160
+2026-12-16 15:33:46,449 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-160
+2026-12-16 15:33:46,450 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-24
+2026-12-16 15:33:46,450 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-104
+2026-12-16 15:33:46,450 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-24
+2026-12-16 15:33:46,450 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-104
+2026-12-16 15:33:46,452 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-127
+2026-12-16 15:33:46,452 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-127
+2026-12-16 15:33:46,453 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-83
+2026-12-16 15:33:46,453 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-83
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-266
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-266
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-54
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-54
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-34
+2026-12-16 15:33:46,455 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-34
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-279
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-279
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-47
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-47
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-70
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-70
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-184
+2026-12-16 15:33:46,457 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-184
+2026-12-16 15:33:46,458 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-219
+2026-12-16 15:33:46,458 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-219
+2026-12-16 15:33:46,462 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-154
+2026-12-16 15:33:46,462 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-154
+2026-12-16 15:33:46,462 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-176
+2026-12-16 15:33:46,462 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-176
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-111
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-298
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-93
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-111
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-298
+2026-12-16 15:33:46,466 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-93
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-134
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-2
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-82
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-134
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-2
+2026-12-16 15:33:46,468 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-82
+2026-12-16 15:33:46,470 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-238
+2026-12-16 15:33:46,470 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-238
+2026-12-16 15:33:46,470 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-210
+2026-12-16 15:33:46,470 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-210
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-177
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-177
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-213
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-50
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-213
+2026-12-16 15:33:46,474 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-50
+2026-12-16 15:33:46,475 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-27
+2026-12-16 15:33:46,475 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-27
+2026-12-16 15:33:46,475 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-271
+2026-12-16 15:33:46,475 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-271
+2026-12-16 15:33:46,476 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-15
+2026-12-16 15:33:46,476 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-15
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-157
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-183
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-157
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-183
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-192
+2026-12-16 15:33:46,477 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-192
+2026-12-16 15:33:46,478 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-71
+2026-12-16 15:33:46,478 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-71
+2026-12-16 15:33:46,485 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-223
+2026-12-16 15:33:46,485 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-223
+2026-12-16 15:33:46,485 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-208
+2026-12-16 15:33:46,485 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-208
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-141
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-229
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-141
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-159
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-16
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-159
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-16
+2026-12-16 15:33:46,487 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-229
+2026-12-16 15:33:46,488 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-254
+2026-12-16 15:33:46,488 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-254
+2026-12-16 15:33:46,489 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-57
+2026-12-16 15:33:46,489 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-57
+2026-12-16 15:33:46,491 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-188
+2026-12-16 15:33:46,491 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-188
+2026-12-16 15:33:46,493 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-273
+2026-12-16 15:33:46,493 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-273
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-170
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-77
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-212
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-170
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-212
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-265
+2026-12-16 15:33:46,496 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-265
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-37
+2026-12-16 15:33:46,496 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-37
+2026-12-16 15:33:46,495 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-77
+2026-12-16 15:33:46,498 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-123
+2026-12-16 15:33:46,498 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-123
+2026-12-16 15:33:46,498 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-136
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-136
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-31
+2026-12-16 15:33:46,498 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-44
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-182
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-182
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-44
+2026-12-16 15:33:46,499 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-31
+2026-12-16 15:33:46,506 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-259
+2026-12-16 15:33:46,506 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-259
+2026-12-16 15:33:46,507 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-292
+2026-12-16 15:33:46,507 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-292
+2026-12-16 15:33:46,508 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-200
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-200
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-38
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-109
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-38
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-97
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-109
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-97
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-122
+2026-12-16 15:33:46,509 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-122
+2026-12-16 15:33:46,511 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-246
+2026-12-16 15:33:46,511 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-246
+2026-12-16 15:33:46,514 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-242
+2026-12-16 15:33:46,514 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-242
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-106
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-264
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-106
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-285
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-264
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-285
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-180
+2026-12-16 15:33:46,516 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-180
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-30
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-8
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-30
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-8
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-121
+2026-12-16 15:33:46,517 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-121
+2026-12-16 15:33:46,518 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-258
+2026-12-16 15:33:46,518 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-258
+2026-12-16 15:33:46,518 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-101
+2026-12-16 15:33:46,518 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-101
+2026-12-16 15:33:46,519 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-133
+2026-12-16 15:33:46,519 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-196
+2026-12-16 15:33:46,519 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-133
+2026-12-16 15:33:46,519 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-196
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-189
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-251
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-148
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-251
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-117
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-189
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-117
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-148
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-268
+2026-12-16 15:33:46,527 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-268
+2026-12-16 15:33:46,528 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-76
+2026-12-16 15:33:46,528 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-76
+2026-12-16 15:33:46,528 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-3
+2026-12-16 15:33:46,528 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-3
+2026-12-16 15:33:46,533 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-261
+2026-12-16 15:33:46,533 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-261
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-168
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-168
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-222
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-222
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-52
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-52
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-283
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-283
+2026-12-16 15:33:46,535 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-215
+2026-12-16 15:33:46,536 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-215
+2026-12-16 15:33:46,536 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-40
+2026-12-16 15:33:46,536 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-40
+2026-12-16 15:33:46,537 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-131
+2026-12-16 15:33:46,537 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-131
+2026-12-16 15:33:46,537 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-239
+2026-12-16 15:33:46,538 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-239
+2026-12-16 15:33:46,538 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-236
+2026-12-16 15:33:46,538 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-236
+2026-12-16 15:33:46,538 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-149
+2026-12-16 15:33:46,538 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-149
+2026-12-16 15:33:46,539 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-181
+2026-12-16 15:33:46,539 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-181
+2026-12-16 15:33:46,545 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-96
+2026-12-16 15:33:46,545 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-96
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-28
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-142
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-28
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-233
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-233
+2026-12-16 15:33:46,549 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-142
+2026-12-16 15:33:46,550 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-185
+2026-12-16 15:33:46,550 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-185
+2026-12-16 15:33:46,550 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-85
+2026-12-16 15:33:46,550 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-85
+2026-12-16 15:33:46,551 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-187
+2026-12-16 15:33:46,551 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-187
+2026-12-16 15:33:46,551 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-19
+2026-12-16 15:33:46,551 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-19
+2026-12-16 15:33:46,553 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-282
+2026-12-16 15:33:46,553 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-282
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-108
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-23
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-108
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-138
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-138
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-250
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-250
+2026-12-16 15:33:46,554 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-23
+2026-12-16 15:33:46,555 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-257
+2026-12-16 15:33:46,555 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-257
+2026-12-16 15:33:46,557 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-13
+2026-12-16 15:33:46,557 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-13
+2026-12-16 15:33:46,560 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-1
+2026-12-16 15:33:46,560 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-270
+2026-12-16 15:33:46,560 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-1
+2026-12-16 15:33:46,560 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-270
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-139
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-139
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-48
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-48
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-300
+2026-12-16 15:33:46,561 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-300
+2026-12-16 15:33:46,564 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-291
+2026-12-16 15:33:46,564 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-291
+2026-12-16 15:33:46,566 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-130
+2026-12-16 15:33:46,566 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-60
+2026-12-16 15:33:46,566 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-130
+2026-12-16 15:33:46,566 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-60
+2026-12-16 15:33:46,567 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-225
+2026-12-16 15:33:46,567 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-225
+2026-12-16 15:33:46,570 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-173
+2026-12-16 15:33:46,570 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-87
+2026-12-16 15:33:46,570 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-244
+2026-12-16 15:33:46,571 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-244
+2026-12-16 15:33:46,570 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-173
+2026-12-16 15:33:46,571 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-87
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-128
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-197
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-128
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-197
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-22
+2026-12-16 15:33:46,573 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-22
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-78
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-78
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-186
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-186
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-17
+2026-12-16 15:33:46,574 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-17
+2026-12-16 15:33:46,575 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-272
+2026-12-16 15:33:46,575 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-272
+2026-12-16 15:33:46,578 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-245
+2026-12-16 15:33:46,578 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-245
+2026-12-16 15:33:46,579 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-289
+2026-12-16 15:33:46,579 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-289
+2026-12-16 15:33:46,579 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-69
+2026-12-16 15:33:46,579 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-69
+2026-12-16 15:33:46,580 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-161
+2026-12-16 15:33:46,580 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-211
+2026-12-16 15:33:46,580 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-161
+2026-12-16 15:33:46,580 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-211
+2026-12-16 15:33:46,581 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-216
+2026-12-16 15:33:46,581 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-216
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-79
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-79
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-107
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-107
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-62
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-202
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-62
+2026-12-16 15:33:46,586 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-202
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-126
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-156
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-276
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-126
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-156
+2026-12-16 15:33:46,588 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-276
+2026-12-16 15:33:46,591 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-171
+2026-12-16 15:33:46,591 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-102
+2026-12-16 15:33:46,591 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-171
+2026-12-16 15:33:46,591 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-102
+2026-12-16 15:33:46,593 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-290
+2026-12-16 15:33:46,593 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-290
+2026-12-16 15:33:46,593 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-146
+2026-12-16 15:33:46,593 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-146
+2026-12-16 15:33:46,595 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-103
+2026-12-16 15:33:46,595 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-135
+2026-12-16 15:33:46,595 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-103
+2026-12-16 15:33:46,595 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-135
+2026-12-16 15:33:46,596 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-137
+2026-12-16 15:33:46,596 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-137
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-25
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-25
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-288
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-288
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-175
+2026-12-16 15:33:46,597 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-175
+2026-12-16 15:33:46,602 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-295
+2026-12-16 15:33:46,602 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-295
+2026-12-16 15:33:46,603 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-248
+2026-12-16 15:33:46,603 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-248
+2026-12-16 15:33:46,603 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-112
+2026-12-16 15:33:46,603 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-112
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-20
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-20
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-65
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-65
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-45
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-45
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-158
+2026-12-16 15:33:46,610 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-158
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-167
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-167
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-145
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-113
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-113
+2026-12-16 15:33:46,611 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-145
+2026-12-16 15:33:46,612 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-260
+2026-12-16 15:33:46,612 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-260
+2026-12-16 15:33:46,614 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-144
+2026-12-16 15:33:46,614 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-144
+2026-12-16 15:33:46,617 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-7
+2026-12-16 15:33:46,617 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-7
+2026-12-16 15:33:46,618 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-10
+2026-12-16 15:33:46,618 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-10
+2026-12-16 15:33:46,619 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-178
+2026-12-16 15:33:46,619 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-178
+2026-12-16 15:33:46,619 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-59
+2026-12-16 15:33:46,619 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-59
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-294
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-256
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-294
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-256
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-49
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-49
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-227
+2026-12-16 15:33:46,621 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-227
+2026-12-16 15:33:46,626 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-172
+2026-12-16 15:33:46,626 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-95
+2026-12-16 15:33:46,626 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-95
+2026-12-16 15:33:46,626 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-172
+2026-12-16 15:33:46,628 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-124
+2026-12-16 15:33:46,628 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-124
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-12
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-12
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-263
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-263
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-92
+2026-12-16 15:33:46,629 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-92
+2026-12-16 15:33:46,630 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-88
+2026-12-16 15:33:46,630 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-88
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-91
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-253
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-91
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-253
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-80
+2026-12-16 15:33:46,632 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-80
+2026-12-16 15:33:46,635 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-269
+2026-12-16 15:33:46,635 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-269
+2026-12-16 15:33:46,637 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-240
+2026-12-16 15:33:46,637 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-240
+2026-12-16 15:33:46,639 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-205
+2026-12-16 15:33:46,639 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-205
+2026-12-16 15:33:46,640 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-299
+2026-12-16 15:33:46,640 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-299
+2026-12-16 15:33:46,640 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-67
+2026-12-16 15:33:46,640 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-67
+2026-12-16 15:33:46,641 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-61
+2026-12-16 15:33:46,641 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-61
+2026-12-16 15:33:46,641 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-116
+2026-12-16 15:33:46,641 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-116
+2026-12-16 15:33:46,642 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-115
+2026-12-16 15:33:46,642 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-115
+2026-12-16 15:33:46,644 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-100
+2026-12-16 15:33:46,644 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-120
+2026-12-16 15:33:46,644 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-100
+2026-12-16 15:33:46,644 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-120
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-247
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-206
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-206
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-247
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-280
+2026-12-16 15:33:46,649 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-280
+2026-12-16 15:33:46,650 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-193
+2026-12-16 15:33:46,650 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-193
+2026-12-16 15:33:46,651 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-5
+2026-12-16 15:33:46,651 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-5
+2026-12-16 15:33:46,651 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-81
+2026-12-16 15:33:46,651 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-81
+2026-12-16 15:33:46,652 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-6
+2026-12-16 15:33:46,652 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-6
+2026-12-16 15:33:46,652 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-214
+2026-12-16 15:33:46,652 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-214
+2026-12-16 15:33:46,654 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-64
+2026-12-16 15:33:46,654 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-64
+2026-12-16 15:33:46,655 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-74
+2026-12-16 15:33:46,655 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-74
+2026-12-16 15:33:46,658 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-243
+2026-12-16 15:33:46,658 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-243
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-63
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-63
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-190
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-274
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-190
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-274
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-220
+2026-12-16 15:33:46,661 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-220
+2026-12-16 15:33:46,662 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-286
+2026-12-16 15:33:46,662 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-286
+2026-12-16 15:33:46,662 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-11
+2026-12-16 15:33:46,662 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-11
+2026-12-16 15:33:46,665 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-143
+2026-12-16 15:33:46,665 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-143
+2026-12-16 15:33:46,668 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-293
+2026-12-16 15:33:46,668 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-293
+2026-12-16 15:33:46,670 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-51
+2026-12-16 15:33:46,670 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-51
+2026-12-16 15:33:46,670 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-228
+2026-12-16 15:33:46,670 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-228
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-46
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-46
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-132
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-151
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-132
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-151
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-42
+2026-12-16 15:33:46,671 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-42
+2026-12-16 15:33:46,672 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-94
+2026-12-16 15:33:46,672 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-94
+2026-12-16 15:33:46,672 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-174
+2026-12-16 15:33:46,672 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-174
+2026-12-16 15:33:46,673 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-72
+2026-12-16 15:33:46,673 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-72
+2026-12-16 15:33:46,678 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-179
+2026-12-16 15:33:46,678 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-179
+2026-12-16 15:33:46,680 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-66
+2026-12-16 15:33:46,680 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-66
+2026-12-16 15:33:46,681 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-114
+2026-12-16 15:33:46,681 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-119
+2026-12-16 15:33:46,681 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-114
+2026-12-16 15:33:46,681 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-119
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-249
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-249
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-89
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-278
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-89
+2026-12-16 15:33:46,682 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-278
+2026-12-16 15:33:46,683 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-90
+2026-12-16 15:33:46,683 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-90
+2026-12-16 15:33:46,683 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-241
+2026-12-16 15:33:46,683 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-241
+2026-12-16 15:33:46,686 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-191
+2026-12-16 15:33:46,686 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-191
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-56
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-56
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-287
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-287
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-218
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-218
+2026-12-16 15:33:46,687 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-267
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-267
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-207
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-207
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-237
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-237
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-84
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-58
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-84
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-153
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-58
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-153
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-43
+2026-12-16 15:33:46,688 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-43
+2026-12-16 15:33:46,693 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-230
+2026-12-16 15:33:46,693 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-230
+2026-12-16 15:33:46,693 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-194
+2026-12-16 15:33:46,693 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-201
+2026-12-16 15:33:46,693 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-194
+2026-12-16 15:33:46,694 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-201
+2026-12-16 15:33:46,694 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-39
+2026-12-16 15:33:46,694 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-4
+2026-12-16 15:33:46,694 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-39
+2026-12-16 15:33:46,694 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-4
+2026-12-16 15:33:46,695 INFO o.a.j.t.JMeterThread: Thread is done: 阶梯式加压-用户列表-300-ThreadStarter 1-55
+2026-12-16 15:33:46,695 INFO o.a.j.t.JMeterThread: Thread finished: 阶梯式加压-用户列表-300-ThreadStarter 1-55
+2026-12-16 15:33:46,695 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-16 15:33:46,705 INFO o.a.j.r.Summariser: summary +  14635 in 00:00:17 =  876.2/s Avg:   342 Min:    22 Max:  1591 Err:     0 (0.00%) Active: 0 Started: 300 Finished: 300
+2026-12-16 15:33:46,706 INFO o.a.j.r.Summariser: summary = 171053 in 00:03:32 =  807.9/s Avg:   259 Min:    18 Max:  2025 Err:     0 (0.00%)
+2026-12-16 15:33:46,708 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-16 15:33:46,708 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-16 15:33:46,731 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-16 15:33:49,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-16 15:33:49,460 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-16 15:33:49,462 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-16 15:33:49,462 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-16 15:33:49,472 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-16 15:33:49,475 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-16 15:33:49,475 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-16 15:33:49,475 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-16 15:33:49,913 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-16 15:33:49,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-16 15:33:49,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-16 15:33:49,918 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-16 15:33:50,310 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 1197371 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-16 15:33:50,312 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-16 15:33:50,313 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-16 15:33:50,315 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 2565795 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 513159 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 171053 samples
+2026-12-16 15:33:50,316 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 171053 samples produced in 3s 557 ms on channel 0
+2026-12-16 15:33:50,316 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-16 15:33:50,400 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary?in context
+2026-12-16 15:33:50,400 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-16 15:33:50,400 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-16 15:33:50,400 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-16 15:33:50,401 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300\statistics.json
+2026-12-16 15:33:50,446 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-16 15:33:50,449 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300
+2026-12-16 15:33:50,533 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300, creating folder structure
+2026-12-16 15:33:50,535 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'E:\develop\Jmeter\apache-jmeter-5.6.3\bin\report-template' to 'E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300', got message: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300, found non empty folder with following content [E:\develop\AI\deepseek_harness_talk\ruoyi-repo\docs\性能测试\阶梯式加压\report-step-300\statistics.json], will be ignored
+2026-12-16 15:33:50,948 INFO o.a.j.JMeter: Dashboard generated

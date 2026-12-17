@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 24 模块: 定时任务-状态 场景: 不存在 标题: 修改不存在任务状态失败
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/monitor/job/changeStatus', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNjE3OWFiYjgtOTE5Yy00MGViLWFmNGEtNmE4YjE4OTA4YTE5In0.ryi56Mh3Q_cf-XOBq0jI8dFFD1kQA6KgANmP4x0QF6LwsXcB6AyK4N82xx6FHEp_vVP0EZORzOjbqTtSpt5qgg'}, 'params': None, 'data': None, 'json': {'jobId': 99999999, 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"Cannot invoke \"com.ruoyi.quartz.domain.SysJob.setStatus(String)\" because \"newJob\" is null","code":500}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(500) == 预期结果(500)

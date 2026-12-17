@@ -1,0 +1,11 @@
+time,threads_connected,threads_running,java_cpu_percent
+14:30:34,Threads_connected	1,Threads_running	2,2.6
+14:30:37,Threads_connected	1,Threads_running	2,0.1
+14:30:40,Threads_connected	1,Threads_running	2,5.2
+14:30:43,Threads_connected	21,Threads_running	5,2.3
+14:30:46,Threads_connected	21,Threads_running	2,-17.6
+14:30:50,Threads_connected	21,Threads_running	2,0.1
+14:30:53,Threads_connected	21,Threads_running	2,0.1
+14:30:56,Threads_connected	21,Threads_running	2,0.2
+14:30:59,Threads_connected	21,Threads_running	2,0.3
+14:31:02,Threads_connected	21,Threads_running	2,0.2

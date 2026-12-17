@@ -1,0 +1,112 @@
+
+testcases/test_runner.py::TestRunner::test_case[case0] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:51 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:51 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_001 模块: 日志管理 场景: 进入操作日志 标题: 进入操作日志页面
+2026-12-15 14:26:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //th[contains(.,'操作人员')]) - 索引(None)
+2026-12-15 14:26:54 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //th[contains(.,'操作人员')]) 存在
+2026-12-15 14:26:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //input[@placeholder='请输入系统模块']) - 索引(None)
+2026-12-15 14:26:54 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入系统模块']) 存在
+PASSED                                                                   [ 11%]
+testcases/test_runner.py::TestRunner::test_case[case1] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:26:57 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:26:57 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_002 模块: 日志管理 场景: 操作日志查询 标题: 按系统模块 用户管理 查询
+2026-12-15 14:26:57 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:59 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+2026-12-15 14:26:59 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(用户管理) - 元素(xpath, //input[@placeholder='请输入系统模块']) - 索引(None)
+2026-12-15 14:27:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'用户管理')]) - 索引(None)
+2026-12-15 14:27:00 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'用户管理')]) 存在
+PASSED                                                                   [ 22%]
+testcases/test_runner.py::TestRunner::test_case[case2] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:03 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:03 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_003 模块: 日志管理 场景: 操作日志查询 标题: 按操作人 admin 查询
+2026-12-15 14:27:03 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:05 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:05 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(admin) - 元素(xpath, //input[@placeholder='请输入操作人员']) - 索引(None)
+2026-12-15 14:27:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'admin')]) - 索引(None)
+2026-12-15 14:27:06 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'admin')]) 存在
+PASSED                                                                   [ 33%]
+testcases/test_runner.py::TestRunner::test_case[case3] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:09 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:09 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_004 模块: 日志管理 场景: 操作日志空结果 标题: 查询不存在操作人显示暂无数据
+2026-12-15 14:27:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:11 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:11 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(zzz_no_oper) - 元素(xpath, //input[@placeholder='请输入操作人员']) - 索引(None)
+2026-12-15 14:27:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:27:12 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [ 44%]
+testcases/test_runner.py::TestRunner::test_case[case4] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:15 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:15 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_005 模块: 日志管理 场景: 操作日志详情 标题: 打开操作日志详细弹窗
+2026-12-15 14:27:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/operlog) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(用户管理) - 元素(xpath, //input[@placeholder='请输入系统模块']) - 索引(None)
+2026-12-15 14:27:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击 - 数据(None) - 元素(xpath, //tr[contains(.,'用户管理')]//button[contains(.,'详细')]) - 索引(None)
+2026-12-15 14:27:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(@class,'el-dialog__title')][contains(.,'操作日志详细')]) - 索引(None)
+2026-12-15 14:27:17 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(@class,'el-dialog__title')][contains(.,'操作日志详细')]) 存在
+PASSED                                                                   [ 55%]
+testcases/test_runner.py::TestRunner::test_case[case5] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:21 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:21 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_006 模块: 日志管理 场景: 进入登录日志 标题: 进入登录日志页面
+2026-12-15 14:27:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/logininfor) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言元素存在 - 数据(None) - 元素(xpath, //th[contains(.,'浏览器')]) - 索引(None)
+2026-12-15 14:27:23 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //th[contains(.,'浏览器')]) 存在
+2026-12-15 14:27:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言元素存在 - 数据(None) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-15 14:27:23 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //input[@placeholder='请输入用户名称']) 存在
+PASSED                                                                   [ 66%]
+testcases/test_runner.py::TestRunner::test_case[case6] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:26 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:26 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_007 模块: 日志管理 场景: 登录日志查询 标题: 按用户名 admin 查询
+2026-12-15 14:27:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/logininfor) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:28 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(admin) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-15 14:27:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'admin')]) - 索引(None)
+2026-12-15 14:27:29 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'admin')]) 存在
+PASSED                                                                   [ 77%]
+testcases/test_runner.py::TestRunner::test_case[case7] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:32 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:32 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_008 模块: 日志管理 场景: 登录日志查询 标题: 按登录地址 127.0.0.1 查询
+2026-12-15 14:27:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:34 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/logininfor) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:34 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(127.0.0.1) - 元素(xpath, //input[@placeholder='请输入登录地址']) - 索引(None)
+2026-12-15 14:27:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //td[contains(.,'127.0.0.1')]) - 索引(None)
+2026-12-15 14:27:35 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'127.0.0.1')]) 存在
+PASSED                                                                   [ 88%]
+testcases/test_runner.py::TestRunner::test_case[case8] 
+------------------------------- live log setup --------------------------------
+2026-12-15 14:27:38 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+-------------------------------- live log call --------------------------------
+2026-12-15 14:27:38 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_log_009 模块: 日志管理 场景: 登录日志空结果 标题: 查询不存在用户显示暂无数据
+2026-12-15 14:27:38 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:39 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开页面 - 数据(http://127.0.0.1:80/system/log/logininfor) - 元素(None, None) - 索引(None)
+2026-12-15 14:27:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入 - 数据(zzz_no_login) - 元素(xpath, //input[@placeholder='请输入用户名称']) - 索引(None)
+2026-12-15 14:27:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:27:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言元素存在 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:27:40 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+PASSED                                                                   [100%]
+
+============================= 9 passed in 53.71s ==============================

@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 9 模块: 通知公告-新增 场景: 标题超长 标题: 公告标题 51 字符失败
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/notice', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiZDM2YjAyMDItODYxZS00Y2NiLThkOTgtNTExZWQzMWNjY2JjIn0.xFzRSmC7IHeY1891szHIGvNuB49qd2P7l2gT4At7nTQjLMw0ykfCajmGwcRV1f41Y2J1WGzbmICIJxJjxLXEaQ'}, 'params': None, 'data': None, 'json': {'noticeTitle': 'at_notice_api_ttttttttttttttttttttttttttttttttttttt', 'noticeType': '1', 'noticeContent': 'x', 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"公告标题不能超过50个字符","code":500}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(500) == 预期结果(500)

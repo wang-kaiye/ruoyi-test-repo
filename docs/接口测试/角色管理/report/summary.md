@@ -32,4 +32,5 @@
 
 - pytest 输出：`pytest-result.txt`
 - Allure 原始结果：`report/json_report`
+- Allure HTML 报告：`report/html_report/index.html`（32 total / 30 passed / 2 failed）
 - 失败截图/日志：pytest 输出中可见

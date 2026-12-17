@@ -1,0 +1,6 @@
+INFO     root:test_runner.py:40 0.用例ID: 32 模块: 用户管理-重置密码 场景: 重置目标 标题: 创建 at_api_reset4 用于重置
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/user', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNDNiYmEzZDItNDI4MC00MGQ5LTkxZjYtNzQxNzk3NzlhMjA2In0.EfgwXyW3jUDPUeUdLjTeIv14Wr6o3X9GTPVu3MFKxcnQVB7q9ipQOc3FvwWjxlf7TokDdXKHicvMuH12sQ2LFw'}, 'params': None, 'data': None, 'json': {'userName': 'at_api_reset4', 'nickName': '重置4位', 'password': 'Test@12345', 'deptId': 103, 'phonenumber': '13700008894', 'email': 'reset4@test.com', 'status': '0', 'roleIds': [2]}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
+INFO     root:asserts.py:24 3.JDBC响应断言: 实际结果(1) == 预期结果(1)
+INFO     root:extractor.py:25 4.JDBC提取，根据 {"resetUserId": "select user_id from sys_user where user_name='at_api_reset4' and del_flag='0'"} 提取数据，此时全局变量为: {'token': 'eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNDNiYmEzZDItNDI4MC00MGQ5LTkxZjYtNzQxNzk3NzlhMjA2In0.EfgwXyW3jUDPUeUdLjTeIv14Wr6o3X9GTPVu3MFKxcnQVB7q9ipQOc3FvwWjxlf7TokDdXKHicvMuH12sQ2LFw', 'userId': 10326, 'resetUserId': 10332}

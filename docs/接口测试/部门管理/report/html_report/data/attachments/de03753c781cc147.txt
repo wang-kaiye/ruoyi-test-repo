@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 29 模块: 部门管理-修改 场景: 上级为子部门 标题: parentId 指向子部门应拒绝（缺陷验证）
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/dept', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMzAxM2JkNzItMDI3OC00ZmQ1LTkxN2QtOGVkNmNlZGI2MDJmIn0.ZA4C-Gd2gwk9NDrB5lDtCUplGpehiUJ_ovkKvnZVSl4uEECR3MxvS1XxscyOt7BznfWVLANonBL5vrjGS5FuyA'}, 'params': None, 'data': None, 'json': {'deptId': '481', 'parentId': '486', 'deptName': 'at_dept_api_parent_new', 'orderNum': 10, 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(500)

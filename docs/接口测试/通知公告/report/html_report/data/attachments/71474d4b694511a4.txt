@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 14 模块: 通知公告-查询 场景: 详情 标题: 查询公告详情
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/notice/160', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiZDM2YjAyMDItODYxZS00Y2NiLThkOTgtNTExZWQzMWNjY2JjIn0.xFzRSmC7IHeY1891szHIGvNuB49qd2P7l2gT4At7nTQjLMw0ykfCajmGwcRV1f41Y2J1WGzbmICIJxJjxLXEaQ'}, 'params': None, 'data': None, 'json': None, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"data":{"createBy":"admin","createTime":"2026-12-15 14:09:41","updateBy":"","updateTime":null,"remark":null,"noticeId":160,"noticeTitle":"at_notice_api_01","noticeType":"1","noticeContent":"接口自动化公告内容","status":"0","isRead":false}}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(200)

@@ -1,0 +1,14 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0
+rootdir: E:\develop\AI\deepseek_harness_talk\ruoyi-repo\ui-automation-po
+configfile: pytest.ini
+testpaths: testcases
+plugins: allure-pytest-2.13.5, Faker-40.69.0, locust-2.48.0, html-4.2.0, metadata-3.1.1, rerunfailures-16.7, xdist-3.8.0
+collected 4 items
+
+testcases/test_login.py::test_login_success PASSED
+testcases/test_login.py::test_login_wrong_password PASSED
+testcases/test_user.py::test_user_search PASSED
+testcases/test_user.py::test_user_crud_flow PASSED
+
+============================= 4 passed in 33.64s ==============================

@@ -1,0 +1,11 @@
+INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
+INFO     root:test_runner.py:36 用例ID: ui_role_007 模块: 角色管理 场景: 修改 标题: 修改角色名称为 at_ui_role_01改
+INFO     root:keywords_utils.py:15 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第2步: 打开角色管理 - 数据(http://127.0.0.1:80/system/role) - 元素(None, None) - 索引(None)
+INFO     root:keywords_utils.py:15 第3步: 输入角色名称 - 数据(at_ui_role_01) - 元素(xpath, //input[@placeholder='请输入角色名称']) - 索引(None)
+INFO     root:keywords_utils.py:15 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+INFO     root:keywords_utils.py:15 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_role_01')]//button[1]) - 索引(None)
+INFO     root:keywords_utils.py:15 第6步: 修改角色名称 - 数据(at_ui_role_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入角色名称']) - 索引(None)
+INFO     root:keywords_utils.py:15 第7步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+INFO     root:keywords_utils.py:15 第8步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+INFO     root:assert_keywords.py:70 元素(xpath, //*[contains(text(),'修改成功')]) 存在

@@ -1,0 +1,50 @@
+{
+  "登录" : {
+    "transaction" : "登录",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 187.0,
+    "medianResTime" : 187.0,
+    "minResTime" : 187.0,
+    "maxResTime" : 187.0,
+    "pct1ResTime" : 187.0,
+    "pct2ResTime" : 187.0,
+    "pct3ResTime" : 187.0,
+    "throughput" : 5.347593582887701,
+    "receivedKBytesPerSec" : 3.1646891711229945,
+    "sentKBytesPerSec" : 1.1436747994652408
+  },
+  "角色列表查询" : {
+    "transaction" : "角色列表查询",
+    "sampleCount" : 426573,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 66.74820722361639,
+    "medianResTime" : 69.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 271.0,
+    "pct1ResTime" : 80.0,
+    "pct2ResTime" : 87.0,
+    "pct3ResTime" : 110.0,
+    "throughput" : 1421.5830359017425,
+    "receivedKBytesPerSec" : 2592.880903017306,
+    "sentKBytesPerSec" : 533.0936384631534
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 426574,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 66.74848912498284,
+    "medianResTime" : 69.0,
+    "minResTime" : 4.0,
+    "maxResTime" : 271.0,
+    "pct1ResTime" : 80.0,
+    "pct2ResTime" : 87.0,
+    "pct3ResTime" : 110.0,
+    "throughput" : 1418.2730990457826,
+    "receivedKBytesPerSec" : 2586.839683094641,
+    "sentKBytesPerSec" : 531.8518764078449
+  }
+}

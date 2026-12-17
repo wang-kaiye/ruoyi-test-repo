@@ -1,189 +1,189 @@
 
 testcases/test_runner.py::TestRunner::test_case[case0] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:02 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:10 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:02 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_001 模块: 部门管理 场景: 进入页面 标题: 进入部门管理页面
-2026-12-14 16:58:02 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:04 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:04 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言根部门 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
-2026-12-14 16:58:04 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
+2026-12-15 14:21:10 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_001 模块: 部门管理 场景: 进入页面 标题: 进入部门管理页面
+2026-12-15 14:21:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言根部门 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
+2026-12-15 14:21:12 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
 PASSED                                                                   [  6%]
 testcases/test_runner.py::TestRunner::test_case[case1] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:07 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:16 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:07 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_002 模块: 部门管理 场景: 查询 标题: 按部门名称 市场 查询
-2026-12-14 16:58:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:09 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称数据 - 数据(市场) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:58:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言市场部门 - 数据(None) - 元素(xpath, //td[contains(.,'市场部门')]) - 索引(None)
-2026-12-14 16:58:10 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'市场部门')]) 存在
+2026-12-15 14:21:16 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_002 模块: 部门管理 场景: 查询 标题: 按部门名称 市场 查询
+2026-12-15 14:21:16 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称数据 - 数据(市场) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:21:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言市场部门 - 数据(None) - 元素(xpath, //td[contains(.,'市场部门')]) - 索引(None)
+2026-12-15 14:21:18 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'市场部门')]) 存在
 PASSED                                                                   [ 13%]
 testcases/test_runner.py::TestRunner::test_case[case2] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:13 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:22 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:13 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_003 模块: 部门管理 场景: 查询空结果 标题: 查询不存在部门显示暂无数据
-2026-12-14 16:58:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:14 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入不存在部门 - 数据(zzz_no_dept) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:58:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
-2026-12-14 16:58:15 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+2026-12-15 14:21:22 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_003 模块: 部门管理 场景: 查询空结果 标题: 查询不存在部门显示暂无数据
+2026-12-15 14:21:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入不存在部门 - 数据(zzz_no_dept) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:21:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:21:24 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
 PASSED                                                                   [ 20%]
 testcases/test_runner.py::TestRunner::test_case[case3] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:18 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:27 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:18 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_004 模块: 部门管理 场景: 树形 标题: 展开/折叠部门树
-2026-12-14 16:58:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:20 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:20 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击展开折叠 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
-2026-12-14 16:58:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 再次点击展开折叠 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
-2026-12-14 16:58:21 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言根部门 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
-2026-12-14 16:58:21 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
+2026-12-15 14:21:27 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_004 模块: 部门管理 场景: 树形 标题: 展开/折叠部门树
+2026-12-15 14:21:27 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击展开折叠 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
+2026-12-15 14:21:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 再次点击展开折叠 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'展开/折叠')]]) - 索引(None)
+2026-12-15 14:21:30 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言根部门 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
+2026-12-15 14:21:30 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
 PASSED                                                                   [ 26%]
 testcases/test_runner.py::TestRunner::test_case[case4] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:24 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:33 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:24 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_005 模块: 部门管理 场景: 新增弹窗 标题: 点击根部门行内新增打开弹窗
-2026-12-14 16:58:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
-2026-12-14 16:58:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言弹窗名称输入框 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:26 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) 存在
+2026-12-15 14:21:33 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_005 模块: 部门管理 场景: 新增弹窗 标题: 点击根部门行内新增打开弹窗
+2026-12-15 14:21:33 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
+2026-12-15 14:21:36 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 断言弹窗名称输入框 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:36 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) 存在
 PASSED                                                                   [ 33%]
 testcases/test_runner.py::TestRunner::test_case[case5] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:29 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:39 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:29 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_006 模块: 部门管理 场景: 新增 标题: 新增子部门 at_ui_dept_01
-2026-12-14 16:58:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
-2026-12-14 16:58:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 16:58:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言新增成功 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
-2026-12-14 16:58:32 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
+2026-12-15 14:21:39 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_006 模块: 部门管理 场景: 新增 标题: 新增子部门 at_ui_dept_01
+2026-12-15 14:21:39 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:41 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:41 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
+2026-12-15 14:21:41 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:41 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:21:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言新增成功 - 数据(None) - 元素(xpath, //*[contains(text(),'新增成功')]) - 索引(None)
+2026-12-15 14:21:42 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'新增成功')]) 存在
 PASSED                                                                   [ 40%]
 testcases/test_runner.py::TestRunner::test_case[case6] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:35 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:45 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:35 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_007 模块: 部门管理 场景: 查询新增部门 标题: 查询部门 at_ui_dept_01
-2026-12-14 16:58:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:58:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言新部门行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_dept_01')]) - 索引(None)
-2026-12-14 16:58:37 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_dept_01')]) 存在
+2026-12-15 14:21:45 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_007 模块: 部门管理 场景: 查询新增部门 标题: 查询部门 at_ui_dept_01
+2026-12-15 14:21:45 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:48 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:21:48 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言新部门行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_dept_01')]) - 索引(None)
+2026-12-15 14:21:48 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_dept_01')]) 存在
 PASSED                                                                   [ 46%]
 testcases/test_runner.py::TestRunner::test_case[case7] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:40 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:51 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:40 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_008 模块: 部门管理 场景: 修改 标题: 修改部门名称为 at_ui_dept_01改
-2026-12-14 16:58:40 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:42 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:58:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_dept_01')]//button[.//span[contains(.,'修改')]]) - 索引(None)
-2026-12-14 16:58:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言修改弹窗 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//*[contains(text(),'修改部门')]) - 索引(None)
-2026-12-14 16:58:43 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//*[contains(text(),'修改部门')]) 存在
-2026-12-14 16:58:43 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 修改部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 16:58:44 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第9步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
-2026-12-14 16:58:44 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
+2026-12-15 14:21:51 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_008 模块: 部门管理 场景: 修改 标题: 修改部门名称为 at_ui_dept_01改
+2026-12-15 14:21:51 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:21:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内修改 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_dept_01')]//button[.//span[contains(.,'修改')]]) - 索引(None)
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言修改弹窗 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//*[contains(text(),'修改部门')]) - 索引(None)
+2026-12-15 14:21:54 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //div[contains(@class,'el-dialog')]//*[contains(text(),'修改部门')]) 存在
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 修改部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //div[contains(@class,'el-dialog')]//input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第8步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:21:54 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第9步: 断言修改成功 - 数据(None) - 元素(xpath, //*[contains(text(),'修改成功')]) - 索引(None)
+2026-12-15 14:21:55 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'修改成功')]) 存在
 PASSED                                                                   [ 53%]
 testcases/test_runner.py::TestRunner::test_case[case8] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:47 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:21:58 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:47 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_009 模块: 部门管理 场景: 新增校验 标题: 新增部门名称为空提示
-2026-12-14 16:58:47 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
-2026-12-14 16:58:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 16:58:49 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言部门名称必填 - 数据(None) - 元素(xpath, //*[contains(text(),'部门名称不能为空')]) - 索引(None)
-2026-12-14 16:58:50 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'部门名称不能为空')]) 存在
+2026-12-15 14:21:58 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_009 模块: 部门管理 场景: 新增校验 标题: 新增部门名称为空提示
+2026-12-15 14:21:58 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击根部门行内新增 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'新增')]]) - 索引(None)
+2026-12-15 14:22:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:22:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言部门名称必填 - 数据(None) - 元素(xpath, //*[contains(text(),'部门名称不能为空')]) - 索引(None)
+2026-12-15 14:22:01 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'部门名称不能为空')]) 存在
 PASSED                                                                   [ 60%]
 testcases/test_runner.py::TestRunner::test_case[case9] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:53 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:05 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:53 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_010 模块: 部门管理 场景: 修改查询 标题: 查询修改后的部门名称
-2026-12-14 16:58:53 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:58:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:58:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:58:55 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言修改后行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_dept_01改')]) - 索引(None)
-2026-12-14 16:58:55 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_dept_01改')]) 存在
+2026-12-15 14:22:05 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_010 模块: 部门管理 场景: 修改查询 标题: 查询修改后的部门名称
+2026-12-15 14:22:05 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:22:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:22:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言修改后行 - 数据(None) - 元素(xpath, //td[contains(.,'at_ui_dept_01改')]) - 索引(None)
+2026-12-15 14:22:07 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'at_ui_dept_01改')]) 存在
 PASSED                                                                   [ 66%]
 testcases/test_runner.py::TestRunner::test_case[case10] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:58:58 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:10 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:58:58 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_011 模块: 部门管理 场景: 删除 标题: 删除部门 at_ui_dept_01改
-2026-12-14 16:58:58 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:00 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:59:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:59:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内删除 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_dept_01改')]//button[.//span[contains(.,'删除')]]) - 索引(None)
-2026-12-14 16:59:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
-2026-12-14 16:59:01 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言删除成功 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
-2026-12-14 16:59:02 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
+2026-12-15 14:22:10 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_011 模块: 部门管理 场景: 删除 标题: 删除部门 at_ui_dept_01改
+2026-12-15 14:22:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:22:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:22:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击行内删除 - 数据(None) - 元素(xpath, //tr[contains(.,'at_ui_dept_01改')]//button[.//span[contains(.,'删除')]]) - 索引(None)
+2026-12-15 14:22:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 确认删除 - 数据(None) - 元素(xpath, //div[contains(@class,'el-message-box')]//button[.//span[contains(.,'确定')]]) - 索引(None)
+2026-12-15 14:22:13 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言删除成功 - 数据(None) - 元素(xpath, //*[contains(text(),'删除成功')]) - 索引(None)
+2026-12-15 14:22:14 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'删除成功')]) 存在
 PASSED                                                                   [ 73%]
 testcases/test_runner.py::TestRunner::test_case[case11] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:59:04 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:17 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:59:04 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_012 模块: 部门管理 场景: 删除后查询 标题: 删除后查询显示暂无数据
-2026-12-14 16:59:04 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:06 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:59:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:59:07 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
-2026-12-14 16:59:07 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
+2026-12-15 14:22:17 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_012 模块: 部门管理 场景: 删除后查询 标题: 删除后查询显示暂无数据
+2026-12-15 14:22:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(at_ui_dept_01改) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:22:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:22:19 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言暂无数据 - 数据(None) - 元素(xpath, //*[contains(.,'暂无数据')]) - 索引(None)
+2026-12-15 14:22:19 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(.,'暂无数据')]) 存在
 PASSED                                                                   [ 80%]
 testcases/test_runner.py::TestRunner::test_case[case12] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:59:10 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:23 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:59:10 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_013 模块: 部门管理 场景: 查询重置 标题: 重置条件恢复完整部门树
-2026-12-14 16:59:10 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:11 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(市场) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
-2026-12-14 16:59:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
-2026-12-14 16:59:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击重置 - 数据(None) - 元素(xpath, //button[.//span[.='重置']]) - 索引(None)
-2026-12-14 16:59:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言根部门恢复 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
-2026-12-14 16:59:12 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
-2026-12-14 16:59:12 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言研发部门恢复 - 数据(None) - 元素(xpath, //td[contains(.,'研发部门')]) - 索引(None)
-2026-12-14 16:59:12 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'研发部门')]) 存在
+2026-12-15 14:22:23 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_013 模块: 部门管理 场景: 查询重置 标题: 重置条件恢复完整部门树
+2026-12-15 14:22:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:24 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 输入部门名称 - 数据(市场) - 元素(xpath, //input[@placeholder='请输入部门名称']) - 索引(None)
+2026-12-15 14:22:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击搜索 - 数据(None) - 元素(xpath, //button[.//span[.='搜索']]) - 索引(None)
+2026-12-15 14:22:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 点击重置 - 数据(None) - 元素(xpath, //button[.//span[.='重置']]) - 索引(None)
+2026-12-15 14:22:25 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第6步: 断言根部门恢复 - 数据(None) - 元素(xpath, //td[contains(.,'若依科技')]) - 索引(None)
+2026-12-15 14:22:26 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'若依科技')]) 存在
+2026-12-15 14:22:26 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第7步: 断言研发部门恢复 - 数据(None) - 元素(xpath, //td[contains(.,'研发部门')]) - 索引(None)
+2026-12-15 14:22:26 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //td[contains(.,'研发部门')]) 存在
 PASSED                                                                   [ 86%]
 testcases/test_runner.py::TestRunner::test_case[case13] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:59:15 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:29 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:59:15 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_014 模块: 部门管理 场景: 新增校验 标题: 新增时上级部门为空提示
-2026-12-14 16:59:15 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:17 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击工具栏新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(0)
-2026-12-14 16:59:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
-2026-12-14 16:59:18 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言上级部门必填 - 数据(None) - 元素(xpath, //*[contains(text(),'上级部门不能为空')]) - 索引(None)
-2026-12-14 16:59:19 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'上级部门不能为空')]) 存在
+2026-12-15 14:22:29 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_014 模块: 部门管理 场景: 新增校验 标题: 新增时上级部门为空提示
+2026-12-15 14:22:29 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 点击工具栏新增 - 数据(None) - 元素(xpath, //button[.//span[.='新增']]) - 索引(0)
+2026-12-15 14:22:31 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第4步: 点击确定 - 数据(None) - 元素(xpath, //div[contains(@class,'el-dialog')]//button[.//span[contains(.,'确 定')]]) - 索引(None)
+2026-12-15 14:22:32 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第5步: 断言上级部门必填 - 数据(None) - 元素(xpath, //*[contains(text(),'上级部门不能为空')]) - 索引(None)
+2026-12-15 14:22:32 assert_keywords.py [函数:assert_element_exist] [line:70 ] INFO -- 元素(xpath, //*[contains(text(),'上级部门不能为空')]) 存在
 PASSED                                                                   [ 93%]
 testcases/test_runner.py::TestRunner::test_case[case14] 
 ------------------------------- live log setup --------------------------------
-2026-12-14 16:59:22 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
+2026-12-15 14:22:35 driver_utils.py  [函数:get_chrome_driver ] [line:34 ] INFO -- 启动 Chrome 浏览器成功
 -------------------------------- live log call --------------------------------
-2026-12-14 16:59:22 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_015 模块: 部门管理 场景: 删除保护 标题: 顶级部门不显示删除按钮
-2026-12-14 16:59:22 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
-2026-12-14 16:59:23 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言顶级部门无删除按钮 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) - 索引(None)
-2026-12-14 16:59:26 assert_keywords.py [函数:assert_element_not_exist] [line:83 ] INFO -- 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) 不存在
+2026-12-15 14:22:35 test_runner.py   [函数:test_case         ] [line:36 ] INFO -- 用例ID: ui_dept_015 模块: 部门管理 场景: 删除保护 标题: 顶级部门不显示删除按钮
+2026-12-15 14:22:35 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第1步: 登录 - 数据({'username': 'admin', 'password': 'admin123'}) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第2步: 打开部门管理 - 数据(http://127.0.0.1:80/system/dept) - 元素(None, None) - 索引(None)
+2026-12-15 14:22:37 keywords_utils.py [函数:wrapper           ] [line:15 ] INFO -- 第3步: 断言顶级部门无删除按钮 - 数据(None) - 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) - 索引(None)
+2026-12-15 14:22:40 assert_keywords.py [函数:assert_element_not_exist] [line:83 ] INFO -- 元素(xpath, //tr[contains(.,'若依科技')]//button[.//span[contains(.,'删除')]]) 不存在
 PASSED                                                                   [100%]
 
-======================== 15 passed in 88.50s (0:01:28) ========================
+======================== 15 passed in 94.61s (0:01:34) ========================

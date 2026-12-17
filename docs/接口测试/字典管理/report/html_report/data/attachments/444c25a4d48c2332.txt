@@ -1,0 +1,4 @@
+INFO     root:test_runner.py:40 0.用例ID: 11 模块: 字典管理-类型新增 场景: 类型非法 标题: 字典类型以数字开头失败
+INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/dict/type', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMjA1OWUzM2MtZjFjZS00MDZkLWFkZDktMzI4ZDVmMmU4M2QxIn0.u2LAES-R6wrau7ycTGADnPGapT5LqXtoBAVLRKlLyve_uo_FD6k6LDP4XLZrOAKoufizHbof2uB4Nkl4uzBtTA'}, 'params': None, 'data': None, 'json': {'dictName': 'at_dict_api_bad', 'dictType': '1dict', 'status': '0'}, 'files': None}
+INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"字典类型必须以字母开头，且只能为（小写字母，数字，下滑线）","code":500}
+INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(500) == 预期结果(500)
