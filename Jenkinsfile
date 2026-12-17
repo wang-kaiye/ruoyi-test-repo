@@ -22,12 +22,15 @@ pipeline {
                     pip install -q -r docs/接口测试/api-automatic-frame-demo/requirements.txt
                     pip install -q "urllib3<2"
                     cd docs/接口测试/api-automatic-frame-demo
-                    BASE_URL=http://127.0.0.1:8081 \
-                    DB_PORT=3307 \
-                    EXCEL_FILE=./data/用户管理接口用例.xlsx \
-                    python -m pytest -q \
-                      --alluredir=./report/json_report \
-                      --clean-alluredir || true
+                    rm -rf report/json_report
+                    for f in ../用户管理/*.xlsx ../角色管理/*.xlsx ../部门管理/*.xlsx ../菜单管理/*.xlsx ../字典管理/*.xlsx ../通知公告/*.xlsx ../日志管理/*.xlsx ../定时任务/*.xlsx; do
+                      echo "===== RUN $f ====="
+                      BASE_URL=http://127.0.0.1:8081 \
+                      DB_PORT=3307 \
+                      EXCEL_FILE="$f" \
+                      python -m pytest -q \
+                        --alluredir=./report/json_report || true
+                    done
                 '''
             }
         }
