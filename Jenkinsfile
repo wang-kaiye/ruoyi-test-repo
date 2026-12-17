@@ -23,7 +23,7 @@ pipeline {
                     pip install -q "urllib3<2"
                     cd docs/接口测试/api-automatic-frame-demo
                     rm -rf report/json_report
-                    for f in ../用户管理/*.xlsx ../角色管理/*.xlsx ../部门管理/*.xlsx ../菜单管理/*.xlsx ../字典管理/*.xlsx ../通知公告/*.xlsx ../日志管理/*.xlsx ../定时任务/*.xlsx; do
+                    for f in ./data/用户管理接口用例.xlsx ../角色管理/*.xlsx ../部门管理/*.xlsx ../菜单管理/*.xlsx ../字典管理/*.xlsx ../通知公告/*.xlsx ../日志管理/*.xlsx ../定时任务/*.xlsx; do
                       echo "===== RUN $f ====="
                       BASE_URL=http://127.0.0.1:8081 \
                       DB_PORT=3307 \
