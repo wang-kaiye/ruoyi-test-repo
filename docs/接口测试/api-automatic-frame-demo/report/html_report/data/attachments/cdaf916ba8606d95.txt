@@ -1,4 +1,0 @@
-INFO     root:test_runner.py:40 0.用例ID: 30 模块: 用户管理-新增 场景: 手机号非数字 标题: 非数字手机号创建失败（已知缺陷）
-INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'post', 'url': 'http://127.0.0.1:8080/system/user', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNDNiYmEzZDItNDI4MC00MGQ5LTkxZjYtNzQxNzk3NzlhMjA2In0.EfgwXyW3jUDPUeUdLjTeIv14Wr6o3X9GTPVu3MFKxcnQVB7q9ipQOc3FvwWjxlf7TokDdXKHicvMuH12sQ2LFw'}, 'params': None, 'data': None, 'json': {'userName': 'at_api_phabc', 'nickName': '手机非数字', 'password': 'Test@12345', 'deptId': 103, 'phonenumber': 'abc123456', 'email': 'phabc@test.com', 'status': '0', 'roleIds': [2]}, 'files': None}
-INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200}
-INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(500)

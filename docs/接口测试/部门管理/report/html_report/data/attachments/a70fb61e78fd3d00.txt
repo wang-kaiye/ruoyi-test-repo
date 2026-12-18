@@ -1,4 +1,0 @@
-INFO     root:test_runner.py:40 0.用例ID: 18 模块: 部门管理-查询 场景: 父部门详情 标题: 查询新增的父部门详情
-INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/dept/481', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiMzAxM2JkNzItMDI3OC00ZmQ1LTkxN2QtOGVkNmNlZGI2MDJmIn0.ZA4C-Gd2gwk9NDrB5lDtCUplGpehiUJ_ovkKvnZVSl4uEECR3MxvS1XxscyOt7BznfWVLANonBL5vrjGS5FuyA'}, 'params': None, 'data': None, 'json': None, 'files': None}
-INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"操作成功","code":200,"data":{"createBy":null,"createTime":null,"updateBy":null,"updateTime":null,"remark":null,"deptId":481,"parentId":100,"ancestors":"0,100","deptName":"at_dept_api_parent","orderNum":10,"leader":"张三","phone":"13800000000","email":"at_dept@test.com","status":"0","delFlag":null,"parentName":"若依科技","children":[]}}
-INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(200)

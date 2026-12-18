@@ -4,6 +4,8 @@
 
 所有性能测试场景的汇总见：`docs/性能测试/性能测试总结.md`
 
+在 Jenkins VM 上部署后的 50 线程轻量复测见：[VM性能测试.md](VM性能测试.md)；部署与 Jenkins 步骤见：[VM部署与Jenkins](../工程化实践/VM部署与Jenkins.md)。
+
 ## 工具
 
 使用 Apache JMeter 5.6.3（Java 8+），本仓库的脚本在 `jmx/` 目录。

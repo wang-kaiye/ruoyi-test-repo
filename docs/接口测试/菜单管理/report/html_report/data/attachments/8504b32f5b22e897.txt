@@ -1,4 +1,0 @@
-INFO     root:test_runner.py:40 0.用例ID: 27 模块: 菜单管理-排序 场景: 参数缺失 标题: updateSort 缺少参数失败
-INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'put', 'url': 'http://127.0.0.1:8080/system/menu/updateSort', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNzkyYTA1OTMtMzE4Zi00NzBlLTg3ZTktYjNlNDAxZDk5MDI0In0.1EdoyF02aM3oqKgK7zr7TaVMoJzQV2BS10364W95QuOlQJsJ_VghnJqhEzeq4Ey4WmLLKkgdtbAfTTxFERr66A'}, 'params': None, 'data': None, 'json': {}, 'files': None}
-INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"Cannot invoke \"String.split(String)\" because the return value of \"java.util.Map.get(Object)\" is null","code":500}
-INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(500) == 预期结果(500)

@@ -28,9 +28,16 @@ frontend/.vite/
 
 # Generated test outputs
 **/report/json_report/
+**/report/html_report/
+**/report/po_html_report/
 **/screenshot/
 **/log/
 *.jtl
+*.log
+
+# JMeter HTML dashboard reports
+docs/性能测试/role-list-100-html*/
+docs/性能测试/**/report-*/
 
 # Secrets
 .env

@@ -1,4 +1,0 @@
-INFO     root:test_runner.py:40 0.用例ID: 37 模块: 菜单管理-删除 场景: 角色已分配 标题: 角色分配菜单后删除菜单返回 601
-INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'delete', 'url': 'http://127.0.0.1:8080/system/menu/2203', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiNzkyYTA1OTMtMzE4Zi00NzBlLTg3ZTktYjNlNDAxZDk5MDI0In0.1EdoyF02aM3oqKgK7zr7TaVMoJzQV2BS10364W95QuOlQJsJ_VghnJqhEzeq4Ey4WmLLKkgdtbAfTTxFERr66A'}, 'params': None, 'data': None, 'json': None, 'files': None}
-INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"msg":"菜单已分配,不允许删除","code":601}
-INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(601) == 预期结果(601)

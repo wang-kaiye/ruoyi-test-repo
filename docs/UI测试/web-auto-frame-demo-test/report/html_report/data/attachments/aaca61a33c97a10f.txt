@@ -1,8 +1,0 @@
-INFO     root:driver_utils.py:34 启动 Chrome 浏览器成功
-INFO     root:test_runner.py:36 用例ID: ui_login_002 模块: 登录 场景: 登录失败 标题: 错误密码登录失败
-INFO     root:keywords_utils.py:15 第1步: 打开登录页 - 数据(http://127.0.0.1:80/login) - 元素(None, None) - 索引(None)
-INFO     root:keywords_utils.py:15 第2步: 输入账号 - 数据(admin) - 元素(xpath, //input[@placeholder='账号']) - 索引(None)
-INFO     root:keywords_utils.py:15 第3步: 输入错误密码 - 数据(wrong123) - 元素(xpath, //input[@placeholder='密码']) - 索引(None)
-INFO     root:keywords_utils.py:15 第4步: 点击登录 - 数据(None) - 元素(xpath, //button[.//span[contains(.,'登')]]) - 索引(None)
-INFO     root:keywords_utils.py:15 第5步: 断言错误提示 - 数据(None) - 元素(xpath, //*[contains(text(),'用户不存在/密码错误')]) - 索引(None)
-INFO     root:assert_keywords.py:70 元素(xpath, //*[contains(text(),'用户不存在/密码错误')]) 存在

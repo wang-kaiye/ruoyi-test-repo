@@ -1,4 +1,0 @@
-INFO     root:test_runner.py:40 0.用例ID: 24 模块: 通知公告-删除 场景: 读取记录清理 标题: 删除公告后阅读记录清理
-INFO     root:analyse_case.py:28 1.解析请求数据，请求数据为: {'method': 'get', 'url': 'http://127.0.0.1:8080/system/notice/list', 'headers': {'Authorization': 'Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhZG1pbiIsImxvZ2luX3VzZXJfa2V5IjoiZDM2YjAyMDItODYxZS00Y2NiLThkOTgtNTExZWQzMWNjY2JjIn0.xFzRSmC7IHeY1891szHIGvNuB49qd2P7l2gT4At7nTQjLMw0ykfCajmGwcRV1f41Y2J1WGzbmICIJxJjxLXEaQ'}, 'params': {'pageNum': 1, 'pageSize': 10, 'noticeTitle': 'at_notice_api_01_new'}, 'data': None, 'json': None, 'files': None}
-INFO     root:send_request.py:13 2.发送HTTP请求，响应文本为: {"total":0,"rows":[],"code":200,"msg":"查询成功"}
-INFO     root:asserts.py:13 3.HTTP响应断言: 实际结果(200) == 预期结果(200)
